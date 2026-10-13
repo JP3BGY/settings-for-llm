@@ -1,0 +1,30 @@
+ID	文献	URL
+S1	電子情報通信学会「知識ベース」1群3編9章「暗号プロトコル」（阿部正幸, 2010）	https://www.ieice-hbkb.org/files/01/01gun_03hen_09.pdf
+S2	藤﨑英一郎「マルチパーティ計算の理論」（JAIST, 2018 講演資料）	https://www.jaist.ac.jp/~fujisaki/2018/lec-mpc-kanazawa-20180629.pdf
+S3	菊池 亮・五十嵐 大「秘密計算の発展」電子情報通信学会 Fundamentals Review 12(1), 2018, pp.12–20	https://doi.org/10.1587/essfr.12.1_12
+S4	Wikipedia「正当性 (計算機科学)」	https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%BD%93%E6%80%A7_(%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%A6)
+S5	Wikipedia「ゼロ知識証明」	https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%AD%E7%9F%A5%E8%AD%98%E8%A8%BC%E6%98%8E
+S6	安部芳紀「数独に対する物理的ゼロ知識証明」IMI 研究集会（九州大学, 2024）	https://joint.imi.kyushu-u.ac.jp/wp-content/uploads/2024/07/4d49fe9b877909a95dcd6c796672eb52.pdf
+S7	Wikipedia「同種 (数学)」	https://ja.wikipedia.org/wiki/%E5%90%8C%E7%A8%AE_(%E6%95%B0%E5%AD%A6)
+S8	「楕円曲線の理論的及び実用的可能性 —楕円曲線暗号から耐量子暗号まで—」電子情報通信学会 Fundamentals Review 14(4)	https://www.jstage.jst.go.jp/article/essfr/14/4/14_329/_pdf
+S9	高島克幸「同種写像グラフの数理と耐量子計算機暗号への応用」早稲田整数論セミナー（2022）	https://sem-wnt.w.waseda.jp/notes/2022/20220422_note.pdf
+S10	東工大 数論・幾何学セミナー 講演要旨（2018–2019 年度）	http://www.math.titech.ac.jp/~purkait/AGS/AGSeminarTIT.html
+S11	Wikipedia「超特異同種写像ディフィー・ヘルマン」	https://ja.wikipedia.org/wiki/%E8%B6%85%E7%89%B9%E7%95%B0%E5%90%8C%E7%A8%AE%E5%86%99%E5%83%8F%E3%83%87%E3%82%A3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%BB%E3%83%98%E3%83%AB%E3%83%9E%E3%83%B3
+S12	伊吹山知義, 数理解析研究所講究録 2055	https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2055-16.pdf
+S13	凃 芳婷「四元数環の整環に関する数論研究とその応用」早稲田大学博士論文概要（2011）	https://waseda.repo.nii.ac.jp/record/19702/files/Gaiyo-5932.pdf
+S14	Mathlog「ブールの不等式」	https://mathlog.info/articles/8w4RJYKildQk1METKtbZ
+S15	暗号理論教室（atwiki）「コミットメント」※個人運営の wiki。信頼度は低め	https://w.atwiki.jp/cryptospace/pages/123.html
+S16	松本 眞「暗号と楕円曲線」（広島大学 講義ノート, 2019）	https://www.math.sci.hiroshima-u.ac.jp/m-mat/TEACH/elliptic.pdf
+S17	岩本 貢・太田和夫「マルチパーティ計算の情報理論的解析」（電気通信普及財団 研究報告）	https://www.taf.or.jp/files/items/572/File/036.pdf
+S18	Wikipedia「対話型証明系」（weblio 転載版）	https://www.weblio.jp/content/Interactive+proof+system
+S19	Wikipedia「位数 (群論)」	https://ja.wikipedia.org/wiki/%E4%BD%8D%E6%95%B0_(%E7%BE%A4%E8%AB%96)
+S20	Wikipedia「群作用」	https://ja.wikipedia.org/wiki/%E7%BE%A4%E4%BD%9C%E7%94%A8
+S21	Wikipedia「頂点被覆」	https://ja.wikipedia.org/wiki/%E9%A0%82%E7%82%B9%E8%A2%AB%E8%A6%86
+S22	Wikipedia「決定的アルゴリズム」	https://ja.wikipedia.org/wiki/%E6%B1%BA%E5%AE%9A%E7%9A%84%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0
+S23	Wikipedia「乱択アルゴリズム」	https://ja.wikipedia.org/wiki/%E4%B9%B1%E6%8A%9E%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0
+P1	Ishai–Kushilevitz–Ostrovsky–Sahai, Zero-Knowledge from Secure Multiparty Computation（著者版）※英語用語の出典	https://web.cs.ucla.edu/~rafail/PUBLIC/77.pdf
+P2	Ames–Hazay–Ishai–Venkitasubramaniam, Ligero, Des. Codes Cryptogr. 91 (2023) ※英語用語の出典	https://doi.org/10.1007/s10623-023-01222-8
+P3	Delpech de Saint Guilhem–Orsini–Tanguy, Limbo, CCS 2021 ※英語用語の出典	https://doi.org/10.1145/3460120.3484595
+P4	J. Voight, Quaternion Algebras, GTM 288, Springer, 2021（doi:10.1007/978-3-030-56694-4）。頁は著者サイト版 v.1.0.7u のもの ※定義・用法の出典	https://jvoight.github.io/quat-book.pdf
+P5	H. Onuki, On oriented supersingular elliptic curves, arXiv:2002.09894 ※定義・用法の出典	https://arxiv.org/abs/2002.09894
+P6	S. Hoory, N. Linial, A. Wigderson, Expander graphs and their applications, Bull. Amer. Math. Soc. 43(4), 2006, pp.439–561 ※定義・用法の出典	https://doi.org/10.1090/S0273-0979-06-01126-8

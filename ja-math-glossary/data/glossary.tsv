@@ -1,0 +1,148 @@
+大分類	小分類	英語	英語の別表記	訳語	意味	出典	確認	備考
+確率論	—	union bound	Boole's inequality	ブールの不等式	P(∪A_i) ≤ Σ P(A_i)	S14	確認済	× 和集合上界
+計算量理論	—	probabilistic polynomial time	PPT	確率的多項式時間	乱数を使う多項式時間の計算	S1	確認済	
+計算量理論	—	deterministic algorithm	deterministic	決定的アルゴリズム／決定性アルゴリズム／確定的アルゴリズム	乱数を使わず、同じ入力に対して常に同じ動作をするアルゴリズム	S22; S2	確認済	「決定的」「決定性」は S22（記事名と本文）、「確定的」は S2
+計算量理論	—	probabilistic algorithm	randomized algorithm; probabilistic; randomized	確率的アルゴリズム／乱択アルゴリズム	実行中に乱数を使うアルゴリズム	S2; S23	確認済	「確率的」は S2、「乱択アルゴリズム」は S23（記事名。英語は randomized algorithm または probabilistic algorithm と併記）
+計算量理論	対話証明	interactive proof system	interactive proof	対話証明系／対話型証明系	証明者と検証者の対話による証明の枠組み	S1; S18	確認済	
+計算量理論	対話証明	NP relation		NP 関係	多項式時間で判定でき、証拠の長さが |x| の多項式で抑えられる二項関係 R	S1	一部確認	S1 の表現は「多項式時間で認識可能な 2 値関係」
+計算量理論	対話証明	NP language		NP 言語	NP 関係 R について (x, w) ∈ R となる w が存在する x 全体 L_R	S1	一部確認	S1 の表現は「R で特徴づけられる言語」
+計算量理論	対話証明	probabilistically checkable proof	PCP	確率的検査可能証明	検証者が乱数で選んだ少数の位置だけを読んで検証する証明	S5	確認済	
+計算量理論	対話証明	public-coin	Arthur–Merlin	public-coin（英語のまま）	検証者が乱数だけを送る対話証明	—	英語のまま	「公開コイン」の用例は未確認
+計算量理論	対話証明	interactive oracle proof	IOP	IOP（略称のまま）	証明者の各メッセージを、検証者がオラクルとして一部だけ読む対話証明	P3	英語のまま	
+計算量理論	対話証明	interactive PCP	IPCP	IPCP（略称のまま）	証明者が PCP を一つ送った後、検証者と対話する証明系	P2	英語のまま	
+計算量理論	対話証明	zero-knowledge interactive oracle proof	ZKIOP	ZKIOP（略称のまま）	ゼロ知識性をもつ IOP（Limbo の形式化）	P3	英語のまま	
+計算量理論	対話証明	zero-knowledge interactive PCP	ZKIPCP	ZKIPCP（略称のまま）	ゼロ知識性をもつ IPCP（Ligero の形式化）	P2	英語のまま	
+計算機科学	プログラム検証	total correctness		完全正当性	プログラムが必ず停止し、結果が仕様を満たすこと	S4	確認済	暗号理論の perfect correctness とは別概念
+計算機科学	プログラム検証	partial correctness		部分正当性	停止したならば結果が仕様を満たすこと（停止は問わない）	S4	確認済	
+グラフ理論	—	vertex cover		頂点被覆	すべての辺の少なくとも一方の端点を含む頂点集合	S21	確認済（記事名）	
+グラフ理論	—	matching		マッチング	端点を共有しない辺の集合	—	未確認	
+グラフ理論	—	expander graph	expander	エクスパンダーグラフ	次数が小さいのに、どこを切っても多くの辺でつながっているグラフ（通常はグラフの族）。定義は複数ある	S9; P6（定義 2.1–2.2：辺の拡大率による定義）; P6（§2.3–2.4：固有値による定義）	確認済	訳語は S9（同種写像グラフの文脈）で確認。P6 p.440 は、定義が組合せ的・確率的・代数的の少なくとも三通りで与えられると述べる
+代数学	一般	kernel		核／カーネル	準同型で単位元に写る元の集合	S7; S11	確認済	
+代数学	群論	group action		群作用	群の元を集合の変換として働かせる写像 G × X → X	S20	確認済（記事名）	
+代数学	群論	act simply transitively	simply transitive	単純推移的に作用する	任意の x, y に対し g·x = y となる g がただ一つ存在する	S10	確認済	
+代数学	群論	order (of a group)		位数	群の元の個数 |G|	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
+代数学	群論	order (of an element)		位数	g^n = e となる最小の正整数 n	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
+代数学	代数的整数論	order (in an algebra)		整環	代数の中の、格子でもある部分環（整数環の一般化）	S13; S10; P4（定義 10.2.1, p.152）	確認済	群論の order（位数）と訳し分ける
+代数学	代数的整数論	maximal order		極大整環／極大整数環	包含関係について極大な整環	S12	一部確認	S12 は「極大整数環」。「極大整環」は S13 の「整環」からの合成
+代数学	代数的整数論	quaternion algebra		四元数環	体上の 4 次元中心的単純環	S12; S13	確認済	
+代数学	代数的整数論	class number		類数	イデアル類の個数（四元数環の整環では左イデアル類の個数）	S12	確認済	
+代数学	代数的整数論	type number		type number（英語のまま）	整環の種（局所同型な整環の集合）に含まれる整環の同型類の個数	S12（p.148：極大整環の場合）; P4（定義 17.4.8, p.274：type set Typ O。§25.4, p.413 で # Typ O を type number と呼ぶ）	英語のまま	S12 も英語表記。極大整環の場合は B^× 共役類の個数
+代数学	代数的整数論	ideal class group	class group	イデアル類群	分数イデアル全体の群を単項イデアル全体で割った群	S10	確認済	
+代数学	代数的整数論	imaginary quadratic field		虚二次体	ℚ(√−d)（d は平方因子をもたない正整数）	S10	確認済	
+数論幾何	楕円曲線・アーベル多様体	isogeny		同種写像	楕円曲線（アーベル多様体）間の、全射で有限の核をもつ射	S7; S8; S16	確認済	× 同位体写像
+数論幾何	楕円曲線・アーベル多様体	isogenous		同種	同種写像が存在する関係	S7	確認済	
+数論幾何	楕円曲線・アーベル多様体	dual isogeny		双対同種（写像）	次数 n の同種写像 φ に対し φ̂∘φ = [n] を満たす同種写像 φ̂	S7	確認済	
+数論幾何	楕円曲線・アーベル多様体	supersingular elliptic curve		超特異楕円曲線	標数 p > 0 で、p 捩れ点が O だけである楕円曲線	S8; S12	確認済	
+数論幾何	楕円曲線・アーベル多様体	endomorphism		自己準同型	対象から自分自身への準同型（射）	S16; S9; S10	確認済	
+数論幾何	楕円曲線・アーベル多様体	endomorphism ring		自己準同型環	自己準同型全体が加法と合成でなす環 End(E)	S16; S9; S10	確認済	
+数論幾何	楕円曲線・アーベル多様体	j-invariant		j-不変量	代数閉体上の楕円曲線の同型類を決める不変量	S11	確認済	
+数論幾何	楕円曲線・アーベル多様体	torsion subgroup		捩れ部分群	位数有限の元全体のなす部分群（E[n] は n 倍で O になる点全体）	S11	確認済	
+数論幾何	楕円曲線・アーベル多様体	Vélu's formulas		Vélu の公式	核から同種写像を計算する公式	S9	確認済	
+数論幾何	楕円曲線・アーベル多様体	abelian variety		アーベル多様体	連結かつ完備な群多様体	S7; S12	確認済	
+数論幾何	楕円曲線・アーベル多様体	superspecial abelian variety		超特別アーベル多様体	超特異楕円曲線の積と同型なアーベル多様体	S12（p.148, p.155）	確認済	
+数論幾何	楕円曲線・アーベル多様体	oriented (supersingular elliptic curve)	orientation	向き付けられた（超特異楕円曲線）／向き付け	自己準同型環に関するデータで向き付けられた超特異楕円曲線。向き付けの意味は文献で異なる	S10; P5（定義 3.1：虚二次体 K や整環 O の埋め込み）; P4（定義 42.4.5, p.781：極大整環から F̄_p への環準同型）	確認済	P5 定義 3.1 は K-orientation・O-orientation・primitive を区別し、Colò–Kohel（NutMiC 2019）からの再掲と明記（Colò–Kohel の原典は未確認）。トポロジーの oriented（向き付けられた多様体など）とは別の行で扱う
+数論幾何	楕円曲線・アーベル多様体	isogeny graph		同種写像グラフ	楕円曲線の同型類を頂点、同種写像を辺とするグラフ	S9	確認済	
+数論幾何	楕円曲線・アーベル多様体	rapid mixing		急攪拌性	ランダムウォークの分布が少ない歩数で定常分布に近づく性質	S9	確認済	
+数論幾何	楕円曲線・アーベル多様体	Deuring correspondence		Deuring 対応	超特異楕円曲線と四元数環の極大整環の対応	—	未確認	
+暗号理論	安全性の定義	negligible (function)		無視できる（関数）	任意の多項式の逆数より漸近的に小さい関数	S1	確認済	
+暗号理論	安全性の定義	overwhelming (probability)		圧倒的な（確率）	1 から無視できる量を引いた値以上の確率	S1	確認済	
+暗号理論	安全性の定義	indistinguishable		識別不可能	二つの分布（の族）を識別アルゴリズムが区別できないこと	S1	確認済	
+暗号理論	安全性の定義	indistinguishability		識別不可能性	識別不可能であるという性質	S1	確認済	
+暗号理論	安全性の定義	security parameter		セキュリティパラメータ	安全性の強さを表すパラメータ（通常 k, κ, λ）	S1	確認済	
+暗号理論	安全性の定義	adversary		攻撃者	安全性を破ろうとするアルゴリズム（MPC では不正者を操る主体）	S1; S3	確認済	× 敵
+暗号理論	安全性の定義	semantically secure	semantic security	強秘匿／強秘匿性	暗号文から平文の部分情報を効率的に計算できないこと	S1	確認済	S1 は紛失通信の節で「強秘匿（semantically secure）」
+暗号理論	安全性の定義	information-theoretic security		情報理論的安全（性）	現実と理想の分布が完全に同じである安全性	S2; S17	確認済	S2 の定義（p.10, p.56）。誤差を許す統計的安全とは区別する
+暗号理論	安全性の定義	statistical security		統計的安全（性）	現実と理想の分布にわずかな統計的差しかない安全性	S2	確認済	S2 の定義（p.10, p.56）
+暗号理論	安全性の定義	computational security		計算量的安全（性）	多項式時間のアルゴリズムでは現実と理想を識別できない安全性	S2; S17	確認済	S2 の定義（p.10, p.56）
+暗号理論	安全性の定義	information-theoretic model		情報理論モデル	攻撃者の計算能力に制限がないモデル	S1	確認済	
+暗号理論	安全性の定義	computational model		計算量モデル	攻撃者の計算能力を多項式時間に制限するモデル	S1	確認済	計算機科学の computational model（計算モデル）とは別
+暗号理論	安全性の定義	perfect (modifier)	perfectly	完全（な）／完全に	差・誤り確率が 0 であること（例：完全ゼロ知識）	S1	確認済	correctness には付けない（perfect correctness の行を参照）
+暗号理論	安全性の定義	statistical (modifier)	statistically	統計的（な）／統計的に	差が統計的距離で無視できること（例：統計的ゼロ知識）	S1	確認済	correctness には付けない
+暗号理論	安全性の定義	computational (modifier)	computationally	計算量的（な）／計算量的に	多項式時間の識別者・攻撃者に対してのみ成り立つこと（例：計算量的ゼロ知識）	S1	確認済	
+暗号理論	安全性の定義	correctness		正当性	正しく実行すれば正しい出力が得られる性質	S3	確認済	× 正しさ
+暗号理論	安全性の定義	perfect correctness		perfect correctness（英語のまま）	誤り確率が 0 である正当性	S2（英語表記の用例）; S4（衝突の根拠）	英語のまま	× 完全正しさ、× 完全正当性（計算機科学の total correctness の訳と衝突）
+暗号理論	安全性の定義	statistical correctness		statistical correctness（英語のまま）	誤り確率が無視できる正当性	—	英語のまま	perfect correctness の行に準じて英語のまま書く
+暗号理論	安全性の定義	view		ビュー	参加者の入力・ランダムテープ・受信メッセージの組	S1	確認済	
+暗号理論	安全性の定義	simulator		シミュレータ	理想側で得られる情報だけからビューなどを模擬する（確率的多項式時間）アルゴリズム	S2	一部確認	"S2 は英語表記 ""Simulator S""。カタカナ表記「シミュレータ」の用例は未確認"
+暗号理論	安全性の定義	simulate		シミュレートする	シミュレータがビューなどを模擬して生成すること	S2	確認済	S2 で「シミュレート」を確認
+暗号理論	安全性の定義	random tape	random input; coins; coin tosses; random coins	ランダムテープ／内部乱数	参加者（アルゴリズム）が使う乱数	S1; S2	確認済	coin flipping（コイン投げ）とは別
+暗号理論	ゼロ知識証明	prover		証明者	命題が真であることを検証者に示す側	S1; S5	確認済	
+暗号理論	ゼロ知識証明	verifier		検証者	証明を受け取り、受理か拒否かを判定する側	S1; S5	確認済	
+暗号理論	ゼロ知識証明	statement		命題	証明の対象となる主張（x ∈ L）	S5	確認済	
+暗号理論	ゼロ知識証明	common input		共通入力	証明者と検証者の両方に与えられる入力 x	S1	確認済	
+暗号理論	ゼロ知識証明	witness		証拠	(x, w) ∈ R となる w	S1	確認済	
+暗号理論	ゼロ知識証明	completeness		完全性	真の命題は受理される	S1; S5	確認済	論理学の completeness（完全性）とは別概念
+暗号理論	ゼロ知識証明	soundness		健全性	偽の命題は高確率で拒否される	S1; S5	確認済	論理学の soundness（健全性）とは別概念
+暗号理論	ゼロ知識証明	zero-knowledge (property)		ゼロ知識性	命題が真であること以外の情報を検証者が得ない	S5	確認済	
+暗号理論	ゼロ知識証明	zero-knowledge proof	ZKP	ゼロ知識証明／ゼロ知識対話証明	命題が真であること以外の情報を検証者に与えない証明	S5; S1	確認済	
+暗号理論	ゼロ知識証明	soundness error		健全性誤り／健全性のエラー	偽の命題が受理される確率の上界	S6; S5	確認済	× 健全性誤差
+暗号理論	ゼロ知識証明	argument system	argument	アーギュメント	健全性を計算量的に制限された証明者に対してのみ要求する対話証明	S1	確認済	複素数の argument（偏角）、関数の argument（引数）とは別
+暗号理論	ゼロ知識証明	honest-verifier zero-knowledge	HVZK	正直な検証者に対するゼロ知識性	プロトコルに従う検証者に対してのみのゼロ知識性	—	説明的訳	
+暗号理論	ゼロ知識証明	accept		受理（する）	検証者が証明を正しいと判定すること	S6; S2	確認済	
+暗号理論	ゼロ知識証明	reject		拒否（する）／拒絶（する）	検証者が証明を正しくないと判定すること	S6; S2	確認済	
+暗号理論	ゼロ知識証明	Fiat–Shamir transform	Fiat–Shamir heuristic; Fiat–Shamir transformation	Fiat–Shamir 変換	検証者の乱数をハッシュ値で置き換えて public-coin の対話証明を非対話化する変換	—	未確認	
+暗号理論	ゼロ知識証明	Σ-protocol		Σプロトコル	3 手番（コミット・チャレンジ・応答）の public-coin な証明	—	未確認	
+暗号理論	マルチパーティ計算	secure computation		秘密計算／秘匿計算	入力を秘匿したまま関数を計算すること（2 者・多者の総称）	S3; S17	確認済	
+暗号理論	マルチパーティ計算	secure multiparty computation	MPC; multiparty computation	マルチパーティ計算／秘密計算	複数の参加者が各自の入力を秘匿したまま関数を共同で計算すること	S2; S17; S3	確認済	
+暗号理論	マルチパーティ計算	party	player	参加者／プレイヤ	プロトコルを実行する主体	S2; S1	確認済	
+暗号理論	マルチパーティ計算	passive adversary	semi-honest adversary; honest-but-curious adversary; semi-honest; honest-but-curious	受動的攻撃者	プロトコルに従うが、得た情報から秘密を得ようとする攻撃者	S1; S2	確認済	初出で（semi-honest）を併記してよい
+暗号理論	マルチパーティ計算	active adversary	malicious adversary; malicious	能動的攻撃者	不正者にプロトコルから任意に逸脱させうる攻撃者	S1; S2	確認済	
+暗号理論	マルチパーティ計算	corrupted party	corrupt party	不正者	攻撃者に支配された参加者	S1; S2	確認済	
+暗号理論	マルチパーティ計算	corrupt (a party)		（攻撃者が参加者を）不正者とする／支配する	攻撃者が参加者を支配下に置くこと	S1; S2	確認済	
+暗号理論	マルチパーティ計算	honest party		正直な参加者	攻撃者に支配されず、プロトコルに従う参加者	S2	確認済	
+暗号理論	マルチパーティ計算	static adversary	non-adaptive adversary	静的攻撃者／非適応的攻撃者	不正者とする参加者を実行開始前に決める攻撃者	S1	確認済	
+暗号理論	マルチパーティ計算	adaptive adversary		適応的攻撃者	不正者とする参加者を実行中に決められる攻撃者	S1	確認済	
+暗号理論	マルチパーティ計算	stationary adversary		滞在的攻撃者	一度不正者とした参加者を最後まで支配し続ける攻撃者	S1	確認済	
+暗号理論	マルチパーティ計算	mobile adversary		機動的攻撃者	一定時間後に支配が解け、別の参加者を支配しうる攻撃者	S1	確認済	
+暗号理論	マルチパーティ計算	functionality	ideal functionality	ファンクショナリティ	計算タスクを正しく実行する理想的な機械	S1	確認済	
+暗号理論	マルチパーティ計算	ideal process		理想状態の計算	参加者がファンクショナリティを介して計算する理想的な実行（UC 安全性）	S1	確認済	
+暗号理論	マルチパーティ計算	environment		外部環境	UC 安全性で入出力を担い、現実と理想を識別しようとする主体	S1	確認済	
+暗号理論	マルチパーティ計算	universal composability	UC	大域的合成可能性／汎用結合安全性	他のプロトコルと任意に合成しても安全性が保たれることを保証する定義の枠組み	S1; S2	確認済	
+暗号理論	マルチパーティ計算	CRS model	common reference string model	CRS モデル	信頼できる共通乱数が全参加者に与えられるモデル	S1	確認済	
+暗号理論	マルチパーティ計算	privacy		秘匿性	不正者が他の参加者の入力について、出力から分かる以上の情報を得ないこと	S1	確認済	コミットメントの hiding、秘密分散の secrecy も「秘匿性」なので文脈に注意
+暗号理論	マルチパーティ計算	t-privacy		t-秘匿性	t 人以下の参加者のビューの組が、その入力と出力から模擬できること	P1（定義 2.5）; S1	確認済（t- は合成語）	IKOS 定義 2.5
+暗号理論	マルチパーティ計算	robustness		頑健性	攻撃者が計算を誤った結果に導けないこと	S1	確認済	
+暗号理論	マルチパーティ計算	t-robustness		t-頑健性	t 人以下の不正者がいても、正直な参加者が誤って 1 を出力しないこと	P1（定義 2.6）; S1	確認済（t- は合成語）	IKOS 定義 2.6
+暗号理論	マルチパーティ計算	broadcast channel	broadcast	放送型通信路／同報通信	全員に同じメッセージを届ける通信路	S1; S2	確認済	
+暗号理論	マルチパーティ計算	synchronous channel	synchronous network	同期通信路／同期型ネットワーク	メッセージが一定時間内に届き、ラウンド単位で進む通信路	S1; S2	確認済	
+暗号理論	マルチパーティ計算	asynchronous channel	asynchronous network	非同期通信路	メッセージの到着時間に上限を仮定しない通信路	S1; S2	確認済	
+暗号理論	マルチパーティ計算	secure point-to-point channel	secure channel	秘匿通信路／参加者間の秘密通信	2 参加者間で、内容が他者に漏れない通信路	S2	確認済	
+暗号理論	マルチパーティ計算	oblivious transfer	OT	紛失通信	受信者が選んだ値だけを、選択を送信者に知られずに受け取るプロトコル	S1	確認済	
+暗号理論	マルチパーティ計算	coin flipping	coin tossing	コイン投げ	参加者が共同で偏りのない乱数を生成するプロトコル	S1	確認済	random tape の別表記 coin tosses（参加者の乱数）とは別
+暗号理論	マルチパーティ計算	access structure		アクセス構造	秘密を復元できる参加者集合の族	S1	確認済	S1 は「攻撃者がどのプレイヤを攻撃できるか」の側から記述している（同値な言い換え）
+暗号理論	マルチパーティ計算	threshold access structure	threshold structure	閾値構造	t + 1 人以上の参加者集合だけが秘密を復元できるアクセス構造	S1	確認済	S1 は「閾値構造（threshold access structure）」
+暗号理論	マルチパーティ計算	threshold		閾値	攻撃できる人数の上限、秘密分散の安全性を定める数 t	S1	確認済	
+暗号理論	マルチパーティ計算	phase		フェーズ	プロトコルの実行段階	S1	確認済	
+暗号理論	マルチパーティ計算	honest majority		正直な参加者が過半数	不正者が参加者の半数未満である設定（t < n/2）	—	説明的訳	
+暗号理論	MPC-in-the-head	MPC-in-the-head	MPCitH	MPC-in-the-head（英語のまま）	マルチパーティ計算を証明者の手元で模擬実行してゼロ知識証明を作る手法	P1	英語のまま（手法名）	
+暗号理論	MPC-in-the-head	consistent (views)	consistency	整合的（なビュー）／整合性	一方のビューの送信メッセージと他方の受信メッセージが一致すること	P1（定義 2.2）	説明的訳	論理学の consistent（無矛盾）とは別
+暗号理論	MPC-in-the-head	honest execution		プロトコルに従った実行	全参加者がプロトコルどおりに動く実行	P1	説明的訳	× 正直な実行
+暗号理論	MPC-in-the-head	joint view		（T に属する参加者の）ビューの組	参加者集合 T の各ビューを並べたもの View_T	P1（定義 2.5）	説明的訳	× 同時ビュー
+暗号理論	MPC-in-the-head	local output		（参加者の）出力	各参加者が自分のビューから決める出力	P1	説明的訳	× 局所出力
+暗号理論	MPC-in-the-head	next-message function		「各参加者が次に送るメッセージを返す関数」と説明的に書く	入力・乱数・受信済みメッセージから次の送信メッセージを決める関数	P1（§2.3）	説明的訳	× 次メッセージ関数
+暗号理論	MPC-in-the-head	inconsistency graph		「整合しないビューの組を辺とするグラフ」と説明的に書く	ビューを頂点、整合しないビューの組を辺とするグラフ（IKOS 定理 4.1 の証明）	P1（§4）	説明的訳	× 不整合グラフ
+暗号理論	MPC-in-the-head	input client		入力を作るクライアント	入力 w 全体を持ち、他の参加者に入力を渡す特別な参加者	P1（§4.1）; P3（定義 3.2）	説明的訳	IKOS §4.1 の input client I。Limbo 定義 3.2 は input (sender) client P_S と併記
+暗号理論	MPC-in-the-head	sender client		送信クライアント	入力を持ち、各サーバにメッセージを送る参加者	P2（§3.1）; P3（定義 3.2）	説明的訳（カタカナ）	Ligero §3.1 の sender client S
+暗号理論	MPC-in-the-head	receiver client		受信クライアント	最後に各サーバからメッセージを受け取って出力する参加者	P2（§3.1）; P3（定義 3.2）	説明的訳（カタカナ）	Ligero §3.1 の receiver client R
+暗号理論	MPC-in-the-head	output client		出力を受け取るクライアント	最後に各サーバからメッセージを受け取って出力する参加者	P3（定義 3.2）	説明的訳	Limbo 定義 3.2 は output (receiver) client P_R と併記
+暗号理論	MPC-in-the-head	server		サーバ	クライアント・サーバ型モデルで計算を行う参加者	P2; P3	説明的訳（カタカナ）	
+暗号理論	MPC-in-the-head	computation server		計算サーバ	クライアント・サーバ型モデルで計算を行う参加者（Limbo の用語）	P3（定義 3.2）	説明的訳	
+暗号理論	MPC-in-the-head	public random string		公開乱数	フェーズの間に生成される公開の乱数	—	説明的訳	
+暗号理論	MPC-in-the-head	(2,3)-decomposition		(2,3)-分解	関数を 3 者の計算に分け、任意の 2 者のビューから入力が漏れない分解（ZKBoo）	—	説明的訳	
+暗号理論	コミットメント	commitment	bit commitment; commitment scheme	コミットメント／ビットコミットメント	値を隠したまま固定し、後で開示できる暗号方式	S1	確認済	
+暗号理論	コミットメント	hiding (property)		秘匿性	コミットした値が開示まで漏れない	S1	確認済	privacy、secrecy と同じ訳語なので文脈に注意
+暗号理論	コミットメント	binding (property)		拘束性／束縛性	開示時に値を変えられない	S1; S15	確認済	
+暗号理論	コミットメント	perfectly hiding	perfect hiding	完全秘匿	受信者の計算能力によらず、コミットメントから値の情報が一切得られないこと	S1	確認済	
+暗号理論	コミットメント	perfectly binding	perfect binding	完全拘束	どの送信者も別の値として開示できるコミットメントを作れないこと	S1	確認済	
+暗号理論	コミットメント	statistically binding	statistical binding	統計的拘束（性）／統計束縛	別の値として開示できる確率が無視できる拘束性	S15; S1	一部確認	S15 は「統計束縛」。「統計的拘束」は S1 の「完全拘束」からの類推
+暗号理論	秘密分散	secret sharing		秘密分散	秘密をシェアに分け、定められた参加者集合だけが復元できるようにする方式	S1; S3	確認済	
+暗号理論	秘密分散	share		シェア	秘密分散で各参加者に配られる断片	S1	確認済	
+暗号理論	秘密分散	dealer		ディーラー	秘密をシェアに分けて配る参加者	S1	確認済	
+暗号理論	秘密分散	secrecy		秘匿性	不正者が閾値 t 以下ならシェアから秘密の情報が漏れないこと	S1	確認済	privacy、hiding と同じ訳語なので文脈に注意
+暗号理論	秘密分散	reconstructability		復元性	t + 1 個以上の正しいシェアから秘密を復元できること	S1	確認済	
+暗号理論	秘密分散	verifiable secret sharing	VSS	検証可能秘密分散	ディーラーが不正でもシェアの整合性を検証できる秘密分散	S1; S2	確認済	
+暗号理論	秘密分散	linear secret sharing	LSSS; linear secret sharing scheme	線型秘密分散	シェアが秘密と乱数の線型関数で与えられ、復元も線型である秘密分散	S2	確認済	
+暗号理論	秘密分散	additive secret sharing		加法的秘密分散	秘密をシェアの和として分散する	S1	一部確認	S1 は「加法的に分散し」
+暗号理論	同種写像暗号	isogeny-based cryptography		同種写像暗号	同種写像計算問題の困難性に基づく暗号	S8; S10	確認済	× 同位体写像暗号
+暗号理論	同種写像暗号	SIDH	supersingular isogeny Diffie–Hellman	超特異同種写像ディフィー・ヘルマン	超特異楕円曲線間の同種写像を使う鍵共有方式	S11	確認済	
+暗号理論	耐量子暗号	post-quantum cryptography	PQC	耐量子計算機暗号／耐量子暗号	量子計算機による攻撃にも安全と考えられる暗号	S9; S8	確認済	
