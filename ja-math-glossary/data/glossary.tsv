@@ -44,7 +44,7 @@
 数論幾何	楕円曲線・アーベル多様体	isogeny graph		同種写像グラフ	楕円曲線の同型類を頂点、同種写像を辺とするグラフ	S9	確認済	
 数論幾何	楕円曲線・アーベル多様体	rapid mixing		急攪拌性	ランダムウォークの分布が少ない歩数で定常分布に近づく性質	S9	確認済	
 数論幾何	楕円曲線・アーベル多様体	Deuring correspondence		Deuring 対応	超特異楕円曲線と四元数環の極大整環の対応	—	未確認	
-暗号理論	安全性の定義	negligible (function)		無視できる（関数）	任意の多項式の逆数より漸近的に小さい関数	S1	確認済
+暗号理論	安全性の定義	negligible (function)		無視できる（関数）	任意の多項式の逆数より漸近的に小さい関数	S1	確認済	
 暗号理論	擬似ランダム性	pseudorandom function	PRF; pseudo-random function; pseudorandom function family	擬似ランダム関数（族）	鍵を一様に選ぶと、オラクルとしてランダム関数と識別できない関数族	S24（p. 1 の定義）	確認済	初出で定義（定義域・値域・識別の条件）を述べる。ユーザーの指摘による（2026-11-16）
 暗号理論	擬似ランダム性	puncturable PRF	puncturable pseudorandom function; punctured key	puncturable PRF（英語のまま）	1 点を除いて関数値を計算できる鍵（punctured key）を作れる擬似ランダム関数	https://eprint.iacr.org/2023/664（§2）	英語のまま	日本語の用例は未確認。初出で定義を述べる
 暗号理論	安全性の定義	overwhelming (probability)		圧倒的な（確率）	1 から無視できる量を引いた値以上の確率	S1	確認済	
