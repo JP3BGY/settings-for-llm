@@ -5,7 +5,7 @@ description: 数学（代数・数論幾何・確率論・グラフ理論・計�
 
 # 英日対訳辞書：数学（暗号理論・計算量理論を含む）
 
-版：2.6（2026-11-16）。辞書本体は `data/glossary.tsv`（150 語）、出典は `data/sources.tsv`、日本語の異表記は `data/variants.tsv`。
+版：2.7（2026-11-22）。辞書本体は `data/glossary.tsv`（150 語）、出典は `data/sources.tsv`、日本語の異表記は `data/variants.tsv`。
 
 ## 手順
 
@@ -50,6 +50,7 @@ description: 数学（代数・数論幾何・確率論・グラフ理論・計�
 | isogeny-based cryptography | 同種写像暗号 | 同位体写像暗号 | 暗号理論/同種写像暗号 |
 | functionality（入力の組を出力の組に写す写像として定義されている場合。例：IKOS §2.3 の n-party functionality） | 関数／（n 者）関数 | ファンクショナリティ | 暗号理論/マルチパーティ計算 |
 | ideal functionality（理想的な機械を指す場合。reactive functionality を含む） | ideal functionality（英語のまま） | ファンクショナリティ | 暗号理論/マルチパーティ計算 |
+| negligible (function) | 無視可能（関数） | 無視できる（関数） | 暗号理論/安全性の定義 |
 
 ### 番号付き項目の日本語表記
 
