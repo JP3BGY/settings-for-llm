@@ -149,3 +149,8 @@
 暗号理論	同種写像暗号	isogeny-based cryptography		同種写像暗号	同種写像計算問題の困難性に基づく暗号	S8; S10	確認済	× 同位体写像暗号
 暗号理論	同種写像暗号	SIDH	supersingular isogeny Diffie–Hellman	超特異同種写像ディフィー・ヘルマン	超特異楕円曲線間の同種写像を使う鍵共有方式	S11	確認済	
 暗号理論	耐量子暗号	post-quantum cryptography	PQC	耐量子計算機暗号／耐量子暗号	量子計算機による攻撃にも安全と考えられる暗号	S9; S8	確認済	
+計算量理論	—	exponential time hypothesis	ETH	指数時間仮説	3-SAT は 2^{o(n)} 時間では解けないという仮説（定式化は文献で細部が異なる）	S28	確認済	
+計算量理論	—	subexponential time	subexponential; sub-exponential; subexponential-time	準指数時間	指数時間より真に小さい計算時間（定義は文献で異なる）	S29（定義 3.2：L_n(γ, c), 0 < γ < 1 型）; S28（2^{o(n)} 型）; S30	確認済	
+暗号理論	格子暗号	lattice basis reduction	lattice reduction; basis reduction	格子基底簡約／格子簡約	格子の基底を、より短く直交に近い基底に変換すること	S31; S32	確認済	
+暗号理論	格子暗号	lattice sieving	sieve; sieving; sieving algorithm; lattice sieve	格子篩法	多数の格子ベクトルの差をとって短いベクトルを探す SVP の解法	S32	確認済	
+代数学	環論	chain ring	finite chain ring	chain ring（英語のまま）	イデアル全体が包含関係について全順序となる環	P7	英語のまま	「鎖環」の用例は未確認

@@ -26,9 +26,15 @@ S24	藤﨑英一郎「一方向性関数、擬似乱数生成器、擬似ラン�
 S25	Wikipedia「無視可能函数」	https://ja.wikipedia.org/wiki/%E7%84%A1%E8%A6%96%E5%8F%AF%E8%83%BD%E5%87%BD%E6%95%B0
 S26	山川高志「（耐量子）公開鍵暗号入門」（第三回量子情報ワークショップ 講演資料, 2020）	http://www2.yukawa.kyoto-u.ac.jp/~tomoyuki.morimae/yamakawa1.pdf
 S27	英辞郎 on the WEB「無視可能関数」	https://eow.alc.co.jp/search?q=%E7%84%A1%E8%A6%96%E5%8F%AF%E8%83%BD%E9%96%A2%E6%95%B0
+S28	Wikipedia「指数時間仮説」（weblio 転載版, 2015/06/29 版）	https://www.weblio.jp/content/exponential+time+hypothesis
+S29	山本健児「ブラックボックスフィールド問題とその応用」（2004 年度 卒業論文, 指導教員 松本 眞）	https://www.math.sci.hiroshima-u.ac.jp/m-mat/STUDENT/KENKYU2004/yamamoto.pdf
+S30	森田雄介・茂木和弘・五十嵐善英「離散対数問題への PVM(Parallel Virtual Machine) の適応」数理解析研究所講究録 1148, 2000, pp.206–211	https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1148-36.pdf
+S31	科研費 16H02830「LWE問題の解読計算量評価と格子準同型暗号の安全パラメータ設定法の確立」（安田雅哉, 2016–2019 年度）	https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16H02830
+S32	科研費 20K23322「格子暗号の解読アルゴリズムの開発及び解読実験による安全性評価」（王 贇トウ, 2020–2021 年度）	https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-20K23322
 P1	Ishai–Kushilevitz–Ostrovsky–Sahai, Zero-Knowledge from Secure Multiparty Computation（著者版）※英語用語の出典	https://web.cs.ucla.edu/~rafail/PUBLIC/77.pdf
 P2	Ames–Hazay–Ishai–Venkitasubramaniam, Ligero, Des. Codes Cryptogr. 91 (2023) ※英語用語の出典	https://doi.org/10.1007/s10623-023-01222-8
 P3	Delpech de Saint Guilhem–Orsini–Tanguy, Limbo, CCS 2021 ※英語用語の出典	https://doi.org/10.1145/3460120.3484595
 P4	J. Voight, Quaternion Algebras, GTM 288, Springer, 2021（doi:10.1007/978-3-030-56694-4）。頁は著者サイト版 v.1.0.7u のもの ※定義・用法の出典	https://jvoight.github.io/quat-book.pdf
 P5	H. Onuki, On oriented supersingular elliptic curves, arXiv:2002.09894 ※定義・用法の出典	https://arxiv.org/abs/2002.09894
 P6	S. Hoory, N. Linial, A. Wigderson, Expander graphs and their applications, Bull. Amer. Math. Soc. 43(4), 2006, pp.439–561 ※定義・用法の出典	https://doi.org/10.1090/S0273-0979-06-01126-8
+P7	On Multiplicative Matrix Channels over Finite Chain Rings, arXiv:1311.4861（§II.A）※定義・用法の出典	https://arxiv.org/abs/1311.4861
