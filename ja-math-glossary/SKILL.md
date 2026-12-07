@@ -5,7 +5,7 @@ description: 数学（代数・数論幾何・確率論・グラフ理論・計�
 
 # 英日対訳辞書：数学（暗号理論・計算量理論を含む）
 
-版：2.9（2026-11-28）。辞書本体は `data/glossary.tsv`、出典は `data/sources.tsv`、日本語の異表記は `data/variants.tsv`。`data/` にまだ入っていない更新は、末尾の「追補」にある。辞書は `data/glossary.tsv` と追補を合わせて 155 語。
+版：2.10（2026-12-07）。辞書本体は `data/glossary.tsv`、出典は `data/sources.tsv`、日本語の異表記は `data/variants.tsv`。`data/` にまだ入っていない更新は、末尾の「追補」にある。辞書は `data/glossary.tsv` と追補を合わせて 156 語。
 
 ## 手順
 
