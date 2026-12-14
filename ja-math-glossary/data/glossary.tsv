@@ -155,3 +155,6 @@
 暗号理論	格子暗号	lattice sieving	sieve; sieving; sieving algorithm; lattice sieve	格子篩法	多数の格子ベクトルの差をとって短いベクトルを探す SVP の解法	S32	確認済	
 代数学	環論	chain ring	finite chain ring	chain ring（英語のまま）	イデアル全体が包含関係について全順序となる環	P7	英語のまま	「鎖環」の用例は未確認
 代数幾何	双有理幾何	blowup	blow-up; blowing up; blowing-up; blow up	爆発／ブローアップ	イデアル層（中心）に沿って空間を修正する操作	S33（§1.3「爆発(blowup)」）; S34; S35; S36（ブローアップ）	確認済	初出は「爆発（blowup）」と英語を併記する。ユーザーの指摘（2026-12-07）で用例を確認。F-blowup は F爆発、Nash blowup はナッシュ爆発
+代数学	線型代数	principal minor		主小行列式	同じ添字集合で行と列を選んだ部分行列の行列式	S37（p.50、定義「主小行列式」）; P8（定義3.10 (2)）	確認済	主座小行列式は添字が先頭から連続する特殊な場合
+代数学	線型代数	leading principal minor		主座小行列式	先頭から同数の行と列を選んだ部分行列の行列式	S37（p.50、定義「主小行列式」）; P8（定義3.10 (3)）	確認済	
+代数学	代数的整数論	trace-dual basis	trace dual basis	トレースに関する双対基底	積の体トレースの組が単位行列になる双対基底	S38（p.51、命題9.2の証明）; P9（p.83、演習5）	確認済	日本語欄は S38 の用法。加群としての trace dual とは別
