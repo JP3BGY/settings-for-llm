@@ -1,0 +1,7 @@
+英語の見出し	分野	出典ID	箇所	言語	本文での表記	その箇所で指す対象・条件	判定
+principal minor	線型代数	S37	p.50、定義「主小行列式」	ja	主小行列式（principal minor）	実対称行列の行・列を同じ添字集合で抜き出した部分行列の行列式	英日併記を本文で確認
+principal minor	線型代数	P8	§3.2、定義3.10 (2)	en	principal minor	正方行列の同じ番号の行・列で作る部分行列の行列式	同概念の英語用法
+leading principal minor	線型代数	S37	p.50、定義「主小行列式」	ja	主座小行列式（leading principal minor）	添字集合を先頭からの連続した番号に限った主小行列式	英日併記を本文で確認
+leading principal minor	線型代数	P8	§3.2、定義3.10 (3)	en	leading principal minor	先頭の行と列を用いた主小行列式	同概念の英語用法
+trace-dual basis	代数的整数論	S38	p.51、命題9.2の証明	ja	トレースに関する…の双対基底	基底の元と双対基底の元の積の体トレースがクロネッカーのデルタになる	日本語の実用例。独立した定訳の普及は主張しない
+trace-dual basis	代数的整数論	P9	p.83、演習5	en	trace-dual basis	数体の整数環の基底に対し、積の体トレースで双対となる基底	同概念の英語用法
