@@ -11,3 +11,14 @@ canonical polyadic decomposition	線型代数	S39	図3と直後の説明	ja	CAND
 canonical polyadic decomposition	線型代数	S40	CP-分解の一意性のスライド	ja	CP-分解	スカラー倍と列の並べ替えを除いた分解の一意性	日本語の異表記
 total variation distance	確率論	P12	§4.1、命題4.2	en	total variation distance	事象ごとの確率差の絶対値の最大；有限集合上では質量差の絶対値の総和の半分	定義を確認
 total variation distance	確率論	S41	§2、定義2	ja	全変動距離	有限標本空間で、質量差の絶対値の総和の半分	日本語表記と係数を確認
+quasi-identity	普遍代数	P13	V §2、定義2.24（PDF p.233）	en	quasi-identity	有限個の等式の連言から一つの等式を導く含意。恒等式も含む。	英語の定義
+quasi-identity	普遍代数	P14	§2、p.3	en	quasi-equation	等式を仮定部と結論部にもつ含意。変数のすべての割当てで成り立つとき代数が満たす。	同概念の英語別表記
+m-jet	代数幾何	S42	定義2.1・直後、pp.346–347	ja	m 次ジェット、m 次のジェット	体拡大 K/k に対する Spec(K[t]/(t^(m+1))) からの k 上の射。	日本語用例。次数 m と商環の長さ m+1 を区別
+m-jet support closure	代数幾何	P15	§4、定義4.1、p.7	en	m-jet support closure	閉点を中心とする m 次ジェットのファイバーで、イデアルを定める係数イデアルの根基に係数が入る元の集合。	スキーム構造を使う m-jet closure と別
+m-jet support closure	代数幾何	P16	§3、定義3.2・注意3.4	en	m-th jet support closure	次数 m のジェットの被約な台に基づく閉包として定義。	全次数の交叉と区別
+tensor rank	線型代数	P17	§1、p.644	en	rank of a tensor	基礎体上の階数1テンソルの和に必要な最小項数。	基礎体を明示する用法
+tensor rank	線型代数	S43	§1.1、定義5、p.411	ja	テンソルの階数	階数1テンソルの和として表したときの最小項数。	日本語用例。実数体・複素数体の値に言及
+border rank	線型代数	P18	p.2、例1.1直後	en	border rank	代数閉体上で階数が所定値以下の集合の Zariski 閉包に入るかで測る。	複素数体の通常位相との関係も述べる
+border rank	線型代数	S43	定義62、p.434	ja	border rank	複素テンソルを階数が所定値以下のもので近似できるかで定義する。	日本語本文で英語表記を維持
+slice	線型代数	P19	付録A、式(24)付近、p.33	en	3-slice	三階テンソルで第3添字の値を固定して得る行列。	固定する向きを番号で指定
+slice	線型代数	S43	§1.2、p.412	ja	スライス	m×n×p のテンソルを構成する p 枚の m×n 行列。	日本語用例。レポート内で切片と訳すなら定義を添える
