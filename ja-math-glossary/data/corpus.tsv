@@ -5,3 +5,9 @@ leading principal minor	線型代数	S37	p.50、定義「主小行列式」	ja	�
 leading principal minor	線型代数	P8	§3.2、定義3.10 (3)	en	leading principal minor	先頭の行と列を用いた主小行列式	同概念の英語用法
 trace-dual basis	代数的整数論	S38	p.51、命題9.2の証明	ja	トレースに関する…の双対基底	基底の元と双対基底の元の積の体トレースがクロネッカーのデルタになる	日本語の実用例。独立した定訳の普及は主張しない
 trace-dual basis	代数的整数論	P9	p.83、演習5	en	trace-dual basis	数体の整数環の基底に対し、積の体トレースで双対となる基底	同概念の英語用法
+canonical polyadic decomposition	線型代数	P10	定義1.3–1.4	en	Canonical Polyadic Decomposition (CPD)	階数1テンソルの和のうち項数が最小のもの	最小性を定義に含める
+canonical polyadic decomposition	線型代数	P11	§1	en	rank-R canonical polyadic decomposition (CPD)	指定した R 個の単純テンソルによる表示；テンソルの階数は可能な R の最小値	修士論文の用語例。最小項数を定義に含めない
+canonical polyadic decomposition	線型代数	S39	図3と直後の説明	ja	CANDECOMP/PARAFAC（CP）分解、CP分解	対角コアのテンソルを用いた階数1項の和	日本語表記を本文で確認
+canonical polyadic decomposition	線型代数	S40	CP-分解の一意性のスライド	ja	CP-分解	スカラー倍と列の並べ替えを除いた分解の一意性	日本語の異表記
+total variation distance	確率論	P12	§4.1、命題4.2	en	total variation distance	事象ごとの確率差の絶対値の最大；有限集合上では質量差の絶対値の総和の半分	定義を確認
+total variation distance	確率論	S41	§2、定義2	ja	全変動距離	有限標本空間で、質量差の絶対値の総和の半分	日本語表記と係数を確認
