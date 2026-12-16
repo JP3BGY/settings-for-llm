@@ -22,3 +22,11 @@ border rank	線型代数	P18	p.2、例1.1直後	en	border rank	代数閉体上�
 border rank	線型代数	S43	定義62、p.434	ja	border rank	複素テンソルを階数が所定値以下のもので近似できるかで定義する。	日本語本文で英語表記を維持
 slice	線型代数	P19	付録A、式(24)付近、p.33	en	3-slice	三階テンソルで第3添字の値を固定して得る行列。	固定する向きを番号で指定
 slice	線型代数	S43	§1.2、p.412	ja	スライス	m×n×p のテンソルを構成する p 枚の m×n 行列。	日本語用例。レポート内で切片と訳すなら定義を添える
+Artin-Schreier curve	代数幾何	P20	§2.1、PDF p.2	en	Artin-Schreier curve	射影直線の Z/p ガロア被覆をもつ滑らかな射影連結曲線。	定義と方程式を確認
+Artin-Schreier curve	代数幾何	S44	例3.3、p.4	ja	Artin-Schreier 曲線	有限体加法群が作用する Artin-Schreier 型曲線を用いた野生的商の例。	日本語表記を確認。次数 p に限らない一般化の例
+a-number	代数幾何	P21	定義2.5、式(2-2)、PDF p.5	en	a-number	曲線のヤコビ多様体に対し Hom(α_p, Jac(X)[p]) の次元。	定義を確認
+a-number	代数幾何	S45	審査要旨、論文(2)の説明	ja	a-数	アーベル多様体 X に対し Hom(α_p, X) の次元。α_p は p で消えるので像は X[p] に入る。	同じ不変量として使用
+Cartier operator	代数幾何	P21	定義2.5直後、式(4-1)	en	Cartier operator	曲線の正則微分に作用し、その核の次元を a-number と同定する。	局所式と大域的な用法を確認
+Cartier operator	代数幾何	S46	講演題目・概要	ja	Cartier 作用素	正標数3の曲線上の固有束の超特異因子を特徴づける際の Cartier 作用素。	研究者の日本語表記を確認
+Hankel matrix	線型代数	P22	§1、p.2	en	Hankel matrix	成分 x_(i+j) で定まる長方形の行列。	英語の定義
+Hankel matrix	線型代数	S47	「ハンケル行列」、図7	ja	ハンケル行列（Hankel Matrix）	一つの系列から始点を順にずらした部分系列を行・列に並べる行列。	添字の和だけで成分が決まる同じ構造
