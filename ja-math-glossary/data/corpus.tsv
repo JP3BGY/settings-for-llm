@@ -30,3 +30,28 @@ Cartier operator	代数幾何	P21	定義2.5直後、式(4-1)	en	Cartier operator
 Cartier operator	代数幾何	S46	講演題目・概要	ja	Cartier 作用素	正標数3の曲線上の固有束の超特異因子を特徴づける際の Cartier 作用素。	研究者の日本語表記を確認
 Hankel matrix	線型代数	P22	§1、p.2	en	Hankel matrix	成分 x_(i+j) で定まる長方形の行列。	英語の定義
 Hankel matrix	線型代数	S47	「ハンケル行列」、図7	ja	ハンケル行列（Hankel Matrix）	一つの系列から始点を順にずらした部分系列を行・列に並べる行列。	添字の和だけで成分が決まる同じ構造
+vector bundle	代数幾何	P23	演習 II.5.18、pp.128–129	en	(geometric) vector bundle	開被覆と各 U_i 上の A^n への同型の族で、貼り合わせが線型なもの。局所自由層 E から V(E)=Spec S(E) を作る	定義を確認
+vector bundle	代数幾何	P25	§27.6、定義 27.6.1	en	vector bundle associated to E	準連接層 E に対する Spec Sym(E)。有限局所自由を仮定しない	用法の違いを確認
+vector bundle	代数幾何	S49	注意2.15、p.3	ja	ベクトル束	スキーム上の局所自由層と 1 対 1 に対応するもの（Hartshorne 演習 II.5.18 を引用）	同概念の日本語用法
+vector bundle	代数幾何	S50	§5.1、PDF p.13	ja	ベクトル束、代数的ベクトル束	Zariski 位相に関する自明化を持つベクトル束。付随する局所自由な連接層と同一視する	同概念の日本語用法
+locally free sheaf	代数幾何	P24	演習 5.1.12、p.173	en	locally free of rank n	被覆の各開集合への制限が O_X^n と同型な層	定義を確認
+locally free sheaf	代数幾何	P23	II.5、p.109	en	locally free	開集合で覆え、各制限が自由 O_X|_U 加群となる O_X 加群（階数は無限も可）	定義を確認
+locally free sheaf	代数幾何	S49	定義2.12、p.3	ja	局所自由層	開被覆の各 U_i で O_{U_i} の直和と同型な O_X 加群	同概念の日本語用法
+locally free sheaf	代数幾何	S48	p.72、脚注64	ja	局所自由(locally-free)	開被覆上で O^{⊕A_i} と同型な準連接層	英日併記を本文で確認
+quasi-coherent sheaf	代数幾何	P24	定義 5.1.4、p.158	en	quasi-coherent	各点の近傍で自由層の射の余核となる O_X 加群	定義を確認
+quasi-coherent sheaf	代数幾何	S48	定義4.25、p.32	ja	準連接層(quasi-coherent sheaf)	アフィン開被覆上で加群に付随する層 M~ と同型な O_X 加群	英日併記を本文で確認。スキーム上で P24 の定義と同値
+quasi-coherent sheaf	代数幾何	S49	定義2.14、p.3	ja	準連接層	アフィン開被覆上で M~ と同型な加群	同概念の日本語用法
+invertible sheaf	代数幾何	P24	定義 5.1.21、p.165	en	invertible	各点の近傍で O_X と同型な O_X 加群	定義を確認
+invertible sheaf	代数幾何	S48	13.6 節、p.109	ja	可逆層(invertible sheaf)	局所自由階数 1 の準連接層	英日併記を本文で確認
+graded ring	代数学	P24	§1.3.2、p.20	en	grading; graded algebra over A	分解 B=⊕_{d≥0}B_d で B_dB_e⊂B_{d+e} を満たすもの	定義を確認
+graded ring	代数学	S48	定義4.14、p.30	ja	次数付き環(graded ring)	N-次数付き環。1∈B_0 を明示的に課す	英日併記を本文で確認
+graded module	代数学	P24	§1.3.2、p.20	en	graded B-module	E=⊕_{d≥0}E_d で B_dE_e⊂E_{d+e}（§5.1.4、p.164 では Z-次数）	定義を確認
+graded module	代数学	S48	定義10.45、p.89	ja	次数付きB 加群	I-次数付き環 B 上の加群の直和分解で bm∈M_{i+j} を満たすもの	同概念の日本語用法
+homogeneous element	代数学	P24	§1.3.2、p.20	en	homogeneous elements of degree d	B_d の元	定義を確認
+homogeneous element	代数学	S48	定義4.14、p.30	ja	斉次(homogeneous)、i 次の斉次元	B_i の元	英日併記を本文で確認
+homogeneous ideal	代数学	P24	§2.3.3、p.50	en	homogeneous	斉次元で生成されるイデアル	定義を確認
+homogeneous ideal	代数学	S48	定義4.14、p.30	ja	斉次イデアル(homogeneous ideal)	斉次元で生成されるイデアル	英日併記を本文で確認
+projective space	代数幾何	P24	例 2.3.34、p.50	en	projective space (of relative dimension n) over A	Spec A[T_i^{-1}T_j] (0≤i≤n) の貼り合わせ	定義を確認
+projective space	代数幾何	S48	例4.13、p.30	ja	射影空間(projective space)	Spec A[t_0/t_i,…,t_n/t_i] の貼り合わせ。Proj A[t_0,…,t_n] と同型	英日併記を本文で確認
+twisting sheaf	代数幾何	P23	II.5、p.117	en	twisting sheaf of Serre	Proj S 上の O_X(1)=S(1)~	定義を確認
+twisting sheaf	代数幾何	S48	定義10.48、p.89	ja	（名称なし）O(n)	B(n)~ を O(n) と書く。B(n) を「次数付けを n ひねった」と書くが O(1) に名前を付けない	日本語の名称は本文で確認できず

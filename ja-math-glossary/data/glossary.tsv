@@ -170,3 +170,13 @@
 代数幾何	アーベル多様体	a-number		a-数	標数 p のアーベル多様体で α_p から p 等分点群スキームへの射の空間の次元。	P21（定義2.5、式(2-2)）; S45（審査要旨、論文(2)の説明）	確認済	曲線の a-数はヤコビ多様体の a-数。別表記「a 数」。
 代数幾何	正標数・代数曲線	Cartier operator		Cartier 作用素	正標数の曲線の微分形式に作用するフロベニウス逆半線形の写像。	P21（定義2.5直後、式(4-1)）; S46（講演概要）	確認済	曲線の正則微分上での核の次元は a-数。modified Cartier operator とは規約を区別する。
 代数学	線型代数	Hankel matrix		ハンケル行列	各成分が行添字と列添字の和だけで決まる行列。	P22（§1、p.2）; S47（「ハンケル行列」、図7）	確認済	「Hankel 行列」の表記もある。Toeplitz 行列とは一定になる対角線の方向が異なる。
+代数幾何	加群の層	vector bundle	geometric vector bundle; algebraic vector bundle	ベクトル束	局所自由層に対応する、局所的にアファイン空間と同型なスキーム（定義は文献で異なる）	P23（演習 II.5.18、pp.128–129：局所自由層 E に Spec S(E) を対応させる。切断の層は E の双対）; P25（定義 27.6.1：準連接層 E 一般に V(E)=Spec Sym(E)。EGA II 定義 1.7.8 に合わせた用法）; S49（注意2.15）; S50（§5.1）	確認済	日本語文献では局所自由層と同一視して使うことが多い（S49 注意2.15、S50 §5.1）。「幾何学的ベクトル束」の日本語用例は未確認
+代数幾何	加群の層	locally free sheaf	locally free module; locally free O_X-module	局所自由層	局所的に構造層の直和と同型な O_X 加群	P24（演習 5.1.12、p.173）; P23（II.5、p.109）; S49（定義2.12）; S48（p.72 脚注64）	確認済	階数 n のものは「階数 n の局所自由層」。P23 は無限階数も許す
+代数幾何	加群の層	quasi-coherent sheaf	quasi-coherent module; quasi-coherent O_X-module	準連接層	局所的に加群に付随する層と同型な O_X 加群	P24（定義 5.1.4、p.158：局所的に自由層の射の余核）; S48（定義4.25、p.32：アフィン開被覆上で M~ と同型）; S49（定義2.14）	確認済	定義の形は文献で異なるが、スキーム上では同値（P24 定理 5.1.7、S48 命題4.26）
+代数幾何	加群の層	invertible sheaf	invertible module; invertible O_X-module	可逆層	階数 1 の局所自由層	P24（定義 5.1.21、p.165）; P23（II.5、p.109）; S48（13.6 節、p.109）; S50（PDF p.4）	確認済	対応する直線束（line bundle）と同一視することが多い（S50）
+代数学	環論	graded ring	graded algebra; grading	次数付き環	次数ごとの直和分解を持ち、積が次数を加える環	P24（§1.3.2、p.20）; S48（定義4.14、p.30）	確認済	別表記「次数つき環」（S49）。N-次数付きか Z-次数付きかは文献で異なる
+代数学	環論	graded module		次数付き加群	次数付き環上の加群で、次数ごとの直和分解と両立するもの	P24（§1.3.2、p.20：N-次数; §5.1.4、p.164：Z-次数）; S48（定義10.45、p.89）	確認済	
+代数学	環論	homogeneous element	homogeneous	斉次元	次数付き環のある一つの次数の部分に属する元	P24（§1.3.2、p.20）; S48（定義4.14、p.30）	確認済	「i 次の斉次元」（S48）
+代数学	環論	homogeneous ideal		斉次イデアル	斉次元で生成されるイデアル	P24（§2.3.3、p.50）; S48（定義4.14、p.30）	確認済	
+代数幾何	射影スキーム	projective space		射影空間	環上の P^n（アファイン空間の貼り合わせ、または多項式環の Proj）	P24（例 2.3.34、p.50; 例 2.3.39、p.53）; S48（例4.13、p.30）	確認済	P24 は相対次元 n の射影空間（projective space of relative dimension n over A）
+代数幾何	射影スキーム	twisting sheaf	twisting sheaf of Serre; Serre twisting sheaf	twisting sheaf（英語のまま）	Proj 上の可逆層 O(1)（次数を 1 ずらした加群に付随する層）	P23（II.5、p.117）	英語のまま	日本語の教科書・論文での用例は未確認。「ひねり層」（https://math.jp/glossaries/TwG8jsgnP089KkdToMUl、著者不明の用語解説）、「ツイスト層」（Wikipedia「複素射影空間」の Weblio 転載）の表記は見た。S48 定義10.48 は B(n) を「次数付けを n ひねった」と書くが O(1) に名前を付けない。F(n) は P23 で twisted sheaf、P24 定義 5.1.23 で twists of F
