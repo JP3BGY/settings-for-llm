@@ -23,15 +23,15 @@
 代数学	群論	order (of a group)		位数	群の元の個数 |G|	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
 代数学	群論	order (of an element)		位数	g^n = e となる最小の正整数 n	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
 代数学	代数的整数論	order (in an algebra)		整環	代数の中の、格子でもある部分環（整数環の一般化）	S13; S10; P4（定義 10.2.1, p.152）	確認済	群論の order（位数）と訳し分ける
-代数学	代数的整数論	maximal order		極大整環／極大整数環	包含関係について極大な整環	S12	一部確認	S12 は「極大整数環」。「極大整環」は S13 の「整環」からの合成
-代数学	代数的整数論	quaternion algebra		四元数環	体上の 4 次元中心的単純環	S12; S13	確認済	
+代数学	代数的整数論	maximal order		極大整環／極大整数環	包含関係について極大な整環	S51（p.159）; S52（p.101）; S53（p.4, p.5）; S60（p.3, p.8）; S12（p.1）; S13	確認済	S51・S52・S53・S60 は「極大整環」、S12 は「極大整数環」と表記
+代数学	代数的整数論	quaternion algebra		四元数環	体上の 4 次元中心的単純環	S12; S13; S51（pp.159–160）; S52（p.101）; S53（p.4）	確認済	S53 p.4・S55 p.20 では「四元数代数」（S55 は「四元代数」と略記）とも表記
 代数学	代数的整数論	class number		類数	イデアル類の個数（四元数環の整環では左イデアル類の個数）	S12	確認済	
 代数学	代数的整数論	type number		type number（英語のまま）	整環の種（局所同型な整環の集合）に含まれる整環の同型類の個数	S12（p.148：極大整環の場合）; P4（定義 17.4.8, p.274：type set Typ O。§25.4, p.413 で # Typ O を type number と呼ぶ）	英語のまま	S12 も英語表記。極大整環の場合は B^× 共役類の個数
 代数学	代数的整数論	ideal class group	class group	イデアル類群	分数イデアル全体の群を単項イデアル全体で割った群	S10	確認済	
 代数学	代数的整数論	imaginary quadratic field		虚二次体	ℚ(√−d)（d は平方因子をもたない正整数）	S10	確認済	
 数論幾何	楕円曲線・アーベル多様体	isogeny		同種写像	楕円曲線（アーベル多様体）間の、全射で有限の核をもつ射	S7; S8; S16	確認済	× 同位体写像
 数論幾何	楕円曲線・アーベル多様体	isogenous		同種	同種写像が存在する関係	S7	確認済	
-数論幾何	楕円曲線・アーベル多様体	dual isogeny		双対同種（写像）	次数 n の同種写像 φ に対し φ̂∘φ = [n] を満たす同種写像 φ̂	S7	確認済	
+数論幾何	楕円曲線・アーベル多様体	dual isogeny		双対同種写像／双対同種	次数 n の同種写像 φ に対し φ̂∘φ = [n] を満たす同種写像 φ̂	S7; S51（表 6.1, p.160；p.161 注 5）; S52（表 6.1, p.102；p.103 注 5）; S55（p.16）; S60（p.3）; P26（定義 3.13(b)）	確認済	S51・S52・S55・S60 は「双対同種写像」と表記
 数論幾何	楕円曲線・アーベル多様体	supersingular elliptic curve		超特異楕円曲線	標数 p > 0 で、p 捩れ点が O だけである楕円曲線	S8; S12	確認済	
 数論幾何	楕円曲線・アーベル多様体	endomorphism		自己準同型	対象から自分自身への準同型（射）	S16; S9; S10	確認済	
 数論幾何	楕円曲線・アーベル多様体	endomorphism ring		自己準同型環	自己準同型全体が加法と合成でなす環 End(E)	S16; S9; S10	確認済	
@@ -40,10 +40,10 @@
 数論幾何	楕円曲線・アーベル多様体	Vélu's formulas		Vélu の公式	核から同種写像を計算する公式	S9	確認済	
 数論幾何	楕円曲線・アーベル多様体	abelian variety		アーベル多様体	連結かつ完備な群多様体	S7; S12	確認済	
 数論幾何	楕円曲線・アーベル多様体	superspecial abelian variety		超特別アーベル多様体	超特異楕円曲線の積と同型なアーベル多様体	S12（p.148, p.155）	確認済	
-数論幾何	楕円曲線・アーベル多様体	oriented (supersingular elliptic curve)	orientation	向き付けられた（超特異楕円曲線）／向き付け	自己準同型環に関するデータで向き付けられた超特異楕円曲線。向き付けの意味は文献で異なる	S10; P5（定義 3.1：虚二次体 K や整環 O の埋め込み）; P4（定義 42.4.5, p.781：極大整環から F̄_p への環準同型）	確認済	P5 定義 3.1 は K-orientation・O-orientation・primitive を区別し、Colò–Kohel（NutMiC 2019）からの再掲と明記（Colò–Kohel の原典は未確認）。トポロジーの oriented（向き付けられた多様体など）とは別の行で扱う
+数論幾何	楕円曲線・アーベル多様体	oriented (supersingular elliptic curve)	orientation	向き付けられた（超特異楕円曲線）／向き付け／向き	自己準同型環に関するデータで向き付けられた超特異楕円曲線。向き付けの意味は文献で異なる	S10; S51（§6.2.1.2, p.163：「向き」（orientation）・向き付けられた楕円曲線）; P5（定義 3.1：虚二次体 K や整環 O の埋め込み）; P4（定義 42.4.5, p.781：極大整環から F̄_p への環準同型）; P26（定義 8.1(a)：主偏極アーベル多様体の向き）	確認済	P5 定義 3.1 は K-orientation・O-orientation・primitive を区別し、Colò–Kohel（NutMiC 2019）からの再掲と明記（Colò–Kohel の原典は未確認）。トポロジーの oriented（向き付けられた多様体など）とは別の行で扱う。P26 定義 8.1 では J† = −J かつ J² = −D なる自己準同型も orientation と呼ぶ、× 配向
 数論幾何	楕円曲線・アーベル多様体	isogeny graph		同種写像グラフ	楕円曲線の同型類を頂点、同種写像を辺とするグラフ	S9	確認済	
 数論幾何	楕円曲線・アーベル多様体	rapid mixing		急攪拌性	ランダムウォークの分布が少ない歩数で定常分布に近づく性質	S9	確認済	
-数論幾何	楕円曲線・アーベル多様体	Deuring correspondence		Deuring 対応	超特異楕円曲線と四元数環の極大整環の対応	—	未確認	
+数論幾何	楕円曲線・アーベル多様体	Deuring correspondence		Deuring 対応／デューリング対応	超特異楕円曲線と四元数環の極大整環（および同種写像とイデアル）の対応	S51（§6.1.5.1, pp.158–160, 表 6.1）; S52（§6.1.2.1, pp.101–102, 表 6.1）; S53（p.4）; S55（p.10）	確認済	S51・S52・S53 は「Deuring 対応」と表記（構成的 Deuring 対応も含む）
 暗号理論	安全性の定義	negligible (function)	negl; negligible function	無視可能（関数）	任意の多項式の逆数より漸近的に小さい関数	S25（記事名「無視可能函数」）; S26; S27	確認済	× 無視できる（関数）（S1・安永憲司「一方向性関数」講義資料の定義 7・光成滋生「暗号理論・数学の基礎」に用例はあるが、ユーザーの指摘により使わない。2026-11-22）。「確率が無視可能」「無視可能な程度」のようにも使う
 暗号理論	擬似ランダム性	pseudorandom function	PRF; pseudo-random function; pseudorandom function family	擬似ランダム関数（族）	鍵を一様に選ぶと、オラクルとしてランダム関数と識別できない関数族	S24（p. 1 の定義）	確認済	初出で定義（定義域・値域・識別の条件）を述べる。ユーザーの指摘による（2026-11-16）
 暗号理論	擬似ランダム性	puncturable PRF	puncturable pseudorandom function; punctured key	puncturable PRF（英語のまま）	1 点を除いて関数値を計算できる鍵（punctured key）を作れる擬似ランダム関数	https://eprint.iacr.org/2023/664（§2）	英語のまま	日本語の用例は未確認。初出で定義を述べる
@@ -79,7 +79,7 @@
 暗号理論	ゼロ知識証明	zero-knowledge proof	ZKP	ゼロ知識証明／ゼロ知識対話証明	命題が真であること以外の情報を検証者に与えない証明	S5; S1	確認済	
 暗号理論	ゼロ知識証明	soundness error		健全性誤り／健全性のエラー	偽の命題が受理される確率の上界	S6; S5	確認済	× 健全性誤差
 暗号理論	ゼロ知識証明	argument system	argument	アーギュメント	健全性を計算量的に制限された証明者に対してのみ要求する対話証明	S1	確認済	複素数の argument（偏角）、関数の argument（引数）とは別
-暗号理論	ゼロ知識証明	honest-verifier zero-knowledge	HVZK	正直な検証者に対するゼロ知識性	プロトコルに従う検証者に対してのみのゼロ知識性	—	説明的訳	
+暗号理論	ゼロ知識証明	honest-verifier zero-knowledge	HVZK	正直な検証者に対するゼロ知識性／正直検証者ゼロ知識／オネスト検証者ゼロ知識性	プロトコルに従う検証者に対してのみのゼロ知識性	S64（p.6：特殊オネスト検証者ゼロ知識性 (Special Honest Verifier Zero Knowledge)）; P28（pp.21–22）	一部確認	S64 は Special HVZK を「特殊オネスト検証者ゼロ知識性」と表記。「正直な検証者に対するゼロ知識性」は説明的表記。略称 HVZK
 暗号理論	ゼロ知識証明	accept		受理（する）	検証者が証明を正しいと判定すること	S6; S2	確認済	
 暗号理論	ゼロ知識証明	reject		拒否（する）／拒絶（する）	検証者が証明を正しくないと判定すること	S6; S2	確認済	
 暗号理論	ゼロ知識証明	Fiat–Shamir transform	Fiat–Shamir heuristic; Fiat–Shamir transformation	Fiat–Shamir 変換	検証者の乱数をハッシュ値で置き換えて public-coin の対話証明を非対話化する変換	—	未確認	
@@ -180,3 +180,43 @@
 代数学	環論	homogeneous ideal		斉次イデアル	斉次元で生成されるイデアル	P24（§2.3.3、p.50）; S48（定義4.14、p.30）	確認済	
 代数幾何	射影スキーム	projective space		射影空間	環上の P^n（アファイン空間の貼り合わせ、または多項式環の Proj）	P24（例 2.3.34、p.50; 例 2.3.39、p.53）; S48（例4.13、p.30）	確認済	P24 は相対次元 n の射影空間（projective space of relative dimension n over A）
 代数幾何	射影スキーム	twisting sheaf	twisting sheaf of Serre; Serre twisting sheaf	twisting sheaf（英語のまま）	Proj 上の可逆層 O(1)（次数を 1 ずらした加群に付随する層）	P23（II.5、p.117）	英語のまま	日本語の教科書・論文での用例は未確認。「ひねり層」（https://math.jp/glossaries/TwG8jsgnP089KkdToMUl、著者不明の用語解説）、「ツイスト層」（Wikipedia「複素射影空間」の Weblio 転載）の表記は見た。S48 定義10.48 は B(n) を「次数付けを n ひねった」と書くが O(1) に名前を付けない。F(n) は P23 で twisted sheaf、P24 定義 5.1.23 で twists of F
+数論幾何	楕円曲線・アーベル多様体	skew endomorphism	skew (endomorphism)	（Rosati 対合に関して）反対称な自己準同型／跡 0 の自己準同型	随伴（Rosati 対合）に対し J† = −J を満たす自己準同型（楕円曲線では跡 0 の自己準同型・純虚四元数に相当）	P26（定義 8.1(a), §8.1）; S58（定義 3.18, p.43：Rosati 対合）; S65（純虚四元数）	説明的訳	日本語の定訳は未確認のため、楕円曲線では「跡 0（トレース 0）の自己準同型」、一般の主偏極アーベル多様体では「Rosati 対合に関して J† = −J を満たす自己準同型（反対称な自己準同型）」と説明的に訳す、× 歪自己準同型
+量子計算	基礎	superposition	quantum superposition; superposition state	重ね合わせ／重ね合わせ状態	量子状態を基底状態の複素線型結合で表したもの	S51（§1.1, p.3；§6.1.4.3, p.158）; S52（§1.1.1, p.3）; S57（p.7）; P26（§4）	確認済	× 超位置
+代数幾何	多様体・代数群	tangent map	differential (of a map)	接写像	写像 ψ : V → W が接空間（群多様体では Lie 代数 Lie(V) → Lie(W)）に誘導する線型写像 dψ	S63（§4, p.5, p.7）; S67（記事本文）; P26（定義 3.13(b), 定義 3.19(b)）	確認済	楕円曲線（dim = 1）では接空間が 1 次元のため不変微分によるスカラー倍 dψ ∈ F_q として現れるが、訳語自体は「接写像」とする、× 接スカラー
+代数学	線型代数	signature (of a quadratic or Hermitian form)	signature	符号数	実二次形式やエルミート形式の標準形における正・負の固有値の個数の組（またはその差）	S62（付録F, p.87：二次形式の「符号数」）; S66（符号数 (3,1)）; P26（定義 8.1(a), §8.1）	確認済	暗号理論の signature（電子署名／デジタル署名）および置換の signature（符号）と訳し分ける。P26 定義 8.1 では J の接写像 dJ の固有値重複度としての signature (g, 0) に用いる
+数論幾何	楕円曲線・アーベル多様体	principally polarized abelian variety	ppav; principally polarised abelian variety	主偏極アーベル多様体／主偏極付きアーベル多様体	主偏極（双対アーベル多様体への偏極のうち同型なもの）を備えたアーベル多様体	S12（p.1）; S58（定義 2.8, p.28）; S59（定義 11.3.4, p.7）; P26（定義 3.19(a)）; P27（§2.4, p.12）	確認済	英綴りは principally polarised abelian variety
+数論幾何	楕円曲線・アーベル多様体	principal polarization	principal polarisation	主偏極	豊富直線束から定まる同種写像 φ_L : A → A∨（偏極）のうち、同型となるもの	S58（定義 2.8, p.28）; P26（定義 3.19(a)）	確認済	英綴りは principal polarisation
+数論幾何	楕円曲線・アーベル多様体	Rosati involution		Rosati 対合／ロサティ対合	偏極 φ_L : A → A∨ を用いて f ↦ φ_L^{-1} ∘ f∨ ∘ φ_L で定まる End^0(A) 上の反自己同型対合	S58（§3.3, 定義 3.18, pp.43–44）; P26（定義 3.19(b)）	確認済	S58 は「Rosati 対合」、Wikipedia「アーベル多様体」は「ロサティ対合」と表記
+数論幾何	楕円曲線・アーベル多様体	separable isogeny		分離的同種写像／分離的な同種写像	誘導する関数体の拡大が分離拡大である同種写像（次数が核の点数と一致）	S55（p.22）; S8（p.5）; S51（p.162：分離的な部分）; P26（命題 4.2 証明）	確認済	同種写像の分離性については separable も参照
+数論幾何	楕円曲線・アーベル多様体	separable (isogeny / morphism)	separable	分離的	対応する関数体の拡大 K(E′)/φ*(K(E)) が分離拡大である性質	S8（定義 5, p.5）; S51（p.162）; S55（p.22）; P26（命題 4.2 証明）	確認済	体拡大の separable（分離的拡大・分離拡大）も同じ訳語
+数論幾何	楕円曲線・アーベル多様体	inseparable (isogeny / morphism)	inseparable	非分離的／非分離	分離的でない性質（楕円曲線の同種写像ではフロベニウス写像を経由することと同値）	S8（定義 5, p.5）; P26（命題 4.2 証明）	確認済	S8 定義 5 の見出しは「（分離，非分離）」
+数論幾何	楕円曲線・アーベル多様体	purely inseparable (isogeny / morphism)	purely inseparable	純非分離的	関数体の拡大が純非分離拡大である性質（楕円曲線では p 乗フロベニウス写像の反復）	S51（p.162：純非分離的な部分）; S60（命題 1.25・定理 1.26, p.8）	確認済	
+数論幾何	楕円曲線・アーベル多様体	Frobenius endomorphism	Frobenius map; Frobenius morphism	フロベニウス自己準同型／フロベニウス写像／Frobenius 準同型	標数 p の有限体 F_q 上定義された多様体の座標を p 乗（または q 乗）に写す射・自己準同型	S51（p.162）; S56（p.27）; S60（p.5, p.8）; P26（定義 3.13(c)）	確認済	p 乗 Frobenius 写像 Fr: E → E^{(p)} と q 乗 Frobenius 自己準同型を文脈で区別する
+代数学	代数的整数論	conductor (of an order)	conductor	導手	代数体 k の整環 R に含まれる O_k のイデアルのうち包含関係で最大のもの（虚二次整環では指数 [O_k : R] なる正整数 f で表す）	S38（定義 9.3, p.53）; P27（p.14, p.69）	確認済	楕円曲線の導手（S60 §1.11, p.17）や指標・モジュラー形式の導手（P26 §3.5 等）も同じ「導手」と訳すが、対象が異なる
+代数学	代数的整数論	discriminant (of an order / number field)	discriminant	判別式	整数環やイデアルの Z-基底 {α_i} に対する行列 (Tr(α_i α_j)) の行列式（四元数環では慣例に注意）	S38（定義 4.5, p.32）; S12（p.3）; S51（p.160）; S52（p.103）	確認済	S12 p.3 は四元数環の判別式について、通常の det(Tr(ω_i ω_j)) = D² ではなく D を判別式と呼ぶ慣例を注記している
+代数学	代数的整数論	ramified	ramify; ramification	分岐する／分岐	体の拡大で素数 p 上の素イデアルに分岐指数 e_i > 1 のものがあること、または四元数環が素点 v で斜体となること	S38（定義 9.1, p.51）; S51（p.160）; S52（p.101）; S53（p.4）; S60（定理 1.28, p.8）; S61（定理 3.2.6, p.47；§3.4, p.57）; P26（§1.4）	確認済	反対の概念は「不分岐（unramified）」。四元数環 B_{p,∞} では「p と ∞ で分岐する」と表現する
+代数学	代数的整数論	inert	p-inert	惰性する／惰性	代数体拡大（特に二次体拡大）で有理素数 p がそのまま素イデアル（既約元）にとどまること	S61（定理 3.2.6, p.47；§3.4, p.57）; P26（§1.3, §1.4, §8.1）	確認済	p-inert のような英語合成語は「p が惰性する」と訳す、× p-惰性
+代数学	代数的整数論	split (prime / quaternion algebra)	split	分解する／分解	代数体拡大で素数 p が複数の素イデアルの積に分かれること、または四元数環が素点で 2 次行列環に同型となること	S61（定理 3.2.6, p.47；§3.4, p.57）	確認済	一般の拡大では「完全分解（completely split）」と区別する。p-split のような合成語は「p が分解する」と訳す
+代数学	代数的整数論	completely split	split completely	完全分解する／完全分解	n 次拡大 k/Q で素数 p が分岐指数・剰余次数すべて 1 の n 個の異なる素イデアルの積に分かれること	S38（定義 9.1, p.51）; S61（§3.4, p.57；p.77）	確認済	
+数論幾何	楕円曲線・アーベル多様体	special extremal	special extremal order; special extremal elliptic curve	特殊極値的	小判別式の虚二次整環 O ⊂ O_0 ∩ Q[i] による部分整環 O + jO ⊂ O_0（直交分解）を含む B_{p,∞} の極大整環、およびそれを自己準同型環にもつ超特異楕円曲線	S51（§6.1.2, p.154；§6.1.5.2, p.160）; S52（§6.1.2.2, p.103）; S53（定義 3, p.5）	確認済	S51・S52 は「特殊極値的（special extremal）」と表記。S53 は英語のまま special extremal と表記
+数論幾何	楕円曲線・アーベル多様体	Kani's lemma	Kani's theorem	Kani の補題／カニの補題	次数が互いに素で和が N となる楕円曲線間の同種写像の組を、積アーベル曲面間の (N, N)-同種写像に埋め込む結果	S51（§6.1.2, p.154）; S52（§6.4, p.107）; S54（p.6：Kani's theorem）; P26（§3.3）	確認済	S51・S52 は「Kani の補題」と表記
+数論幾何	楕円曲線・アーベル多様体	Richelot isogeny		Richelot 同種写像／リシュロ同種写像	主偏極アーベル曲面（種数 2 曲線のヤコビ多様体や楕円曲線の積）間の (2, 2)-同種写像	S51（§6.1.2, p.154）; S55（pp.48–50 参考文献）	確認済	S51 は「Richelot 同種写像」と表記
+数論幾何	楕円曲線・アーベル多様体	theta structure	symmetric theta structure	テータ構造／theta 構造	主偏極アーベル多様体の射影埋め込み（theta model）を定めるレベル構造	P26（§19）; P27（p.20）; P28（p.19）; S58（p.28：「theta 関数」のみ確認）	一部確認	日本語一次資料では「theta 関数」のみ確認。定訳として確立した用例が確認できなければ theta structure と併記する
+数論幾何	楕円曲線・アーベル多様体	theta coordinates	theta coordinate	テータ座標／theta 座標	対称テータ構造（レベル 2 や 4 など）によりアーベル多様体の点を表す射影座標	P26（定義 22.5）; P27（p.17）; P28（p.29）; S58（p.28：「theta 関数」のみ確認）	一部確認	日本語一次資料では「theta 関数」のみ確認。定訳として確立した用例が確認できなければ theta coordinates と併記する
+代数学	代数的整数論	smooth (integer / number)	B-smooth; smooth	平滑／B-平滑／スムーズ	素因数がすべて所定の限界 B 以下である整数（B-smooth）	S51（§6.1.2, p.154；定義 6.10, p.160）; S52（定義 6.3, p.103；p.107）; S53（p.8）; S54（p.2, p.7）	確認済	代数幾何の smooth（滑らか／平滑）とは別概念。S51・S52 は「平滑」、S53・S54 は英語のまま smooth と表記
+代数学	代数的整数論	powersmooth (integer / number)	B-powersmooth; powersmooth; power-smooth	べき平滑／B-べき平滑	素因数分解 ∏ ℓ_i^{e_i} において各素数冪 ℓ_i^{e_i} がすべて B 未満（または以下）である整数	S51（§6.3.1.1, p.166 注 6）; S52（§6.3.1, p.104 注 6）; S53（p.10：power smooth numbers）	確認済	「冪平滑」と漢字表記することもある
+暗号理論	同種写像暗号	supersingular endomorphism ring problem	EndRing; endomorphism ring problem	自己準同型環計算問題／超特異自己準同型環計算問題	与えられた超特異楕円曲線 E に対して、その自己準同型環 End(E)（の基底）を計算する問題	S51（§6.1.5.1, 定義 6.9, p.159）; S52（§6.1.2.1, 定義 6.2, p.101）; P26（定義 1.1(b)）	確認済	S51 定義 6.9・S52 定義 6.2 の見出しは「自己準同型環計算問題」。本文 p.159 では「（超特異）自己準同型環計算問題」とも記す
+暗号理論	同種写像暗号	masked torsion	masked torsion point images; torsion masking	ねじれ点隠蔽／捩れ点隠蔽	SIDH 攻撃回避のため、公開されるねじれ点の像を未知のスカラー倍で隠す手法（M-SIDH など）	S51（§6.2.2.1, p.163：「ねじれ点隠蔽型（masked torsion point images）」）	確認済	
+暗号理論	同種写像暗号	masked degree	masked-degree	次数隠蔽	SIDH 攻撃回避のため、秘密同種写像の次数を隠す手法（MD-SIDH など）	S51（§6.2.2.1, p.163：「次数隠蔽型（masked-degree）」）	確認済	
+暗号理論	同種写像暗号	cryptographic group action	one-way group action	暗号学的群作用／一方向性群作用	計算は効率的だが逆向き（群元の復元）が計算量的に困難な群作用（ハード等質空間）	S51（§6.1.4, §6.1.4.1, p.156）; S52（p.54, p.107）	確認済	S51 §6.1.4.1 は「一方向性群作用（または暗号学的群作用）」と併記
+暗号理論	同種写像暗号	effective group action	EGA	有効群作用	群元の一様サンプリングや任意の元による作用が効率的に計算できる一方向性群作用（例：CSI-FiSh）	S51（§6.1.4.1, p.156）	確認済	略称 EGA
+暗号理論	同種写像暗号	restricted effective group action	REGA	制限的有効群作用	限られた生成元の小さな指数積など、一部の群元についてのみ作用を効率的に計算できる一方向性群作用（例：CSIDH）	S51（§6.1.4.1, p.156）	確認済	略称 REGA
+暗号理論	同種写像暗号	vectorization problem	group action inverse problem; GAIP; CSIDH-EGA-DL	ベクトル化問題	群作用の軌道上の 2 点 x, g*x から群元 g を求める問題（離散対数問題の群作用版）	S51（§6.1.4.2, pp.156–157：CSIDH ベクトル化問題）; P26（§1.4）	確認済	S51 では CSIDH-(R)EGA-DL 問題の別名として記載
+暗号理論	同種写像暗号	parallelization problem	CSIDH-EGA-CDH	並列化問題	群作用の軌道上の x, g*x, h*x から (gh)*x を求める問題（CDH 問題の群作用版）	S51（§6.1.4.2, pp.156–157：CSIDH 並列化問題）	確認済	S51 では CSIDH-(R)EGA-CDH 問題の別名として記載
+暗号理論	同種写像暗号	module action	rank-2 module action; Hermitian module action	加群作用	環上の加群（やエルミート加群）の作用に基づく暗号学的構成（従来のイデアル類群作用をランク 1 とみなす拡張）	S51（§6.2.1.2, p.163）; P27（p.2, p.5, §2.4 p.12）	確認済	
+暗号理論	同種写像暗号	class group action	ideal class group action	イデアル類群作用／類群作用	虚二次整環などのイデアル類群 cl(O) が楕円曲線（やアーベル多様体）の集合に推移的に作用する群作用	S51（§6.1.4.3, p.158）; P27（pp.9–10）	確認済	イデアル類群自体は代数的整数論の ideal class group を参照
+暗号理論	暗号プロトコル	non-interactive key exchange	NIKE	非対話型鍵共有／非対話型鍵共有法	相手の公開鍵と自分の秘密鍵だけで（対話なしに）共通鍵を計算する鍵共有方式	S8（§5, p.6：非対話型鍵共有法）; P27（pp.1–2, p.5）	確認済	略称 NIKE
+暗号理論	暗号プロトコル	key encapsulation mechanism	KEM	鍵カプセル化メカニズム／鍵カプセル化方式	公開鍵で共通鍵とその暗号文（カプセル）を生成し、秘密鍵で復号して共通鍵を共有する仕組み	S51（p.73：鍵カプセル化メカニズム；p.113：鍵カプセル化方式）; S52（p.69：鍵カプセル化方式）; S54（p.2：KEM）; S56（p.16：SIKE.KEM）	確認済	S51 では「鍵カプセル化メカニズム」と「鍵カプセル化方式」が混在。略称 KEM
+暗号理論	安全性の定義	existential unforgeability under chosen-message attack	EUF-CMA; EUF-CMA security	選択文書攻撃に対する存在的偽造不可能性／選択文書攻撃に対して存在的偽造不可	任意に選んだ文書への署名を得た攻撃者でも、新しい文書に対する有効な署名を偽造できないという署名方式の安全性	S51（§6.2.3.1, p.164）; S52（p.8, p.105）; P28（pp.26–27）	確認済	「選択メッセージ攻撃に対する存在的偽造不可能性」とも訳す（CRYPTREC 2022 会議資料でも使用）。略称 EUF-CMA
+暗号理論	ゼロ知識証明	statistical zero-knowledge	SZK	統計的ゼロ知識／統計的ゼロ知識性	実際のビューとシミュレータの出力の統計的距離（全変動距離）が無視可能であるゼロ知識性	S1（§3, p.4）; P28（p.22：statistically honest-verifier zero-knowledge）	確認済	S1 は完全（perfect）／統計的（statistical）／計算量的（computational）ゼロ知識の三つを並列に挙げている
+暗号理論	ゼロ知識証明	special soundness		特殊健全性	Σプロトコル等で、同じコミットメントと異なる 2 つのチャレンジに対する受理可能な応答の組から証人を効率的に抽出できる性質	S64（p.6：特殊健全性 (Special Soundness)）	確認済	

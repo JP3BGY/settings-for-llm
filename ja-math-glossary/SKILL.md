@@ -5,7 +5,7 @@ description: 数学（代数・数論幾何・確率論・グラフ理論・計�
 
 # 英日対訳辞書：数学（暗号理論・計算量理論を含む）
 
-版：2.12（2026-12-22）。辞書本体は `data/glossary.tsv`、出典は `data/sources.tsv`、日本語の異表記は `data/variants.tsv`。`data/` にまだ入っていない更新は、末尾の「追補」にある。辞書は `data/glossary.tsv` と追補を合わせて 181 語。本文で確認した用例は `data/corpus.tsv` に蓄積する。
+版：2.13（2026-12-22）。辞書本体は `data/glossary.tsv`、出典は `data/sources.tsv`、日本語の異表記は `data/variants.tsv`。`data/` にまだ入っていない更新は、末尾の「追補」にある。辞書は `data/glossary.tsv` と追補を合わせて 221 語。本文で確認した用例は `data/corpus.tsv` に蓄積する。
 
 ## 手順
 
@@ -55,6 +55,11 @@ description: 数学（代数・数論幾何・確率論・グラフ理論・計�
 | functionality（入力の組を出力の組に写す写像として定義されている場合。例：IKOS §2.3 の n-party functionality） | 関数／（n 者）関数 | ファンクショナリティ | 暗号理論/マルチパーティ計算 |
 | ideal functionality（理想的な機械を指す場合。reactive functionality を含む） | ideal functionality（英語のまま） | ファンクショナリティ | 暗号理論/マルチパーティ計算 |
 | negligible (function) | 無視可能（関数） | 無視できる（関数） | 暗号理論/安全性の定義 |
+| oriented (supersingular elliptic curve) / orientation | 向き付けられた（超特異楕円曲線）／向き付け／向き | 配向 | 数論幾何/楕円曲線・アーベル多様体 |
+| skew endomorphism | （Rosati 対合に関して）反対称な自己準同型／跡 0 の自己準同型（説明的訳） | 歪自己準同型 | 数論幾何/楕円曲線・アーベル多様体 |
+| superposition | 重ね合わせ／重ね合わせ状態 | 超位置 | 量子計算/基礎 |
+| tangent map | 接写像 | 接スカラー | 代数幾何/多様体・代数群 |
+| p-inert (inert) | p が惰性する（惰性する） | p-惰性 | 代数学/代数的整数論 |
 
 ### 番号付き項目の日本語表記
 
