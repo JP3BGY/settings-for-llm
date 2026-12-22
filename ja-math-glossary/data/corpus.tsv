@@ -55,3 +55,110 @@ projective space	代数幾何	P24	例 2.3.34、p.50	en	projective space (of rela
 projective space	代数幾何	S48	例4.13、p.30	ja	射影空間(projective space)	Spec A[t_0/t_i,…,t_n/t_i] の貼り合わせ。Proj A[t_0,…,t_n] と同型	英日併記を本文で確認
 twisting sheaf	代数幾何	P23	II.5、p.117	en	twisting sheaf of Serre	Proj S 上の O_X(1)=S(1)~	定義を確認
 twisting sheaf	代数幾何	S48	定義10.48、p.89	ja	（名称なし）O(n)	B(n)~ を O(n) と書く。B(n) を「次数付けを n ひねった」と書くが O(1) に名前を付けない	日本語の名称は本文で確認できず
+orientation	数論幾何	S51	§6.2.1.2, p.163（PDF p.170）	ja	「向き」（orientation）、向き付けられた楕円曲線	OSIDH 鍵共有および SCALLOP における楕円曲線の付加情報への群作用	英日併記を本文で確認
+orientation	数論幾何	P26	§8.1, 定義 8.1(a)	en	orientation (of U, by Z[sqrt(-D)])	主偏極アーベル多様体 U 上で J† = −J かつ J² = −D を満たす自己準同型 J	定義を確認
+skew endomorphism	数論幾何	P26	§8.1, 定義 8.1(a)	en	skew (endomorphism)	主偏極アーベル多様体上で随伴（Rosati 対合）に対し J† = −J を満たす自己準同型	定義を確認
+skew endomorphism	代数的整数論	S65	記事本文	ja	純虚四元数	スカラー部が 0（跡 0・共役で符号反転）の四元数（楕円曲線上の skew endomorphism の代数側の対応物）	関連概念の日本語表記を確認（skew endomorphism 自体の定訳は未確認）
+superposition	量子計算	S51	§1.1, p.3（PDF p.10）	ja	重ね合わせ	量子コンピュータが計算に用いる量子力学的現象	日本語用例を本文で確認
+superposition	量子計算	S51	§6.1.4.3, p.158（PDF p.165）	ja	楕円曲線重ね合わせ複製問題（Elliptic Curve Superposition Duplication Problem）	量子マネーの安全性に関わる計算問題名	英日対応を本文で確認
+superposition	量子計算	S52	§1.1.1, p.3（PDF p.8）	ja	重ね合わせ	量子コンピュータが用いる量子的な物理現象	日本語用例を本文で確認
+superposition	量子計算	S57	スライド p.7	ja	重ね合わせ	量子情報処理で用いる量子力学の原理	日本語用例を本文で確認
+superposition	量子計算	P26	§4（見出し）	en	superpositions of isogenies	楕円曲線間の同種写像に関する量子重ね合わせ状態	英語用法を確認
+tangent map	代数幾何	S63	§4, p.5・p.7	ja	接写像	多様体間の C∞ 級写像 F : M → N が各点の接空間に誘導する線型写像 F_* : T_x M → T_{F(x)} N	日本語定義を確認
+tangent map	代数幾何	S67	記事本文	ja	接写像 (tangent map)	可微分多様体の写像の微分 dφ : TM → TN	英日併記を確認
+tangent map	数論幾何	P26	§3.3 定義 3.13(b)；§3.4 定義 3.19(b)	en	tangent map	群多様体（アーベル多様体・楕円曲線）の準同型 ψ : V → W が誘導する Lie 代数間の写像 dψ : Lie V → Lie W（楕円曲線では不変微分の引き戻しの係数スカラー）	定義を確認
+signature	線型代数	S62	付録F, pp.86–88	ja	「符号数」（付録F 見出しは「二次形式の符号」）	実二次形式を Lagrange–Sylvester の定理で対角化した際の正・負成分の個数	日本語用例を本文で確認（置換の符号 signature とは別概念）
+signature	線型代数	S66	記事本文	ja	符号数 (3,1)	不定値内積空間（ミンコフスキー空間）における各符号の指数	日本語用例を確認
+signature	数論幾何	P26	§8.1, 定義 8.1(a)	en	signature (g, 0)	主偏極アーベル多様体の向き J に対し dJ がスカラーであること（固有値重複度としての符号数）	英語用法を確認
+principally polarized abelian variety	数論幾何	S58	定義 2.8, p.28（PDF p.8）	ja	主偏極付き Abel 多様体 (principally polarized Abelian variety, p.p. AV)	同型な偏極（主偏極）との組 (A, φ_L)	英日併記を本文で確認
+principally polarized abelian variety	数論幾何	S59	定義 11.3.4, p.7	ja	主偏極 Abel 多様体 (principally polarized abelian variety)	(1, 1, …, 1) 型の偏極 Abel 多様体	英日併記を本文で確認
+principally polarized abelian variety	数論幾何	S12	p.1–2	ja	主偏極アーベル多様体	偏極が主偏極である超特異アーベル多様体のモジュライ上の点	日本語用例を本文で確認
+principally polarized abelian variety	数論幾何	P26	§3.4, 定義 3.19(a)	en	maximal ppav (principally polarized abelian variety)	主偏極 λ_V を備えた極大アーベル多様体 V	定義を確認
+principally polarized abelian variety	数論幾何	P27	§2.4, p.12	en	principally polarised abelian varieties (PPAVs)	偏極付き同種写像を計算する対象（英綴り）	英綴りと略称を確認
+principal polarization	数論幾何	S58	定義 2.8, p.28（PDF p.8）	ja	主偏極 (principal polarization)	豊富直線束 L から定まる偏極 φ_L : A → A∨ のうち同型であるもの	英日併記を本文で確認
+principal polarization	数論幾何	P26	§3.4, 定義 3.19(a)	en	principal polarization	主偏極アーベル多様体に備わる主偏極 λ_V	英語用法を確認
+Rosati involution	数論幾何	S58	§3.3, 定義 3.18, pp.43–44（PDF pp.23–24）	ja	Rosati 対合 (Rosati involution)	偏極付き Abel 多様体 (A, φ_L) の End^0(A) 上の反準同型 f ↦ φ_L^{-1} ∘ t_f ∘ φ_L	英日併記を本文で確認
+Rosati involution	数論幾何	P26	§3.4, 定義 3.19(b)	en	Rosati involution	主偏極アーベル多様体の自己準同型環上の随伴 ψ ↦ ψ† = λ_V^{-1} ψ∨ λ_V	英語用法を確認
+separable isogeny	数論幾何	S55	スライド p.22	ja	分離的同種写像	楕円曲線 E と有限部分群 G に対し核 G・次数 #G をもつ同種写像 φ_G : E → E′	日本語用例を本文で確認
+separable	数論幾何	S8	§5, 定義 5, p.5	ja	分離的	同種写像 φ : E → E′ で K(E′) が φ*(K(E)) の分離拡大体である性質	日本語定義を本文で確認
+separable	数論幾何	S51	p.162（PDF p.169）	ja	分離的な部分	整イデアル a の定める同種写像 φ_a の分離的部分	日本語用例を本文で確認
+inseparable	数論幾何	S8	§5, 定義 5, p.5	ja	非分離	定義 5 の見出し「（分離，非分離）」における分離的でない同種写像	日本語表記を本文で確認
+inseparable	数論幾何	P26	§4.1, 命題 4.2 証明	en	inseparable	dψ = 0 すなわち次数 p のフロベニウス写像 Fr を経由する同種写像	英語用法を確認
+purely inseparable	数論幾何	S51	p.162（PDF p.169）	ja	純非分離的な部分	同種写像 φ_a のうちフロベニウス写像 π の r 回反復で与えられる部分	日本語用例を本文で確認
+purely inseparable	数論幾何	S60	命題 1.25・定理 1.26, p.8	ja	純非分離的	超特異性の特徴付けにおける [p] および φ̂ の純非分離性	日本語用例を本文で確認
+Frobenius endomorphism	数論幾何	S51	p.162（PDF p.169）	ja	p 乗フロベニウス写像	F_p 上定義された楕円曲線の座標を p 乗する写像 π	日本語用例を本文で確認
+Frobenius endomorphism	数論幾何	S56	スライド p.27	ja	p-Frobenius 写像	(X:Y:Z) ↦ (X^p:Y^p:Z^p) で与えられる写像 π_p	日本語用例を本文で確認
+Frobenius endomorphism	数論幾何	S60	p.5・p.8	ja	q-乗 Frobenius 準同型／p-乗 Frobenius 写像	F_q 上の (x, y) ↦ (x^q, y^q) および p 乗写像 φ : E → E^{(p)}	日本語用例を本文で確認
+Frobenius endomorphism	数論幾何	P26	§3.3, 定義 3.13(c)	en	p-power Frobenius map	Fr : E → E^{(p)}（その双対が Verschiebung）	英語用法を確認
+dual isogeny	数論幾何	S51	表 6.1, p.160（PDF p.167）；p.161 注 5	ja	双対同種写像	Deuring 対応において共役イデアルに対応する同種写像 φ̂	日本語用例を本文で確認
+dual isogeny	数論幾何	S55	スライド p.16	ja	双対同種写像	n-同種写像 f に対し f̂ ∘ f = [n] を満たす一意の f̂	日本語用例を本文で確認
+dual isogeny	数論幾何	S60	p.3	ja	双対同種写像 (the dual isogeny)	λ̂ ∘ λ = [n]_E, λ ∘ λ̂ = [n]_{E′} を満たす同種写像	英日併記を本文で確認
+conductor	代数的整数論	S38	定義 9.3, p.53	ja	導手	代数体 k の整環 R に含まれる O_k のイデアルで包含関係について最大のもの	日本語定義を本文で確認
+conductor	代数的整数論	P27	p.14, p.69	en	conductor (ideal / of an order)	虚二次体 K の整環 S = Z[sqrt(-p)] の導手 2、または導手イデアル f	英語用法を確認
+conductor	数論幾何	S60	§1.11, p.17	ja	導手 (conductor)	代数体上の楕円曲線 E/K の導手 N_{E/K}（整環の導手とは別対象）	参考：別対象の同名用語
+discriminant	代数的整数論	S38	定義 4.5, p.32	ja	判別式	n 次体 k のイデアル a の Z-基底に対する det(Tr_{k/Q}(α_i α_j))	日本語定義を本文で確認
+discriminant	代数的整数論	S51	§6.1.5.2, p.160（PDF p.167）	ja	判別式	特殊極値的整環の定義に現れる「最小判別式の 2 次整環」	日本語用例を本文で確認
+discriminant	代数的整数論	S12	p.3	ja	判別式	四元数環の極大整環における通常の判別式 D² と、D 自体を判別式と呼ぶ慣例の説明	日本語用例・慣例の注記を確認
+maximal order	代数的整数論	S51	§6.1.5.1, p.159（PDF p.166）	ja	極大整環	四元数環の整環の中で包含関係に関して極大なもの	日本語定義を本文で確認
+maximal order	代数的整数論	S52	§6.1.2.1, p.101（PDF p.106）	ja	極大整環	B_{p,∞} の包含関係に関して極大な整環	日本語定義を本文で確認
+maximal order	代数的整数論	S53	スライド p.4・p.5（PDF p.8–9）	ja	極大整環	Deuring 対応で超特異楕円曲線の End(E) に対応する B_{p,∞} の極大整環	日本語用例を本文で確認
+maximal order	代数的整数論	S60	定理 1.2, p.3；定理 1.28, p.8	ja	極大整環	超特異楕円曲線の準同型環として現れる 4 元数環の極大整環	日本語用例を本文で確認
+quaternion algebra	代数的整数論	S51	§6.1.5.1, p.159–160	ja	四元数環	素数 p と ∞ のみで分岐する Q 上の四元数環 B_{p,∞}	日本語用例を本文で確認
+quaternion algebra	代数的整数論	S53	スライド p.4（PDF p.8）	ja	四元数代数	p と ∞ で分岐する Q 上の四元数代数 B_{p,∞}	異表記を確認
+ramified	代数的整数論	S38	定義 9.1, p.51	ja	分岐する	素イデアルまたは素数 p の分岐指数 e_i > 1 であるとき	日本語定義を本文で確認
+ramified	代数的整数論	S51	p.160（PDF p.167）	ja	分岐する	標数 p と ∞ のみで分岐する四元数環 B_{p,∞}	日本語用例を本文で確認
+ramified	代数的整数論	S52	§6.1.2.1, p.101（PDF p.106）	ja	分岐する	ν = p, ∞ の時にのみ斜体になる四元数環（p, ∞ の 2 点のみで分岐）	日本語用例を本文で確認
+ramified	代数的整数論	S61	定理 3.2.6, p.47；§3.4, p.57	ja	分岐する／分岐	Z[sqrt(-1)] 等における素数 p の既約元分解の 3 パターンの一つ	日本語用例を本文で確認
+inert	代数的整数論	S61	定理 3.2.6, p.47；§3.4, p.57	ja	惰性する／惰性	素数 p が拡大環でも既約元（素イデアル）のままである状態	日本語用例を本文で確認
+inert	代数的整数論	P26	§1.3, §1.4, §8.1	en	p is inert in Q(sqrt(-D))	虚二次体において素数 p が惰性する条件	英語用法を確認
+split	代数的整数論	S61	定理 3.2.6, p.47；§3.4, p.57	ja	分解する／(完全) 分解	Z[sqrt(-1)] で p が同伴でない 2 つの既約元の積に分かれる状態	日本語用例を本文で確認
+completely split	代数的整数論	S38	定義 9.1, p.51	ja	完全分解する	g = n, e_i = f_i = 1 (i = 1,…,n) であるとき p は k/Q で完全分解する	日本語定義を本文で確認
+completely split	代数的整数論	S61	§3.4, p.57；p.77	ja	完全分解する／完全分解	拡大 K/k で素イデアル p が完全分解する条件	日本語用例を本文で確認
+Deuring correspondence	数論幾何	S51	§6.1.5.1, pp.158–160, 表 6.1	ja	Deuring 対応（構成的 Deuring 対応）	超特異楕円曲線（j 不変量）と同種写像、および四元数環の極大整環と左イデアルの対応	日本語用例を本文で確認
+Deuring correspondence	数論幾何	S52	§6.1.2.1, pp.101–102, 表 6.1	ja	Deuring 対応	同上	日本語用例を本文で確認
+Deuring correspondence	数論幾何	S53	スライド p.4（PDF p.8）	ja	Deuring 対応	同上	日本語用例を本文で確認
+special extremal	数論幾何	S51	§6.1.2, p.154；§6.1.5.2, p.160	ja	特殊極値的（special extremal）	小判別式の 2 次整環 O ⊂ O_0 ∩ Q[i] に対し O + jO ⊂ O_0 が直交分解をなす極大整環・超特異楕円曲線	英日併記を本文で確認
+special extremal	数論幾何	S52	§6.1.2.2, p.103（PDF p.108）	ja	特殊極値的（special extremal）	同上	英日併記を本文で確認
+special extremal	数論幾何	S53	定義 3, スライド p.5（PDF p.9）	ja	special extremal	R を Q(i) の整数環としたとき R + jR ⊆ O なる極大整環 O	英語表記のまま使用
+Kani's lemma	数論幾何	S51	§6.1.2, p.154（PDF p.161）	ja	Kani の補題	互いに素な次数の楕円曲線同種写像から積アーベル曲面上の同種写像を構成する補題	日本語用例を本文で確認
+Kani's lemma	数論幾何	S52	§6.4, p.107（PDF p.112）	ja	Kani の補題	楕円曲線同種写像を高次元同種写像に埋め込む補題	日本語用例を本文で確認
+Kani's lemma	数論幾何	S54	スライド p.6（PDF p.7）	ja	Kani's theorem	英語表記のまま引用	異表記を確認
+Kani's lemma	数論幾何	P26	§3.3（lem:interp 前後）	en	Kani's lemma	次数 n と行列から同種写像を計算する SIDH 攻撃法の基盤	英語用法を確認
+Richelot isogeny	数論幾何	S51	§6.1.2, p.154（PDF p.161）	ja	Richelot 同種写像	アーベル曲面間の (2^{e_A}, 2^{e_A})-同種写像（(2,2)-同種写像の列）	日本語用例を本文で確認
+theta structure	数論幾何	P26	§19（L2734）	en	symmetric theta structure of level 4	主偏極アーベル多様体の射影空間への埋め込み（theta model）を与える構造	英語用法を確認
+theta structure	数論幾何	P27	p.20	en	theta structure	2-isogeny 連鎖計算に用いるテータ構造	英語用法を確認
+theta structure	数論幾何	S58	p.28（PDF p.8）	ja	theta 関数	豊富直線束・因子構成における theta 関数（theta structure 自体の日本語用例は未確認）	構成要素のみ確認
+theta coordinates	数論幾何	P26	§22, 定義 22.5	en	theta coordinates	T_2 のシンプレクティック基底に付随するレベル 2 対称テータ構造の座標	定義を確認
+theta coordinates	数論幾何	P28	p.29	en	theta coordinates	2 次元 2-同種写像評価でアーベル多様体を表す座標	英語用法を確認
+smooth	代数的整数論	S51	§6.1.2, p.154（PDF p.161）；定義 6.10, p.160	ja	平滑（smooth）	次数 a の素因子が小さい整数であること	英日併記を本文で確認
+smooth	代数的整数論	S52	定義 6.3, p.103；p.107	ja	平滑／B-平滑	同上	日本語用例を本文で確認
+smooth	代数的整数論	S54	スライド p.2・p.7	ja	smooth	英語のまま使用（coprime smooth integers 等）	英語表記のまま使用
+powersmooth	代数的整数論	S51	§6.3.1.1, p.166 注 6（PDF p.173）	ja	B-べき平滑数（powersmooth number）	各素数冪因子 ℓ^{e_i} < B を満たす整数	英日併記を本文で確認
+powersmooth	代数的整数論	S52	§6.3.1, p.104 注 6（PDF p.109）	ja	B-べき平滑数（powersmooth number）	同上	英日併記を本文で確認
+powersmooth	代数的整数論	S53	スライド p.10（PDF p.14）	ja	power smooth numbers	KLPT アルゴリズムのノルム条件 C の例	英語表記のまま使用
+supersingular endomorphism ring problem	暗号理論	S51	§6.1.5.1, 定義 6.9, p.159（PDF p.166）	ja	自己準同型環計算問題／（超特異）自己準同型環計算問題	超特異楕円曲線 E から End(E) を計算する問題	日本語定義を本文で確認
+supersingular endomorphism ring problem	暗号理論	S52	§6.1.2.1, 定義 6.2, p.101（PDF p.106）	ja	自己準同型環計算問題	同上	日本語定義を本文で確認
+supersingular endomorphism ring problem	暗号理論	P26	§1.1, 定義 1.1(b)	en	endomorphism ring problem (EndRing)	超特異楕円曲線 A/F_{p^2} から End(A) の基底を確率 2/3 以上で返す問題	定義を確認
+masked torsion	暗号理論	S51	§6.2.2.1, p.163（PDF p.170）	ja	ねじれ点隠蔽型（masked torsion point images）	M-SIDH におけるねじれ点像のマスク手法	英日併記を本文で確認
+masked degree	暗号理論	S51	§6.2.2.1, p.163（PDF p.170）	ja	次数隠蔽型（masked-degree）	MD-SIDH における同種写像次数の隠蔽手法	英日併記を本文で確認
+cryptographic group action	暗号理論	S51	§6.1.4・§6.1.4.1, p.156（PDF p.163）	ja	一方向性群作用（または暗号学的群作用）	同種写像に基づく暗号構成で用いる一方向性の群作用	日本語用例を本文で確認
+effective group action	暗号理論	S51	§6.1.4.1, p.156（PDF p.163）	ja	EGA（Effective Group Action：有効群作用）	CSI-FiSh 署名方式における一方向性群作用	英日併記を本文で確認
+restricted effective group action	暗号理論	S51	§6.1.4.1, p.156（PDF p.163）	ja	REGA（Restricted Effective Group Action：制限的有効群作用）	CSIDH 鍵共有における一方向性群作用	英日併記を本文で確認
+vectorization problem	暗号理論	S51	§6.1.4.2, pp.156–157（PDF pp.163–164）	ja	CSIDH ベクトル化問題	CSIDH-(R)EGA-DL 問題の別名	日本語用例を本文で確認
+vectorization problem	暗号理論	P26	§1.4（Problem 2）	en	vectorization	向き付き超特異楕円曲線間の群作用逆問題	英語用法を確認
+parallelization problem	暗号理論	S51	§6.1.4.2, pp.156–157（PDF pp.163–164）	ja	CSIDH 並列化問題	CSIDH-(R)EGA-CDH 問題の別名	日本語用例を本文で確認
+module action	暗号理論	S51	§6.2.1.2, p.163（PDF p.170）	ja	ランク 1 加群作用・ランク 2 加群作用	従来の群作用をランク 1 とみなしてランク 2 に拡張した構成	日本語用例を本文で確認
+module action	暗号理論	P27	p.2, p.5, §2.4 p.12	en	rank-2 Hermitian module action	MIKE 鍵共有の基盤となるエルミート加群作用	英語用法を確認
+class group action	暗号理論	S51	§6.1.4.3, p.158（PDF p.165）	ja	イデアル類群作用	虚 2 次整環のイデアル類群による楕円曲線集合への群作用	日本語用例を本文で確認
+class group action	暗号理論	P27	p.9–10	en	ideal class group action	向き付き楕円曲線へのイデアル類群の作用	英語用法を確認
+non-interactive key exchange	暗号理論	S8	§5, p.6	ja	非対話型鍵共有法	CSIDH 等の非対話型鍵共有	日本語用例を本文で確認
+non-interactive key exchange	暗号理論	P27	p.1–2	en	post-quantum NIKE	耐量子非対話型鍵共有	英語用法を確認
+key encapsulation mechanism	暗号理論	S51	p.73（PDF p.80）；p.113（PDF p.120）	ja	鍵カプセル化メカニズム／鍵カプセル化方式	FrodoKEM や Classic McEliece 等の KEM	両表記を本文で確認
+key encapsulation mechanism	暗号理論	S52	p.69（PDF p.74）	ja	鍵カプセル化方式	Classic McEliece の鍵カプセル化方式	日本語用例を本文で確認
+existential unforgeability under chosen-message attack	暗号理論	S51	§6.2.3.1, p.164（PDF p.171）	ja	選択文書攻撃に対して存在的偽造不可（EUF-CMA）	SeaSign 署名方式の安全性	英日併記を本文で確認
+existential unforgeability under chosen-message attack	暗号理論	S52	p.8, p.105	ja	EUF-CMA 安全性／EUF-CMA 安全	署名方式の安全性指標	略称を確認
+existential unforgeability under chosen-message attack	暗号理論	P28	pp.26–27	en	EUF-CMA secure	ROM における SQIsign2D-West の安全性	英語用法を確認
+honest-verifier zero-knowledge	暗号理論	S64	スライド p.6	ja	特殊オネスト検証者ゼロ知識性 (Special Honest Verifier Zero Knowledge)	Σプロトコルのシミュレータによる検証者ビューの模倣	英日併記を本文で確認（HVZK の一部確認）
+honest-verifier zero-knowledge	暗号理論	P28	pp.21–22	en	statistically honest-verifier zero-knowledge	SQIsign2D-West 識別プロトコルの統計的正直検証者ゼロ知識性	英語用法を確認
+statistical zero-knowledge	暗号理論	S1	§3, p.4	ja	統計的（statistical）ゼロ知識	完全（perfect）／統計的（statistical）／計算量的（computational）ゼロ知識の区別	英日併記を本文で確認
+special soundness	暗号理論	S64	スライド p.6	ja	特殊健全性 (Special Soundness)	Σプロトコルで同じ a と異なる e, e′ の 2 つの受理トランスクリプトから証人 w を効率的に抽出できる性質	英日併記を本文で確認

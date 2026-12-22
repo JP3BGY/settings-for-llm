@@ -74,3 +74,23 @@ P25	The Stacks Project, §27.6 Vector bundles (Tag 01M1)	https://stacks.math.col
 S48	松本雄也「代数幾何入門コース」講義ノート（2021年1月26日版）	http://yuyamatsumoto.com/ed/alggeom1.pdf
 S49	水野雄貴「An explicit construction of derived moduli stacks of Harder-Narasimhan filtrations」数学総合若手研究集会（北海道大学, 2022）報告	https://www.math.sci.hokudai.ac.jp/~wakate/mcyr/2022/pdf/mizuno_yuki.pdf
 S50	柳田伸太郎「Hilbert スキーム概説」（名古屋大学 集中講義ノート, 2017年8月）	https://www.math.nagoya-u.ac.jp/~hamanaka/Yanagida201708HilbertScheme.pdf
+S51	CRYPTREC 暗号技術調査ワーキンググループ（耐量子計算機暗号）『耐量子計算機暗号の研究動向調査報告書』CRYPTREC TR-2001-2024（2025年3月31日, 第1版；第6章「同種写像に基づく暗号技術」pp.151–170 等）	https://www.cryptrec.go.jp/report/cryptrec-tr-2001-2024.pdf
+S52	CRYPTREC 暗号技術調査ワーキンググループ（耐量子計算機暗号）『CRYPTREC 暗号技術ガイドライン（耐量子計算機暗号）2024年度版』CRYPTREC GL-2007-2024（2025年3月31日, 第1版）	https://www.cryptrec.go.jp/report/cryptrec-gl-2007-2024.pdf
+S53	小貫啓史「同種写像暗号 3：デジタル署名方式 SQISign」九州大学 IMI 共同利用・短期共同研究「耐量子計算機暗号と量子情報の数理」（2022年8月2日）	https://joint.imi.kyushu-u.ac.jp/wp-content/uploads/2022/08/220802_05onuki.pdf
+S54	小貫啓史「SIDH への鍵復元攻撃について」九州大学 IMI 共同利用・短期共同研究「耐量子計算機暗号と量子情報の数理」（2022年8月4日）	https://joint.imi.kyushu-u.ac.jp/wp-content/uploads/2022/08/220804_03onuki-.pdf
+S55	相川勇輔「同種写像暗号１：楕円曲線と同種写像グラフ」九州大学 IMI 共同利用・短期共同研究「耐量子計算機暗号と量子情報の数理」（2022年8月2日）	https://joint.imi.kyushu-u.ac.jp/wp-content/uploads/2022/08/220802_03aikawa.pdf
+S56	守谷共起「同種写像暗号 2：鍵交換方式SIDHとCSIDH」九州大学 IMI 共同利用・短期共同研究「耐量子計算機暗号と量子情報の数理」（2022年8月2日）	https://joint.imi.kyushu-u.ac.jp/wp-content/uploads/2022/08/220802_04moriya.pdf
+S57	竹内勇貴「量子情報基礎」九州大学 IMI 共同利用・短期共同研究「耐量子計算機暗号と量子情報の数理」（2022年8月1日）	https://joint.imi.kyushu-u.ac.jp/wp-content/uploads/2022/08/220801_02takeuchi.pdf
+S58	石塚裕大「Abel 多様体の基礎」2015年度整数論サマースクール「志村多様体とその応用」報告集, pp.21–49（2016年公開版／2020年PDF）	https://www.ms.u-tokyo.ac.jp/~abenori/conf/20150817/houkoku/ishitsuka.pdf
+S59	柳田伸太郎「11 複素トーラスと Abel 多様体」名古屋大学講義資料（2019年1月10日／1月22日版）	https://www.math.nagoya-u.ac.jp/~yanagida/edu/18W/20190110.pdf
+S60	小川裕之「楕円曲線の有理点, 等分点, 同種写像 . . . 過去から現在へ」大阪大学 1997 サマースクール講義ノート	http://www4.math.sci.osaka-u.ac.jp/~ogawa/documents/papers/1997SummerSchool/ellcur.pdf
+S61	加塩朋和「代数的整数論入門」山口大学 前期集中 特殊講義II レジュメ（2025年8月）	https://www.rs.tus.ac.jp/a25594/20250825-0829_ANT.pdf
+S62	山上滋『行列代数あれこれ』名古屋大学講義ノート（2022年4月14日）	https://www.math.nagoya-u.ac.jp/~yamagami/teaching/linear/linear2022.pdf
+S63	坪井俊「4 接空間」東京大学 2003年度幾何学I講義資料	https://www.ms.u-tokyo.ac.jp/~tsuboi/UnivLectures/tayo2003/note5.pdf
+S64	有田正剛「Σプロトコル入門」情報セキュリティ大学院大学 08年度博士技術特論（2008年4月21日）	https://lab.iisec.ac.jp/~arita/pdf/sigma.pdf
+S65	Wikipedia「四元数」	https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%85%83%E6%95%B0
+S66	Wikipedia「内積」	https://ja.wikipedia.org/wiki/%E5%86%85%E7%A9%8D
+S67	Wikipedia「写像の微分」	https://ja.wikipedia.org/wiki/%E5%86%99%E5%83%8F%E3%81%AE%E5%BE%AE%E5%88%86
+P26	A subexponential quantum algorithm for the supersingular endomorphism ring problem, Hexagon 2612.05516v1（2026年12月）※英語定義・用法の出典	https://hexagonmath.org/2612.05516v1
+P27	A. Basso et al., MIKE: a fast and compact post-quantum NIKE, ePrint 2026/2377（HAL: hal-05796232v1, 2026年10月）※英語定義・用法の出典	https://eprint.iacr.org/2026/2377
+P28	A. Basso, P. Dartois, L. De Feo, A. Leroux, L. Maino, G. Pope, D. Robert, B. Wesolowski, SQIsign2D-West: The Fast, the Small, and the Safer, ASIACRYPT 2024 / ePrint 2024/760 ※英語定義・用法の出典	https://eprint.iacr.org/2024/760
