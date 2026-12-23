@@ -1,0 +1,132 @@
+name: pr-review-gate-reusable
+
+on:
+  workflow_call:
+    inputs:
+      script_ref:
+        description: Branch, tag, or commit SHA of JP3BGY/settings-for-llm to load pr_review_gate.js from
+        required: false
+        type: string
+        default: master
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  gate:
+    name: 2 approvals
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: JP3BGY/settings-for-llm
+          ref: ${{ inputs.script_ref }}
+          sparse-checkout: .github/scripts
+          sparse-checkout-cone-mode: false
+          path: _pr_review_gate_tools
+          persist-credentials: false
+
+      - name: Evaluate 3-agent review gate
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { LABEL_SPECS, evaluateGate } = require(`${process.env.GITHUB_WORKSPACE}/_pr_review_gate_tools/.github/scripts/pr_review_gate.js`);
+            const { owner, repo } = context.repo;
+            const pullNumber =
+              context.payload.pull_request?.number ??
+              context.payload.issue?.number;
+
+            if (!pullNumber) {
+              core.setFailed('Could not determine pull request number.');
+              return;
+            }
+
+            const { data: pr } = await github.rest.pulls.get({
+              owner,
+              repo,
+              pull_number: pullNumber,
+            });
+
+            if (pr.state !== 'open') {
+              core.info(`PR #${pullNumber} is ${pr.state}; skipping gate.`);
+              return;
+            }
+
+            const isSynchronize =
+              context.eventName === 'pull_request' &&
+              context.payload.action === 'synchronize';
+
+            const labelNames = pr.labels.map((l) => l.name);
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner,
+              repo,
+              issue_number: pullNumber,
+              per_page: 100,
+            });
+
+            const reviews = await github.paginate(github.rest.pulls.listReviews, {
+              owner,
+              repo,
+              pull_number: pullNumber,
+              per_page: 100,
+            });
+
+            const result = evaluateGate({
+              headRef: pr.head.ref,
+              headSha: pr.head.sha,
+              labelNames,
+              comments,
+              reviews,
+              isSynchronize,
+            });
+
+            for (const name of result.labelsToAdd) {
+              const spec = LABEL_SPECS[name];
+              if (!spec) continue;
+              try {
+                await github.rest.issues.createLabel({
+                  owner,
+                  repo,
+                  name,
+                  color: spec.color,
+                  description: spec.description,
+                });
+              } catch (err) {
+                if (err.status !== 422) throw err;
+              }
+            }
+
+            for (const name of result.labelsToRemove) {
+              try {
+                await github.rest.issues.removeLabel({
+                  owner,
+                  repo,
+                  issue_number: pullNumber,
+                  name,
+                });
+              } catch (err) {
+                if (err.status !== 404) throw err;
+              }
+            }
+
+            if (result.labelsToAdd.length > 0) {
+              await github.rest.issues.addLabels({
+                owner,
+                repo,
+                issue_number: pullNumber,
+                labels: result.labelsToAdd,
+              });
+            }
+
+            await core.summary.addRaw(result.summary + '\n').write();
+            core.info(result.summary);
+
+            if (!result.ok) {
+              const msg = result.error
+                ? result.error
+                : `Waiting for review OK from: ${result.required.filter((a) => !result.approvals[a].approved).join(', ')}`;
+              core.setFailed(msg);
+            }
