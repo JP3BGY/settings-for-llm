@@ -162,3 +162,7 @@ honest-verifier zero-knowledge	暗号理論	S64	スライド p.6	ja	特殊オネ
 honest-verifier zero-knowledge	暗号理論	P28	pp.21–22	en	statistically honest-verifier zero-knowledge	SQIsign2D-West 識別プロトコルの統計的正直検証者ゼロ知識性	英語用法を確認
 statistical zero-knowledge	暗号理論	S1	§3, p.4	ja	統計的（statistical）ゼロ知識	完全（perfect）／統計的（statistical）／計算量的（computational）ゼロ知識の区別	英日併記を本文で確認
 special soundness	暗号理論	S64	スライド p.6	ja	特殊健全性 (Special Soundness)	Σプロトコルで同じ a と異なる e, e′ の 2 つの受理トランスクリプトから証人 w を効率的に抽出できる性質	英日併記を本文で確認
+group element	群論	S68	§2.2、p.22、正則表現	ja	群の元	正則表現の基底に対応する群の各元	同概念の日本語用法
+group element	群論	S69	スライド6、Definition of a Group、条件3	en	group element	単位元を左右から掛けても変わらない任意の元	同概念の英語用法
+identity element	群論	S68	§1.1、p.11、群の定義	ja	単位元	群の任意の元に左右から掛けてもその元を変えない元	同概念の日本語用法
+identity element	群論	S69	スライド6、Definition of a Group、条件3	en	identity element	群のすべての元 A に対して AE = EA = A を満たす E	同概念の英語用法

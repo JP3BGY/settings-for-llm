@@ -18,6 +18,8 @@
 グラフ理論	—	matching		マッチング	端点を共有しない辺の集合	—	未確認	
 グラフ理論	—	expander graph	expander	エクスパンダーグラフ	次数が小さいのに、どこを切っても多くの辺でつながっているグラフ（通常はグラフの族）。定義は複数ある	S9; P6（定義 2.1–2.2：辺の拡大率による定義）; P6（§2.3–2.4：固有値による定義）	確認済	訳語は S9（同種写像グラフの文脈）で確認。P6 p.440 は、定義が組合せ的・確率的・代数的の少なくとも三通りで与えられると述べる
 代数学	一般	kernel		核／カーネル	準同型で単位元に写る元の集合	S7; S11	確認済	
+代数学	群論	group element	element of a group	群の元	群をなす集合の元	S68（§2.2、p.22）; S69（スライド6、条件3）	確認済	× 群元
+代数学	群論	identity element	identity element of a group	単位元	任意の元に左右から掛けてもその元を変えない元	S68（§1.1、p.11）; S69（スライド6、条件3）	確認済	× 恒等元
 代数学	群論	group action		群作用	群の元を集合の変換として働かせる写像 G × X → X	S20	確認済（記事名）	
 代数学	群論	act simply transitively	simply transitive	単純推移的に作用する	任意の x, y に対し g·x = y となる g がただ一つ存在する	S10	確認済	
 代数学	群論	order (of a group)		位数	群の元の個数 |G|	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
@@ -208,10 +210,10 @@
 暗号理論	同種写像暗号	supersingular endomorphism ring problem	EndRing; endomorphism ring problem	自己準同型環計算問題／超特異自己準同型環計算問題	与えられた超特異楕円曲線 E に対して、その自己準同型環 End(E)（の基底）を計算する問題	S51（§6.1.5.1, 定義 6.9, p.159）; S52（§6.1.2.1, 定義 6.2, p.101）; P26（定義 1.1(b)）	確認済	S51 定義 6.9・S52 定義 6.2 の見出しは「自己準同型環計算問題」。本文 p.159 では「（超特異）自己準同型環計算問題」とも記す
 暗号理論	同種写像暗号	masked torsion	masked torsion point images; torsion masking	ねじれ点隠蔽／捩れ点隠蔽	SIDH 攻撃回避のため、公開されるねじれ点の像を未知のスカラー倍で隠す手法（M-SIDH など）	S51（§6.2.2.1, p.163：「ねじれ点隠蔽型（masked torsion point images）」）	確認済	
 暗号理論	同種写像暗号	masked degree	masked-degree	次数隠蔽	SIDH 攻撃回避のため、秘密同種写像の次数を隠す手法（MD-SIDH など）	S51（§6.2.2.1, p.163：「次数隠蔽型（masked-degree）」）	確認済	
-暗号理論	同種写像暗号	cryptographic group action	one-way group action	暗号学的群作用／一方向性群作用	計算は効率的だが逆向き（群元の復元）が計算量的に困難な群作用（ハード等質空間）	S51（§6.1.4, §6.1.4.1, p.156）; S52（p.54, p.107）	確認済	S51 §6.1.4.1 は「一方向性群作用（または暗号学的群作用）」と併記
-暗号理論	同種写像暗号	effective group action	EGA	有効群作用	群元の一様サンプリングや任意の元による作用が効率的に計算できる一方向性群作用（例：CSI-FiSh）	S51（§6.1.4.1, p.156）	確認済	略称 EGA
-暗号理論	同種写像暗号	restricted effective group action	REGA	制限的有効群作用	限られた生成元の小さな指数積など、一部の群元についてのみ作用を効率的に計算できる一方向性群作用（例：CSIDH）	S51（§6.1.4.1, p.156）	確認済	略称 REGA
-暗号理論	同種写像暗号	vectorization problem	group action inverse problem; GAIP; CSIDH-EGA-DL	ベクトル化問題	群作用の軌道上の 2 点 x, g*x から群元 g を求める問題（離散対数問題の群作用版）	S51（§6.1.4.2, pp.156–157：CSIDH ベクトル化問題）; P26（§1.4）	確認済	S51 では CSIDH-(R)EGA-DL 問題の別名として記載
+暗号理論	同種写像暗号	cryptographic group action	one-way group action	暗号学的群作用／一方向性群作用	計算は効率的だが逆向き（群の元の復元）が計算量的に困難な群作用（ハード等質空間）	S51（§6.1.4, §6.1.4.1, p.156）; S52（p.54, p.107）	確認済	S51 §6.1.4.1 は「一方向性群作用（または暗号学的群作用）」と併記
+暗号理論	同種写像暗号	effective group action	EGA	有効群作用	群の元の一様サンプリングや任意の元による作用が効率的に計算できる一方向性群作用（例：CSI-FiSh）	S51（§6.1.4.1, p.156）	確認済	略称 EGA
+暗号理論	同種写像暗号	restricted effective group action	REGA	制限的有効群作用	限られた生成元の小さな指数積など、一部の群の元についてのみ作用を効率的に計算できる一方向性群作用（例：CSIDH）	S51（§6.1.4.1, p.156）	確認済	略称 REGA
+暗号理論	同種写像暗号	vectorization problem	group action inverse problem; GAIP; CSIDH-EGA-DL	ベクトル化問題	群作用の軌道上の 2 点 x, g*x から群の元 g を求める問題（離散対数問題の群作用版）	S51（§6.1.4.2, pp.156–157：CSIDH ベクトル化問題）; P26（§1.4）	確認済	S51 では CSIDH-(R)EGA-DL 問題の別名として記載
 暗号理論	同種写像暗号	parallelization problem	CSIDH-EGA-CDH	並列化問題	群作用の軌道上の x, g*x, h*x から (gh)*x を求める問題（CDH 問題の群作用版）	S51（§6.1.4.2, pp.156–157：CSIDH 並列化問題）	確認済	S51 では CSIDH-(R)EGA-CDH 問題の別名として記載
 暗号理論	同種写像暗号	module action	rank-2 module action; Hermitian module action	加群作用	環上の加群（やエルミート加群）の作用に基づく暗号学的構成（従来のイデアル類群作用をランク 1 とみなす拡張）	S51（§6.2.1.2, p.163）; P27（p.2, p.5, §2.4 p.12）	確認済	
 暗号理論	同種写像暗号	class group action	ideal class group action	イデアル類群作用／類群作用	虚二次整環などのイデアル類群 cl(O) が楕円曲線（やアーベル多様体）の集合に推移的に作用する群作用	S51（§6.1.4.3, p.158）; P27（pp.9–10）	確認済	イデアル類群自体は代数的整数論の ideal class group を参照
