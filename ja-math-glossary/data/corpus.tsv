@@ -274,3 +274,27 @@ fiber product	圏論	S78	定義3.20 p.9	ja	ファイバー積	二つの射 X →
 fiber product	圏論	S78	定義3.20 p.9	ja	引き戻し	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	同概念の日本語用法
 fiber product	圏論	S78	定義3.20 p.9	en	pullback	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	日本語文献の英語併記を確認
 fiber product	圏論	S78	定義3.20 p.9	en	fiber product	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	日本語文献の英語併記を確認
+N-torsion point	数論幾何	S9	スライド12、2-同種写像列計算	ja	2-ねじれ点	2 倍すると原点になる個々の点	個々の点
+N-torsion point	数論幾何	S55	スライド17、スカラー倍算の核	ja	ねじれ点	直前に n を固定して定義した E[n] の元	n は文脈で指定
+N-torsion point	数論幾何	S80	§1 p.95、記号 E[N] の導入	ja	N ねじれ点	代数閉包上の点のうち N 倍すると原点になる点	個々の点
+N-torsion point	数論幾何	S83	例2.9 p.13	ja	n 等分点	代数閉包上で n 倍すると原点になる点。全体を E[n] と表す	同じ条件の別表記
+N-torsion point	数論幾何	S84	§1 p.2、E_n の定義	ja	n 等分点	nP = O を満たす点。全体を E_n と表す	同じ条件の別表記
+N-torsion point	数論幾何	S87	§1.4 p.6 冒頭、p.7 の定義	ja	m ねじれ点	m 倍写像の核を構成する点	個々の点
+N-torsion point	数論幾何	S90	§7.4 p.3	en	n-torsion points	自己準同型による像も E[n] に属するという文脈での各点	英語本文
+N-torsion point	数論幾何	S91	p.4、2 倍で原点になる点の例	en	2-torsion points	原点を除いた 2-ねじれ点を数える箇所	英語本文、原点を明示的に除外
+N-torsion subgroup	数論幾何	S9	スライド7、E[r] の定義	ja	r-ねじれ点群	代数閉包上の r 倍写像の核 E[r]	部分群全体の呼称
+N-torsion subgroup	数論幾何	S55	スライド17、スカラー倍算の核	ja	ねじれ部分群	整数 n を固定した E[n]	整数を省いた用例。全有限位数部分群とは区別
+N-torsion subgroup	数論幾何	S80	§1 p.95、記号 E[N] の導入	ja	N ねじれ点全体のなす部分群	有理数体の代数閉包上で N 倍すると原点になる点全体	部分群を説明する語句
+N-torsion subgroup	数論幾何	S81	p.14（PDF p.2）、E[n] の定義	ja	n-ねじれ点群	正整数 n に対し n 倍すると無限遠点になる点全体	部分群全体の呼称
+N-torsion subgroup	数論幾何	S82	§2.2 定義3、A[ℓ] の定義	ja	ℓ-ねじれ部分群	アーベル曲面の ℓ 倍写像で単位元に移る点全体	アーベル曲面の用例
+N-torsion subgroup	数論幾何	S82	§3.1 定義18の直前（PDF p.6）	ja	p-ねじれ部分群	標数 p の楕円曲線で E[p] が自明という条件。幾何学的な点を扱う	楕円曲線の用例
+N-torsion subgroup	数論幾何	S83	例2.9 p.13	ja	n 等分点のなす群	代数閉包上の n 倍写像の核 E[n]	部分群を説明する語句
+N-torsion subgroup	数論幾何	S84	§1 p.2、E_n の定義	ja	n 等分点全体からなる群	代数閉包上の n 倍写像の核 E_n	部分群を説明する語句
+N-torsion subgroup	数論幾何	S85	§1.2 定義1.5 p.3	ja	N 等分点	N ねじれ元全体のなす部分群 E[N] 自体を指す。原文は N = 0 も含む	集合全体を指す用例
+N-torsion subgroup	数論幾何	S86	p.3、Γ = Γ(N) の場合 (3)	ja	N 等分点の基底	レベル構造を表す二点。基底を取る対象は点全体がなす加群	基底を指定する文脈
+N-torsion subgroup	数論幾何	S87	§1.4 pp.6–7	ja	m ねじれ点からなる群	E[m] と K 有理点に限った E(K)[m] を区別	部分群を説明する語句
+N-torsion subgroup	数論幾何	S90	§7.4 p.3	en	n-torsion subgroup	自己準同型を制限する部分群 E[n]	英語本文
+torsion subgroup	数論幾何	S87	§1.4 p.7、E_tors の定義	ja	ねじれ部分群	正整数 m 全体にわたる E[m] の和集合	有限位数の点全体
+torsion subgroup	数論幾何	S88	§1.1 p.2、モーデル・ヴェイユの定理の直後	ja	ねじれ部分群	数体 F 上の有理点の群 E(F) の有限位数の点全体	有理点に限定
+torsion subgroup	数論幾何	S89	§2.3 定義2.20の直後	ja	捩れ部分群	E(K) の捩れ点全体がなす部分群	有理点に限定
+torsion subgroup	数論幾何	S91	p.5、Mordell–Weil の定理の直後	en	torsion subgroup	有理点の群 E(Q) の有限位数の点全体	英語本文
