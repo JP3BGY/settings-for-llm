@@ -18,12 +18,33 @@
 グラフ理論	—	matching		マッチング	端点を共有しない辺の集合	—	未確認	
 グラフ理論	—	expander graph	expander	エクスパンダーグラフ	次数が小さいのに、どこを切っても多くの辺でつながっているグラフ（通常はグラフの族）。定義は複数ある	S9; P6（定義 2.1–2.2：辺の拡大率による定義）; P6（§2.3–2.4：固有値による定義）	確認済	訳語は S9（同種写像グラフの文脈）で確認。P6 p.440 は、定義が組合せ的・確率的・代数的の少なくとも三通りで与えられると述べる
 代数学	一般	kernel		核／カーネル	準同型で単位元に写る元の集合	S7; S11	確認済	
-代数学	群論	group element	element of a group	群の元	群をなす集合の元	S68（§2.2、p.22）; S69（スライド6、条件3）	確認済	× 群元
-代数学	群論	identity element	identity element of a group	単位元	任意の元に左右から掛けてもその元を変えない元	S68（§1.1、p.11）; S69（スライド6、条件3）	確認済	× 恒等元
-代数学	群論	group action		群作用	群の元を集合の変換として働かせる写像 G × X → X	S20	確認済（記事名）	
-代数学	群論	act simply transitively	simply transitive	単純推移的に作用する	任意の x, y に対し g·x = y となる g がただ一つ存在する	S10	確認済	
-代数学	群論	order (of a group)		位数	群の元の個数 |G|	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
-代数学	群論	order (of an element)		位数	g^n = e となる最小の正整数 n	S19	確認済（記事名）	代数的整数論の order（整環）と訳し分ける
+代数学	群論	group element	element of a group	群の元	群をなす集合の元	S68（§2.2、p.22）; S69（スライド6、条件3）; S70（§1-2 p.8 問1）; S71（§1.1 p.8 問1.1.1）; S75（定義2.7）	確認済	× 群元
+代数学	群論	identity element	identity element of a group	単位元	群の任意の元 a に対して ea = ae = a を満たす元 e	S68（§1.1、p.11）; S69（スライド6、条件3）; S70（§1-2 p.4 (G2)）; S70（§1-2 p.6 乗法の記法）; S70（§1-2 p.6 加法の記法）; S71（§1.1 p.7）; S76（§1 p.1 (2)–(3)）	確認済	× 恒等元
+代数学	群論	group action		群作用／群の作用	集合 X に対し、群 G の各元 g に X の置換 T_g を割り当てるもの。単位元には恒等写像を対応させ、左作用では T_{gh} = T_g ∘ T_h、右作用では T_{gh} = T_h ∘ T_g を課す	S71（§3.1 p.27）; S72（p.174 式(2.5)直前）; S73（p.4 関連事項14）; S76（pp.14–15 §17）	確認済	
+代数学	群論	act simply transitively	simply transitive; simply transitive action	単純推移的に作用する	空でない集合の任意の二点 x,y に対し x を y に移す群の元がただ一つ存在する	S10; S73（p.4 関連事項14）; S74（p.3 主束の条件(1)の後）; S77（問題3.3 p.3）	確認済	
+代数学	群論	order (of a group)	order of a group	位数	群をなす集合の濃度	S71（§1.1 p.8）; S75（定義1.7）	確認済	代数的整数論の order（整環）と訳し分ける
+代数学	群論	order (of an element)	order of an element	位数	その元が生成する巡回部分群の位数。有限ならば、その元のべきが単位元となる最小の正の指数	S71（§1.3 p.10 定理1.3.1直後）; S75（定義2.7）	確認済	代数的整数論の order（整環）と訳し分ける
+代数学	群論	associativity	associative law	結合法則	任意の三元 a,b,c に対して (ab)c = a(bc) が成り立つこと	S70（§1-2 p.4 (G1)）; S71（§1.1 p.7）; S76（§1 p.1 (1)）	確認済	
+代数学	群論	inverse element	inverse of an element	逆元	単位元を e とするとき、a に対して ab = ba = e を満たす元 b	S70（§1-2 p.4 (G3)）; S70（§1-2 p.6 加法の記法）; S71（§1.1 p.7）; S75（定義1.1）	確認済	
+代数学	群論	group		群	結合法則を満たす二項演算と単位元を持ち、各元に逆元がある集合	S71（§1.1 p.7）; S75（定義1.1）	確認済	
+代数学	群論	abelian group	commutative group	アーベル群／可換群	任意の二元 a,b に対して ab = ba となる群	S70（§1-2 p.4 (G3)の後）; S71（§1.1 p.7）; S76（§1 p.1 (4)の後）	確認済	
+代数学	群論	finite group		有限群	台集合が有限である群	S71（§1.1 p.8）; S75（定義1.7）	確認済	
+代数学	群論	subgroup		部分群	群の演算を制限して群となる部分集合	S71（§1.2 p.8）; S75（定義2.2）	確認済	
+代数学	群論	center (of a group)	center of a group; centre of a group	中心	群のすべての元と可換な元からなる部分群	S71（§1.2 p.9 問1.2.3の前）; S75（定義6.5）	確認済	
+代数学	群論	left coset		左剰余類	部分群 H と群の元 a に対する集合 aH = {ah ∣ h ∈ H}	S71（§1.3 p.9）; S75（定義4.2）	確認済	
+代数学	群論	right coset		右剰余類	部分群 H と群の元 a に対する集合 Ha = {ha ∣ h ∈ H}	S71（§1.3 p.10）; S75（定義4.2）	確認済	
+代数学	群論	index (of a subgroup)	index of a subgroup	指数	群 G の部分群 H による異なる左剰余類の個数（濃度）	S71（§1.3 p.10）; S75（定義4.4）	確認済	
+代数学	群論	normal subgroup		正規部分群	任意の群の元 g に対して gH = Hg が成り立つ部分群 H	S71（§1.4 p.10）; S75（定義5.3）	確認済	
+代数学	群論	centralizer		中心化群	与えられた部分集合の各元と可換な元からなる部分群	S71（§3.4 p.31）; S71（§3.4 p.32）; S75（定義6.4）	確認済	
+代数学	群論	conjugacy class		共役類	群が自身に共役で作用するときの軌道	S71（§3.4 p.32 定理3.4.1の前）; S75（§8.9 共役作用）	確認済	
+代数学	群論	left action	left group action	左作用	群 G の単位元を e とし、e·x = x と (gh)·x = g·(h·x) を満たす写像 G × X → X	S71（§3.1 pp.27–28 例3.1.2）; S73（p.4 関連事項14）; S75（定義8.2）	確認済	
+代数学	群論	right action	right group action	右作用	群 G の単位元を e とし、x·e = x と x·(gh) = (x·g)·h を満たす写像 X × G → X	S71（§3.1 pp.27–28 例3.1.2）; S74（p.3 主束の条件(1)）; S75（定義8.3、§8.5）	確認済	
+代数学	群論	trivial action	trivial group action	自明な作用	群のすべての元がすべての点を固定する作用	S71（§3.1 p.28 例3.1.3）; S73（p.4 関連事項14）; S76（§18 p.16 例 Trivial action）	確認済	
+代数学	群論	orbit	group orbit	軌道	一点 x に群 G のすべての元を作用させて得られる点の集合	S71（§3.2 p.29）; S72（p.174 式(2.4)直前）; S75（定義8.7）	確認済	
+代数学	群論	stabilizer	stabiliser; point stabilizer	安定化部分群／固定部分群	指定した点 x を固定する群の元全体からなる部分群	S71（§3.2 p.29）; S72（p.175 式(2.10)直後）; S75（定義8.7）	確認済	
+代数学	群論	transitive action	transitive group action	推移的な作用／可移な作用	軌道がちょうど一つである作用。空でない集合では任意の二点 x,y に対し x を y に移す群の元が存在することと同値	S71（§3.2 p.30）; S72（p.174 式(2.4)）; S73（p.4 関連事項14）; S75（定義8.7）	確認済	
+代数学	群論	free action	free group action	自由な作用	各点の安定化部分群が自明な作用。単位元以外のどの元も不動点を持たない	S74（p.3 主束の条件(1)）; S73（p.4 関連事項14）; S75（定義8.7）; S76（§18 p.15）	確認済	「忠実」は全点の安定化部分群の共通部分だけに条件を課す
+代数学	群論	faithful action	faithful group action	忠実な作用	すべての点を固定する群の元が単位元だけである作用	S71（§3.1 p.28 問3.1.5の前）; S73（p.4 関連事項14）; S75（定義8.7）; S76（§18 p.15）	確認済	暗号の effective group action（有効群作用）と区別する
 代数学	代数的整数論	order (in an algebra)		整環	代数の中の、格子でもある部分環（整数環の一般化）	S13; S10; P4（定義 10.2.1, p.152）	確認済	群論の order（位数）と訳し分ける
 代数学	代数的整数論	maximal order		極大整環／極大整数環	包含関係について極大な整環	S51（p.159）; S52（p.101）; S53（p.4, p.5）; S60（p.3, p.8）; S12（p.1）; S13	確認済	S51・S52・S53・S60 は「極大整環」、S12 は「極大整数環」と表記
 代数学	代数的整数論	quaternion algebra		四元数環	体上の 4 次元中心的単純環	S12; S13; S51（pp.159–160）; S52（p.101）; S53（p.4）	確認済	S53 p.4・S55 p.20 では「四元数代数」（S55 は「四元代数」と略記）とも表記
@@ -222,3 +243,16 @@
 暗号理論	安全性の定義	existential unforgeability under chosen-message attack	EUF-CMA; EUF-CMA security	選択文書攻撃に対する存在的偽造不可能性／選択文書攻撃に対して存在的偽造不可	任意に選んだ文書への署名を得た攻撃者でも、新しい文書に対する有効な署名を偽造できないという署名方式の安全性	S51（§6.2.3.1, p.164）; S52（p.8, p.105）; P28（pp.26–27）	確認済	「選択メッセージ攻撃に対する存在的偽造不可能性」とも訳す（CRYPTREC 2022 会議資料でも使用）。略称 EUF-CMA
 暗号理論	ゼロ知識証明	statistical zero-knowledge	SZK	統計的ゼロ知識／統計的ゼロ知識性	実際のビューとシミュレータの出力の統計的距離（全変動距離）が無視可能であるゼロ知識性	S1（§3, p.4）; P28（p.22：statistically honest-verifier zero-knowledge）	確認済	S1 は完全（perfect）／統計的（statistical）／計算量的（computational）ゼロ知識の三つを並列に挙げている
 暗号理論	ゼロ知識証明	special soundness		特殊健全性	Σプロトコル等で、同じコミットメントと異なる 2 つのチャレンジに対する受理可能な応答の組から証人を効率的に抽出できる性質	S64（p.6：特殊健全性 (Special Soundness)）	確認済	
+数学基礎論	圏論	category		圏	対象と射、各射の始域と終域、各対象の恒等射、合成可能な射の合成を指定し、結合律と恒等射の公理を課したもの	S78（定義2.2）; S79（定義9.1.1）	確認済	
+数学基礎論	圏論	object (category theory)	object	対象	圏で射の始域や終域になるもの。集合の圏では集合	S78（定義2.2）; S79（定義9.1.1）	確認済	
+数学基礎論	圏論	morphism		射	圏で始域と終域を指定された矢印。集合の圏では写像	S78（定義2.2）; S79（定義9.1.1）	確認済	
+数学基礎論	圏論	domain (of a morphism)	domain	始域	射 f ∶ X → Y の出発点となる対象 X	S78（定義2.2）	確認済	
+数学基礎論	圏論	codomain (of a morphism)	codomain	終域	射 f ∶ X → Y の到着点となる対象 Y	S78（定義2.2）	確認済	集合の圏でも写像の像とは異なり得る
+数学基礎論	圏論	identity morphism	identity arrow	恒等射	対象 X から X への射で、左右の合成が定義されるとき相手の射を変えないもの	S78（定義2.2 (2)）; S79（定義9.1.1）	確認済	群の単位元、集合の恒等写像と文脈を区別する
+数学基礎論	圏論	composition (of morphisms)	composition	合成	射 f ∶ X → Y と g ∶ Y → Z から射 g ∘ f ∶ X → Z を得る演算	S78（定義2.2）; S79（定義9.1.1）	確認済	
+数学基礎論	圏論	commutative diagram		可換図式	同じ頂点から同じ頂点に向かうどの二経路も、矢印を順に合成して得る射が等しい図式	S78（§6 (6.9)）; S79（定義9.2.19）	確認済	
+数学基礎論	圏論	covariant functor	functor	共変関手	対象と射を対応させ、射の向き、恒等射、合成を保つもの	S78（定義4.2）; S79（定義9.2.1 (a)）	確認済	
+数学基礎論	圏論	contravariant functor		反変関手	対象と射を対応させ、恒等射を保ち、射の向きと合成順を逆にするもの	S78（定義4.2）; S79（定義9.2.1 (b)）	確認済	
+数学基礎論	圏論	product (category theory)	direct product; categorical product	直積／積	対象の族への射影を備え、任意の対象から各因子への射の族が、ある一意な射と各射影の合成で表される対象	S78（定義3.2 p.6）	確認済	
+数学基礎論	圏論	universal property	universality	普遍性	直積の場合、各因子への射の族を与えると、各射影との合成がその族になる直積への射が一意に存在する性質	S78（定義3.2 p.6）	確認済	直積の場合の用例
+数学基礎論	圏論	fiber product	fibered product; fibre product; pullback	ファイバー積／引き戻し	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	S78（定義3.20 p.9）	確認済	微分形式を射に沿って引き戻す操作とは区別する

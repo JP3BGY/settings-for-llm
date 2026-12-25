@@ -166,3 +166,111 @@ group element	群論	S68	§2.2、p.22、正則表現	ja	群の元	正則表現�
 group element	群論	S69	スライド6、Definition of a Group、条件3	en	group element	単位元を左右から掛けても変わらない任意の元	同概念の英語用法
 identity element	群論	S68	§1.1、p.11、群の定義	ja	単位元	群の任意の元に左右から掛けてもその元を変えない元	同概念の日本語用法
 identity element	群論	S69	スライド6、Definition of a Group、条件3	en	identity element	群のすべての元 A に対して AE = EA = A を満たす E	同概念の英語用法
+group element	群論	S70	§1-2 p.8 問1	ja	群 G の元	演算の対象として取った群 G の任意の元	同概念の日本語用法
+group element	群論	S71	§1.1 p.8 問1.1.1	ja	群 G の元	逆元の公式を述べる際に取る元	同概念の日本語用法
+group element	群論	S75	定義2.7	en	element of a group	位数を定める対象となる元	同概念の英語用法
+identity element	群論	S70	§1-2 p.4 (G2)	ja	単位元	群の任意の元 a に対して ea = ae = a を満たす元 e	同概念の日本語用法
+identity element	群論	S70	§1-2 p.6 乗法の記法	ja	単位元	乗法では 1 または e と書く	同概念の日本語用法
+identity element	群論	S70	§1-2 p.6 加法の記法	ja	単位元	加法では 0 と書く	同概念の日本語用法
+identity element	群論	S71	§1.1 p.7	ja	単位元	モノイドの任意の元との積で左右の単位となる元。群にも適用される	同概念の日本語用法
+identity element	群論	S76	§1 p.1 (2)–(3)	en	identity element	群の任意の元 a に対して ea = ae = a を満たす元 e	同概念の英語用法
+associativity	群論	S70	§1-2 p.4 (G1)	ja	結合法則	任意の三元 a,b,c に対して (ab)c = a(bc) が成り立つこと	同概念の日本語用法
+associativity	群論	S71	§1.1 p.7	ja	結合法則	半群の二項演算に課す条件	同概念の日本語用法
+associativity	群論	S76	§1 p.1 (1)	en	associativity	任意の三元 a,b,c に対して (ab)c = a(bc) が成り立つこと	同概念の英語用法
+inverse element	群論	S70	§1-2 p.4 (G3)	ja	逆元	単位元を e とするとき、a に対して ab = ba = e を満たす元 b	同概念の日本語用法
+inverse element	群論	S70	§1-2 p.6 加法の記法	ja	逆元	加法では a の逆元を −a と書く	同概念の日本語用法
+inverse element	群論	S71	§1.1 p.7	ja	逆元	モノイドで両側の逆元を持つ元について定義	同概念の日本語用法
+inverse element	群論	S75	定義1.1	en	inverse	単位元を e とするとき、a に対して ab = ba = e を満たす元 b	同概念の英語用法
+group	群論	S71	§1.1 p.7	ja	群	すべての元が逆元を持つモノイド	同概念の日本語用法
+group	群論	S75	定義1.1	en	group	結合法則を満たす二項演算と単位元を持ち、各元に逆元がある集合	同概念の英語用法
+abelian group	群論	S70	§1-2 p.4 (G3)の後	ja	可換群	任意の二元 a,b に対して ab = ba となる群	同概念の日本語用法
+abelian group	群論	S70	§1-2 p.4 (G3)の後	ja	アーベル群	任意の二元 a,b に対して ab = ba となる群	同概念の日本語用法
+abelian group	群論	S71	§1.1 p.7	ja	アーベル群	任意の二元 a,b に対して ab = ba となる群	同概念の日本語用法
+abelian group	群論	S76	§1 p.1 (4)の後	en	abelian (or commutative)	任意の二元 a,b に対して ab = ba となる群	同概念の英語用法
+finite group	群論	S71	§1.1 p.8	ja	有限群	台集合が有限である群	同概念の日本語用法
+finite group	群論	S75	定義1.7	en	finite group	台集合が有限である群	同概念の英語用法
+order (of a group)	群論	S71	§1.1 p.8	ja	位数	群をなす集合の濃度	同概念の日本語用法
+order (of a group)	群論	S75	定義1.7	en	order	有限群の元の個数。無限群については無限大と書く	同概念の英語用法
+order (of an element)	群論	S71	§1.3 p.10 定理1.3.1直後	ja	位数	有限群の元 a に対し aⁿ が単位元となる最小の正整数 n	同概念の日本語用法
+order (of an element)	群論	S75	定義2.7	en	order	その元が生成する部分群の位数	同概念の英語用法
+subgroup	群論	S71	§1.2 p.8	ja	部分群	群の演算を制限して群となる部分集合	同概念の日本語用法
+subgroup	群論	S75	定義2.2	en	subgroup	群の演算を制限して群となる部分集合	同概念の英語用法
+center (of a group)	群論	S71	§1.2 p.9 問1.2.3の前	ja	中心	群のすべての元と可換な元からなる部分群	同概念の日本語用法
+center (of a group)	群論	S75	定義6.5	en	center	群のすべての元と可換な元からなる部分群	同概念の英語用法
+left coset	群論	S71	§1.3 p.9	ja	左剰余類	部分群 H と群の元 a に対する集合 aH = {ah ∣ h ∈ H}	同概念の日本語用法
+left coset	群論	S75	定義4.2	en	left cosets	部分群 H と群の元 a に対する集合 aH = {ah ∣ h ∈ H}	同概念の英語用法
+right coset	群論	S71	§1.3 p.10	ja	右剰余類	部分群 H と群の元 a に対する集合 Ha = {ha ∣ h ∈ H}	同概念の日本語用法
+right coset	群論	S75	定義4.2	en	right cosets	部分群 H と群の元 a に対する集合 Ha = {ha ∣ h ∈ H}	同概念の英語用法
+index (of a subgroup)	群論	S71	§1.3 p.10	ja	指数	群 G の部分群 H による異なる左剰余類の個数（濃度）	同概念の日本語用法
+index (of a subgroup)	群論	S75	定義4.4	en	index	左剰余類の個数が有限の場合	同概念の英語用法
+normal subgroup	群論	S71	§1.4 p.10	ja	正規部分群	任意の群の元 g に対して gH = Hg が成り立つ部分群 H	同概念の日本語用法
+normal subgroup	群論	S75	定義5.3	en	normal	任意の g と H の任意の元 h に対して ghg⁻¹ が H に属する	同概念の英語用法
+centralizer	群論	S71	§3.4 p.31	ja	中心化群	一つの元と可換な元の全体	同概念の日本語用法
+centralizer	群論	S71	§3.4 p.32	ja	中心化群	部分集合の各元と可換な元の全体	同概念の日本語用法
+centralizer	群論	S75	定義6.4	en	centralizer	空でない部分集合に対して定義	同概念の英語用法
+conjugacy class	群論	S71	§3.4 p.32 定理3.4.1の前	ja	共役類	群が自身に共役で作用するときの軌道	同概念の日本語用法
+conjugacy class	群論	S75	§8.9 共役作用	en	conjugacy classes	群が自身に共役で作用するときの軌道	同概念の英語用法
+group action	群論	S71	§3.1 p.27	ja	群の作用	群 G の集合 X への作用	同概念の日本語用法
+group action	群論	S72	p.174 式(2.5)直前	ja	群作用	相異なる点の順序付き組に誘導するもとの作用	同概念の日本語用法
+group action	群論	S73	p.4 関連事項14	ja	群作用	集合への作用	同概念の日本語用法
+group action	群論	S76	pp.14–15 §17	en	(left) group action	群 G の集合 X への左作用	同概念の英語用法
+left action	群論	S71	§3.1 pp.27–28 例3.1.2	ja	左作用	正則行列 P が行列 M を PMP⁻¹ に送る	同概念の日本語用法
+left action	群論	S73	p.4 関連事項14	ja	左作用	群 G の単位元を e とし、e·x = x と (gh)·x = g·(h·x) を満たす写像 G × X → X	同概念の日本語用法
+left action	群論	S75	定義8.2	en	left action	群から集合上の置換群への準同型	同概念の英語用法
+right action	群論	S71	§3.1 pp.27–28 例3.1.2	ja	右作用	正則行列 P が行列 M を P⁻¹MP に送る	同概念の日本語用法
+right action	群論	S74	p.3 主束の条件(1)	ja	右作用	群の積に対して変換の合成順が反転する	同概念の日本語用法
+right action	群論	S75	定義8.3、§8.5	en	right action	積 gh の作用では g が先に作用する	同概念の英語用法
+trivial action	群論	S71	§3.1 p.28 例3.1.3	ja	自明な作用	群のすべての元がすべての点を固定する作用	同概念の日本語用法
+trivial action	群論	S73	p.4 関連事項14	ja	自明な作用	群のすべての元がすべての点を固定する作用	同概念の日本語用法
+trivial action	群論	S76	§18 p.16 例 Trivial action	en	trivial action	群のすべての元がすべての点を固定する作用	同概念の英語用法
+orbit	群論	S71	§3.2 p.29	ja	軌道	一点 x に群 G のすべての元を作用させて得られる点の集合	同概念の日本語用法
+orbit	群論	S72	p.174 式(2.4)直前	ja	G-軌道	不動点数の平均と個数を比較する軌道	同概念の日本語用法
+orbit	群論	S75	定義8.7	en	orbit	一点 x に群 G のすべての元を作用させて得られる点の集合	同概念の英語用法
+stabilizer	群論	S71	§3.2 p.29	ja	安定化部分群	指定した点 x を固定する群の元全体からなる部分群	同概念の日本語用法
+stabilizer	群論	S72	p.175 式(2.10)直後	ja	固定部分群	拡大後の作用で指定した一点を固定する部分群	同概念の日本語用法
+stabilizer	群論	S75	定義8.7	en	stabilizer	指定した点 x を固定する群の元全体からなる部分群	同概念の英語用法
+transitive action	群論	S71	§3.2 p.30	ja	可移	軌道がちょうど一つ	同概念の日本語用法
+transitive action	群論	S72	p.174 式(2.4)	ja	推移的	軌道の個数が一つとなる条件	同概念の日本語用法
+transitive action	群論	S73	p.4 関連事項14	ja	推移的	任意の二点の間を移す群の元の存在	同概念の日本語用法
+transitive action	群論	S75	定義8.7	en	transitive	軌道がちょうど一つ	同概念の英語用法
+free action	群論	S74	p.3 主束の条件(1)	ja	自由に作用する	単位元と異なる元による右作用が不動点を持たない	同概念の日本語用法
+free action	群論	S73	p.4 関連事項14	ja	自由	推移性と合わせて単純推移性を述べる箇所	同概念の日本語用法
+free action	群論	S75	定義8.7	en	free	すべての点の安定化部分群が自明	同概念の英語用法
+free action	群論	S76	§18 p.15	en	free group action	各点の安定化部分群が自明	同概念の英語用法
+faithful action	群論	S71	§3.1 p.28 問3.1.5の前	ja	忠実	置換群への準同型が単射	同概念の日本語用法
+faithful action	群論	S73	p.4 関連事項14	ja	忠実	単位元以外の各元が少なくとも一点を動かす	同概念の日本語用法
+faithful action	群論	S73	p.4 関連事項14	ja	効果的	忠実と同義の呼称	同概念の日本語用法
+faithful action	群論	S75	定義8.7	en	faithful	作用の核が自明	同概念の英語用法
+faithful action	群論	S76	§18 p.15	en	faithful group action	作用の核が自明	同概念の英語用法
+act simply transitively	群論	S73	p.4 関連事項14	ja	単純推移的	自由かつ推移的な作用	同概念の日本語用法
+act simply transitively	群論	S74	p.3 主束の条件(1)の後	ja	単純推移的	群自身への右乗法による作用	同概念の日本語用法
+act simply transitively	群論	S77	問題3.3 p.3	en	simply transitive	二点を指定すると一方を他方に移す群の元が一意に存在する	同概念の英語用法
+category	圏論	S78	定義2.2	ja	圏	対象と射、各射の始域と終域、各対象の恒等射、合成可能な射の合成を指定し、結合律と恒等射の公理を課したもの	同概念の日本語用法
+category	圏論	S79	定義9.1.1	en	category	対象と射、各射の始域と終域、各対象の恒等射、合成可能な射の合成を指定し、結合律と恒等射の公理を課したもの	同概念の英語用法
+object (category theory)	圏論	S78	定義2.2	ja	対象	対象のクラスの元	同概念の日本語用法
+object (category theory)	圏論	S79	定義9.1.1	en	objects	圏の対象のクラスをなすもの	同概念の英語用法
+morphism	圏論	S78	定義2.2	ja	射	射のクラスの元	同概念の日本語用法
+morphism	圏論	S79	定義9.1.1	en	morphisms	二対象を指定したとき前者から後者に向かう射	同概念の英語用法
+domain (of a morphism)	圏論	S78	定義2.2	ja	始域	射 f ∶ X → Y の出発点となる対象 X	同概念の日本語用法
+domain (of a morphism)	圏論	S78	定義2.2	en	domain	射 f ∶ X → Y の出発点となる対象 X	日本語文献の英語併記を確認
+codomain (of a morphism)	圏論	S78	定義2.2	ja	終域	射 f ∶ X → Y の到着点となる対象 Y	同概念の日本語用法
+codomain (of a morphism)	圏論	S78	定義2.2	en	codomain	射 f ∶ X → Y の到着点となる対象 Y	日本語文献の英語併記を確認
+identity morphism	圏論	S78	定義2.2 (2)	ja	恒等射	対象 X から X への射で、左右の合成が定義されるとき相手の射を変えないもの	同概念の日本語用法
+identity morphism	圏論	S79	定義9.1.1	en	identity morphism	対象 X から X への射で、左右の合成が定義されるとき相手の射を変えないもの	同概念の英語用法
+composition (of morphisms)	圏論	S78	定義2.2	ja	合成	射の対に合成した射を対応させる演算	同概念の日本語用法
+composition (of morphisms)	圏論	S79	定義9.1.1	en	composition	始域と終域の合う射をこの順に合成する写像	同概念の英語用法
+commutative diagram	圏論	S78	§6 (6.9)	ja	可換図式	自然変換の自然性が与える正方形	同概念の日本語用法
+commutative diagram	圏論	S79	定義9.2.19	en	commutative diagram	グラフが生成する圏の各射集合上で関手が一定である図式	同概念の英語用法
+covariant functor	圏論	S78	定義4.2	ja	共変関手	対象と射を対応させ、射の向き、恒等射、合成を保つもの	同概念の日本語用法
+covariant functor	圏論	S79	定義9.2.1 (a)	en	covariant functor	対象と射を対応させ、射の向き、恒等射、合成を保つもの	同概念の英語用法
+contravariant functor	圏論	S78	定義4.2	ja	反変関手	対象と射を対応させ、恒等射を保ち、射の向きと合成順を逆にするもの	同概念の日本語用法
+contravariant functor	圏論	S79	定義9.2.1 (b)	en	contravariant functor	対象と射を対応させ、恒等射を保ち、射の向きと合成順を逆にするもの	同概念の英語用法
+product (category theory)	圏論	S78	定義3.2 p.6	ja	直積	対象の族への射影を備え、任意の対象から各因子への射の族が、ある一意な射と各射影の合成で表される対象	同概念の日本語用法
+product (category theory)	圏論	S78	定義3.2 p.6	ja	積	対象の族への射影を備え、任意の対象から各因子への射の族が、ある一意な射と各射影の合成で表される対象	同概念の日本語用法
+product (category theory)	圏論	S78	定義3.2 p.6	en	direct product	対象の族への射影を備え、任意の対象から各因子への射の族が、ある一意な射と各射影の合成で表される対象	日本語文献の英語併記を確認
+universal property	圏論	S78	定義3.2 p.6	ja	普遍性	直積の場合、各因子への射の族を与えると、各射影との合成がその族になる直積への射が一意に存在する性質	同概念の日本語用法
+universal property	圏論	S78	定義3.2 p.6	en	universality	直積の場合、各因子への射の族を与えると、各射影との合成がその族になる直積への射が一意に存在する性質	日本語文献の英語併記を確認
+fiber product	圏論	S78	定義3.20 p.9	ja	ファイバー積	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	同概念の日本語用法
+fiber product	圏論	S78	定義3.20 p.9	ja	引き戻し	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	同概念の日本語用法
+fiber product	圏論	S78	定義3.20 p.9	en	pullback	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	日本語文献の英語併記を確認
+fiber product	圏論	S78	定義3.20 p.9	en	fiber product	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	日本語文献の英語併記を確認
