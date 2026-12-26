@@ -298,33 +298,45 @@ torsion subgroup	数論幾何	S87	§1.4 p.7、E_tors の定義	ja	ねじれ部�
 torsion subgroup	数論幾何	S88	§1.1 p.2、モーデル・ヴェイユの定理の直後	ja	ねじれ部分群	数体 F 上の有理点の群 E(F) の有限位数の点全体	有理点に限定
 torsion subgroup	数論幾何	S89	§2.3 定義2.20の直後	ja	捩れ部分群	E(K) の捩れ点全体がなす部分群	有理点に限定
 torsion subgroup	数論幾何	S91	p.5、Mordell–Weil の定理の直後	en	torsion subgroup	有理点の群 E(Q) の有限位数の点全体	英語本文
-arithmetic tensor geometry	テンソル幾何	S93	p.1 §1	en	arithmetic tensor geometry	配置したテンソルの幾何学的な値と係数の近似や可除性との関係を扱う理論	原語の用例。訳語の定着は判定しない
-arithmetic tensor geometry	テンソル幾何	S92	PDF p.2 訳語について	ja	数論的テンソル幾何学	配置したテンソルの幾何学的な値と係数の近似や可除性との関係を扱う理論	同じ意味の日本語用例。標準訳とは限らない
-restriction	テンソル幾何	S93	p.8 §3.1	en	restriction	各位置の線形写像のテンソル積による変換	原語の用例。訳語の定着は判定しない
-restriction	テンソル幾何	S92	p.51 定義16	ja	制限	各位置の線形写像のテンソル積による変換	同じ意味の日本語用例。標準訳とは限らない
-shared label	テンソル幾何	S93	p.8 §3.1	en	shared label	指定した位置で一つの添字を共有する対角テンソル	原語の用例。訳語の定着は判定しない
-shared label	テンソル幾何	S92	p.46 定義20	ja	共有添字	指定した位置で一つの添字を共有する対角テンソル	同じ意味の日本語用例。標準訳とは限らない
-wire	テンソル幾何	S93	p.1 §1.1	en	wire	二点で一つの添字を共有するテンソル	原語の用例。訳語の定着は判定しない
-wire	テンソル幾何	S92	p.46 定義20	ja	ワイヤ	二点で一つの添字を共有するテンソル	同じ意味の日本語用例。標準訳とは限らない
-spectral point	テンソル幾何	S93	p.8 §3.1	en	spectral point	制限で単調な非負実数値の半環準同型	原語の用例。訳語の定着は判定しない
-spectral point	テンソル幾何	S92	p.64 定義22	ja	スペクトル点	制限で単調な非負実数値の半環準同型	同じ意味の日本語用例。標準訳とは限らない
-asymptotic spectrum	テンソル幾何	S95	p.52 §4.2 定理4.1直前	en	asymptotic spectrum	前順序付き半環の単調な非負実数値準同型全体	原語の用例。訳語の定着は判定しない
-asymptotic spectrum	テンソル幾何	S96	§5 定義5.2・事実5.4	ja	漸近スペクトル	前順序付き半環の単調な非負実数値準同型全体	同じ意味の日本語用例。標準訳とは限らない
-asymptotic preorder	テンソル幾何	S96	§5 定義5.3	en	asymptotic preorder	冪の比較に劣指数個の直和を許す前順序	原語の用例。訳語の定着は判定しない
-asymptotic preorder	テンソル幾何	S96	§5 定義5.3	ja	漸近前順序	冪の比較に劣指数個の直和を許す前順序	同じ意味の日本語用例。標準訳とは限らない
-mean width	テンソル幾何	S94	p.1 §1	en	mean width	線分の値がその長さに等しくなるよう正規化した凸包の平均幅	原語の用例。訳語の定着は判定しない
-mean width	テンソル幾何	S92	p.73 定義25	ja	平均幅	線分の値がその長さに等しくなるよう正規化した凸包の平均幅	同じ意味の日本語用例。標準訳とは限らない
-two-error bound	テンソル幾何	S93	pp.2–3 定理1.1	en	two-error bound	絶対値の小さい誤差と合同誤差を同時に許す評価	原語の用例。訳語の定着は判定しない
-two-error bound	テンソル幾何	S92	p.98 第10章	ja	二誤差評価	絶対値の小さい誤差と合同誤差を同時に許す評価	同じ意味の日本語用例。標準訳とは限らない
-adelic comparison	テンソル幾何	S98	pp.6–7 定理A.1	en	adelic comparison	数体の各素点の局所汎関数と幾何学的な値の比較	原語の用例。訳語の定着は判定しない
-adelic comparison	テンソル幾何	S92	第12章 pp.109–114	ja	アデール的比較	数体の各素点の局所汎関数と幾何学的な値の比較	同じ意味の日本語用例。標準訳とは限らない
-cut rank	テンソル幾何	S93	p.7 §2	en	cut rank	二組に分けた添字を行と列にした行列のランク	原語の用例。訳語の定着は判定しない
-cut rank	テンソル幾何	S92	p.56 定義21	ja	切断ランク	二組に分けた添字を行と列にした行列のランク	同じ意味の日本語用例。標準訳とは限らない
-modular spectral point	テンソル幾何	S93	p.13 補題5.3直前	en	modular spectral point	二誤差を許す前順序にも単調なスペクトル点	原語の用例。訳語の定着は判定しない
-tensor functional	テンソル幾何	S99	p.2 定義1.2	en	tensor functional	係数の付値と配置に応じた積・直和・単調性の公理を満たす関数	原語の用例。訳語の定着は判定しない
-Euclidean price system	テンソル幾何	S97	定義2.4	en	Euclidean price system	有限配置ごとのスペクトル点と距離・斉次性が整合する体系	原語の用例。訳語の定着は判定しない
-spectral functional	テンソル幾何	S93	p.8 §3.2	en	spectral functional	スペクトル点の対数を尺度倍した汎関数	原語の用例
-spectral functional	テンソル幾何	S92	p.198 付録C	ja	スペクトル汎関数	スペクトル点の対数を尺度倍した汎関数	対応する日本語用例
-similarity embedding	テンソル幾何	S100	標題・定義2.1	en	similarity embedding	距離を一定の正の倍率で変える写像	原語の用例
-similarity embedding	テンソル幾何	S100	定義2.1	ja	相似埋め込み	距離を一定の正の倍率で変える写像	対応する日本語用例
-spectral functional	テンソル幾何	S101	pp.7–9 定義1.2.13・1.2.16	en	logarithmic spectral functionals	正の尺度ではスペクトル点の対数の尺度倍	一点での尺度 0 も統一して扱う
+line bundle	代数幾何	S50	PDF p.4	ja	直線束	切断の層を介して可逆層と同一視	同一視の規約を本文で確認
+line bundle	代数幾何	S58	定理 3.3, p.37	ja	直線束	Abel 多様体とその双対の積上の直線束	本文の用例を確認
+line bundle	代数幾何	S93	第 VI 章 p.95	en	line bundle	アーベル多様体上の直線束と平行移動	本文の用例を確認
+invertible sheaf	代数幾何	S92	§3.6, p.8	ja	可逆層（invertible sheaf）	階数 1 の局所自由加群層	英日併記と定義を確認
+tensor product of sheaves of modules	代数幾何	S92	§3.6, p.8	ja	層のテンソル積、テンソル積（tensor product）	開集合上での加群のテンソル積からなる前層の層化	定義を確認
+tensor product of sheaves of modules	代数幾何	S94	§17.16、補題 17.16.1 の前	en	tensor product	環付き空間上の二つの加群層のテンソル積	層化を確認
+Picard group	代数幾何	S92	§3.6, p.8	ja	Picard 群（Picard group）	可逆層の同型類にテンソル積を入れた群	英日併記と定義を確認
+Picard group	代数幾何	S95	定義 17.25.9	en	Picard group	可逆加群の同型類からなるアーベル群	定義を確認
+dual abelian variety	数論幾何	S58	定義 3.4, p.38	ja	双対 Abel 多様体（dual Abelian variety）	定理 3.3 の普遍性を満たす多様体	英日併記を確認。辞書では Abel を片仮名表記
+dual abelian variety	数論幾何	S93	定義 6.19, p.96	en	dual of X	Picard スキームの単位元を含む連結成分	定義を確認
+Poincaré bundle	数論幾何	S58	定義 3.4, p.38	ja	Poincaré 束（Poincaré bundle）	定理 3.3 に現れる普遍族	英日併記を確認
+Poincaré bundle	数論幾何	S93	定義 6.19, p.96	en	Poincaré bundle	普遍直線束を X とその双対の積に制限したもの	定義を確認
+arithmetic tensor geometry	テンソル幾何	S97	p.1 §1	en	arithmetic tensor geometry	配置したテンソルの幾何学的な値と係数の近似や可除性との関係を扱う理論	原語の用例。訳語の定着は判定しない
+arithmetic tensor geometry	テンソル幾何	S96	PDF p.2 訳語について	ja	数論的テンソル幾何学	配置したテンソルの幾何学的な値と係数の近似や可除性との関係を扱う理論	同じ意味の日本語用例。標準訳とは限らない
+restriction	テンソル幾何	S97	p.8 §3.1	en	restriction	各位置の線形写像のテンソル積による変換	原語の用例。訳語の定着は判定しない
+restriction	テンソル幾何	S96	p.51 定義16	ja	制限	各位置の線形写像のテンソル積による変換	同じ意味の日本語用例。標準訳とは限らない
+shared label	テンソル幾何	S97	p.8 §3.1	en	shared label	指定した位置で一つの添字を共有する対角テンソル	原語の用例。訳語の定着は判定しない
+shared label	テンソル幾何	S96	p.46 定義20	ja	共有添字	指定した位置で一つの添字を共有する対角テンソル	同じ意味の日本語用例。標準訳とは限らない
+wire	テンソル幾何	S97	p.1 §1.1	en	wire	二点で一つの添字を共有するテンソル	原語の用例。訳語の定着は判定しない
+wire	テンソル幾何	S96	p.46 定義20	ja	ワイヤ	二点で一つの添字を共有するテンソル	同じ意味の日本語用例。標準訳とは限らない
+spectral point	テンソル幾何	S97	p.8 §3.1	en	spectral point	制限で単調な非負実数値の半環準同型	原語の用例。訳語の定着は判定しない
+spectral point	テンソル幾何	S96	p.64 定義22	ja	スペクトル点	制限で単調な非負実数値の半環準同型	同じ意味の日本語用例。標準訳とは限らない
+asymptotic spectrum	テンソル幾何	S99	p.52 §4.2 定理4.1直前	en	asymptotic spectrum	前順序付き半環の単調な非負実数値準同型全体	原語の用例。訳語の定着は判定しない
+asymptotic spectrum	テンソル幾何	S100	§5 定義5.2・事実5.4	ja	漸近スペクトル	前順序付き半環の単調な非負実数値準同型全体	同じ意味の日本語用例。標準訳とは限らない
+asymptotic preorder	テンソル幾何	S100	§5 定義5.3	en	asymptotic preorder	冪の比較に劣指数個の直和を許す前順序	原語の用例。訳語の定着は判定しない
+asymptotic preorder	テンソル幾何	S100	§5 定義5.3	ja	漸近前順序	冪の比較に劣指数個の直和を許す前順序	同じ意味の日本語用例。標準訳とは限らない
+mean width	テンソル幾何	S98	p.1 §1	en	mean width	線分の値がその長さに等しくなるよう正規化した凸包の平均幅	原語の用例。訳語の定着は判定しない
+mean width	テンソル幾何	S96	p.73 定義25	ja	平均幅	線分の値がその長さに等しくなるよう正規化した凸包の平均幅	同じ意味の日本語用例。標準訳とは限らない
+two-error bound	テンソル幾何	S97	pp.2–3 定理1.1	en	two-error bound	絶対値の小さい誤差と合同誤差を同時に許す評価	原語の用例。訳語の定着は判定しない
+two-error bound	テンソル幾何	S96	p.98 第10章	ja	二誤差評価	絶対値の小さい誤差と合同誤差を同時に許す評価	同じ意味の日本語用例。標準訳とは限らない
+adelic comparison	テンソル幾何	S102	pp.6–7 定理A.1	en	adelic comparison	数体の各素点の局所汎関数と幾何学的な値の比較	原語の用例。訳語の定着は判定しない
+adelic comparison	テンソル幾何	S96	第12章 pp.109–114	ja	アデール的比較	数体の各素点の局所汎関数と幾何学的な値の比較	同じ意味の日本語用例。標準訳とは限らない
+cut rank	テンソル幾何	S97	p.7 §2	en	cut rank	二組に分けた添字を行と列にした行列のランク	原語の用例。訳語の定着は判定しない
+cut rank	テンソル幾何	S96	p.56 定義21	ja	切断ランク	二組に分けた添字を行と列にした行列のランク	同じ意味の日本語用例。標準訳とは限らない
+modular spectral point	テンソル幾何	S97	p.13 補題5.3直前	en	modular spectral point	二誤差を許す前順序にも単調なスペクトル点	原語の用例。訳語の定着は判定しない
+tensor functional	テンソル幾何	S103	p.2 定義1.2	en	tensor functional	係数の付値と配置に応じた積・直和・単調性の公理を満たす関数	原語の用例。訳語の定着は判定しない
+Euclidean price system	テンソル幾何	S101	定義2.4	en	Euclidean price system	有限配置ごとのスペクトル点と距離・斉次性が整合する体系	原語の用例。訳語の定着は判定しない
+spectral functional	テンソル幾何	S97	p.8 §3.2	en	spectral functional	スペクトル点の対数を尺度倍した汎関数	原語の用例
+spectral functional	テンソル幾何	S96	p.198 付録C	ja	スペクトル汎関数	スペクトル点の対数を尺度倍した汎関数	対応する日本語用例
+similarity embedding	テンソル幾何	S104	標題・定義2.1	en	similarity embedding	距離を一定の正の倍率で変える写像	原語の用例
+similarity embedding	テンソル幾何	S104	定義2.1	ja	相似埋め込み	距離を一定の正の倍率で変える写像	対応する日本語用例
+spectral functional	テンソル幾何	S105	pp.7–9 定義1.2.13・1.2.16	en	logarithmic spectral functionals	正の尺度ではスペクトル点の対数の尺度倍	一点での尺度 0 も統一して扱う
