@@ -339,7 +339,7 @@ spectral functional	テンソル幾何	S97	p.8 §3.2	en	spectral functional	ス�
 spectral functional	テンソル幾何	S96	p.198 付録C	ja	スペクトル汎関数	スペクトル点の対数を尺度倍した汎関数	対応する日本語用例
 similarity embedding	テンソル幾何	S104	標題・定義2.1	en	similarity embedding	距離を一定の正の倍率で変える写像	原語の用例
 similarity embedding	テンソル幾何	S104	定義2.1	ja	相似埋め込み	距離を一定の正の倍率で変える写像	対応する日本語用例
-spectral functional	テンソル幾何	S105	pp.7–9 定義1.2.13・1.2.16	en	logarithmic spectral functionals	正の尺度ではスペクトル点の対数の尺度倍	一点での尺度 0 も統一して扱う
+spectral functional	テンソル幾何	S105	pp.7–9 定義1.2.13・1.2.16	en	logarithmic spectral functionals	正の尺度ではスペクトル点の対数の尺度倍	対数値を強調する複数形。尺度 0 の場合も含む
 geometric tensor functional	テンソル幾何	S103	pp.2–3 §1.2・定理1.3	en	geometric tensor functional	自明な付値を用い、配置について正の一次同次であるテンソル汎関数	英語本文の用法。定訳未確認
 local tensor functional	テンソル幾何	S103	pp.2–3 §1.2・定理1.3	en	local tensor functional	指定した素点と正の尺度のもとで係数の絶対値を反映するテンソル汎関数	英語本文の用法。定訳未確認
 archimedean transfer	テンソル幾何	S97	p.79 定理16.4	en	Archimedean transfer	無限素点での近似と高さの条件を同時に満たす列を排除する定理	英語本文の用法。定訳未確認
