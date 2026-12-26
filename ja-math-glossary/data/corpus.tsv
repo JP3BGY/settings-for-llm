@@ -323,3 +323,8 @@ cut rank	テンソル幾何	S92	p.56 定義21	ja	切断ランク	二組に分け
 modular spectral point	テンソル幾何	S93	p.13 補題5.3直前	en	modular spectral point	二誤差を許す前順序にも単調なスペクトル点	原語の用例。訳語の定着は判定しない
 tensor functional	テンソル幾何	S99	p.2 定義1.2	en	tensor functional	係数の付値と配置に応じた積・直和・単調性の公理を満たす関数	原語の用例。訳語の定着は判定しない
 Euclidean price system	テンソル幾何	S97	定義2.4	en	Euclidean price system	有限配置ごとのスペクトル点と距離・斉次性が整合する体系	原語の用例。訳語の定着は判定しない
+spectral functional	テンソル幾何	S93	p.8 §3.2	en	spectral functional	スペクトル点の対数を尺度倍した汎関数	原語の用例
+spectral functional	テンソル幾何	S92	p.198 付録C	ja	スペクトル汎関数	スペクトル点の対数を尺度倍した汎関数	対応する日本語用例
+similarity embedding	テンソル幾何	S100	標題・定義2.1	en	similarity embedding	距離を一定の正の倍率で変える写像	原語の用例
+similarity embedding	テンソル幾何	S100	定義2.1	ja	相似埋め込み	距離を一定の正の倍率で変える写像	対応する日本語用例
+spectral functional	テンソル幾何	S101	pp.7–9 定義1.2.13・1.2.16	en	logarithmic spectral functionals	正の尺度ではスペクトル点の対数の尺度倍	一点での尺度 0 も統一して扱う
