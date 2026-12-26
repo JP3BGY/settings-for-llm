@@ -350,8 +350,9 @@ weighted W tensor	テンソル幾何	S107	p.1 §1	en	weighted W tensor	三つの
 subrank	テンソル幾何	S99	p.50 §4.1	en	subrank	与えたテンソルから制限で得られる対角テンソルの最大サイズ	英語本文の用法。定訳未確認
 boundary flux	テンソル幾何	S97	p.22 §7	en	boundary flux	方向ごとに台を一意に決める入力を取り、射影位置とビット数の積の和を球面で積分した量	英語本文の用法。定訳未確認
 trivalent program	テンソル幾何	S97	p.35 §9.1	en	trivalent program	各添字が二値で各局所表の添字が高々三つ、成分が0と±1であるテンソルネットワーク	英語本文の用法。定訳未確認
-two-phase circuit	テンソル幾何	S97	p.87 補題17.1	en	two-phase circuit	出力の順序を二期に分けて各期で読み出しが参照できる座標を制限した回路	英語本文の用法。定訳未確認
-Gaussian cut formula	テンソル幾何	S97	p.92 定理A.1	en	Gaussian cut formula	有限アーベル群の直積の部分群に対し切断ランクの対数の積分で共通の値を与える公式	英語本文の用法。定訳未確認
-abelian code	テンソル幾何	S97	p.92 付録A	en	abelian codes	有限アーベル群の直積の部分群。一般の符号には部分群の条件は不要	英語本文の用法。定訳未確認
-degree sector	テンソル幾何	S97	p.97 付録B	en	degree sector	各入力の外積の次数を固定した行列式テンソル	英語本文の用法。定訳未確認
+two-phase circuit	テンソル幾何	S97	p.87 補題17.1	en	two-phase circuit	出力の順序を二段階に分けて各段階で読み出しが参照できる座標を制限した回路	英語本文の用法。定訳未確認
+Gaussian cut formula	テンソル幾何	S97	p.92 定理A.1	en	Gaussian cut formula	有限アーベル群の直積の部分群の指示テンソルについて、標準ガウスベクトルで射影した切断ランクの対数を閾値で積分し、その期待値の定数倍で全空間上の通常のスペクトル汎関数の共通値を表す公式	英語本文の用法。定訳未確認
+abelian code	テンソル幾何	S97	p.92 付録A	en	abelian codes	ATG では有限アーベル群の直積の部分群を指す。群環のイデアルを指す符号理論の用法とは区別	英語本文の用法。定訳未確認
+degree sector	テンソル幾何	S97	p.97 付録B	en	degree sector	ATG 付録 B で各入力の外積の次数を固定した行列式テンソル	英語本文の用法。定訳未確認
 scored exterior powers	テンソル幾何	S97	p.97 定理B.1	en	Scored exterior powers	各列の使用回数に実数の重みを掛けた総和と外積テンソルの値の和を最大化する設定	英語本文の用法。定訳未確認
+abelian code	符号理論	S108	p.1 §I	en	abelian codes	有限アーベル群の群環のイデアル。原稿は群の位数を標数が割らない有限体を扱う	英語本文の用法。ATG の用法と異なる
