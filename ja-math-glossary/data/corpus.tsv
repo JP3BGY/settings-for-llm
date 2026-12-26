@@ -313,7 +313,7 @@ Poincaré bundle	数論幾何	S93	定義 6.19, p.96	en	Poincaré bundle	普遍�
 arithmetic tensor geometry	テンソル幾何	S97	p.1 §1	en	arithmetic tensor geometry	配置したテンソルの幾何学的な値と係数の近似や可除性との関係を扱う理論	原語の用例。訳語の定着は判定しない
 arithmetic tensor geometry	テンソル幾何	S96	PDF p.2 訳語について	ja	数論的テンソル幾何学	配置したテンソルの幾何学的な値と係数の近似や可除性との関係を扱う理論	同じ意味の日本語用例。標準訳とは限らない
 restriction	テンソル幾何	S97	p.8 §3.1	en	restriction	各位置の線形写像のテンソル積による変換	原語の用例。訳語の定着は判定しない
-restriction	テンソル幾何	S96	p.51 定義16	ja	制限	各位置の線形写像のテンソル積による変換	同じ意味の日本語用例。標準訳とは限らない
+restriction	テンソル幾何	S96	p.42 定義16、p.51 再掲	ja	制限	各位置の線形写像のテンソル積による変換	同じ意味の日本語用例。標準訳とは限らない
 shared label	テンソル幾何	S97	p.8 §3.1	en	shared label	指定した位置で一つの添字を共有する対角テンソル	原語の用例。訳語の定着は判定しない
 shared label	テンソル幾何	S96	p.46 定義20	ja	共有添字	指定した位置で一つの添字を共有する対角テンソル	同じ意味の日本語用例。標準訳とは限らない
 wire	テンソル幾何	S97	p.1 §1.1	en	wire	二点で一つの添字を共有するテンソル	原語の用例。訳語の定着は判定しない
@@ -340,3 +340,11 @@ spectral functional	テンソル幾何	S96	p.198 付録C	ja	スペクトル汎�
 similarity embedding	テンソル幾何	S104	標題・定義2.1	en	similarity embedding	距離を一定の正の倍率で変える写像	原語の用例
 similarity embedding	テンソル幾何	S104	定義2.1	ja	相似埋め込み	距離を一定の正の倍率で変える写像	対応する日本語用例
 spectral functional	テンソル幾何	S105	pp.7–9 定義1.2.13・1.2.16	en	logarithmic spectral functionals	正の尺度ではスペクトル点の対数の尺度倍	一点での尺度 0 も統一して扱う
+geometric tensor functional	テンソル幾何	S103	pp.2–3 §1.2・定理1.3	en	geometric tensor functional	自明な付値を用い、配置について正の一次同次であるテンソル汎関数	英語本文の用法。定訳未確認
+local tensor functional	テンソル幾何	S103	pp.2–3 §1.2・定理1.3	en	local tensor functional	指定した素点と正の尺度のもとで係数の絶対値を反映するテンソル汎関数	英語本文の用法。定訳未確認
+archimedean transfer	テンソル幾何	S97	p.79 定理16.4	en	Archimedean transfer	無限素点での近似と高さの条件を同時に満たす列を排除する定理	英語本文の用法。定訳未確認
+polynomial certificate	テンソル幾何	S97	p.76 定義16.1	en	Polynomial certificate	すべての複素代入で値の上界が成り立つ整数係数多項式族と対象を与える代入。次数・係数・代入値の条件も課す	英語本文の用法。定訳未確認
+history sum	テンソル幾何	S106	p.10 定義2.4 (4) 式(9)	en	History-Sum Presentation	境界を固定し内部の選択ごとの重みを加える表示	英語本文の用法。定訳未確認
+modular spectral plane	テンソル幾何	S97	p.74 定理1.1の証明	en	modular spectral plane	二種類の誤差を許す比較でも単調なスペクトル点から得る整合的な族が距離を実現するユークリッド平面	英語本文の用法。定訳未確認
+weighted W tensor	テンソル幾何	S107	p.1 §1	en	weighted W tensor	三つの基底テンソルのうち一つずつ異なる位置に1の添字がある W テンソルに係数を付けたもの（局所基底の交換を含む）	英語本文の用法。定訳未確認
+subrank	テンソル幾何	S99	p.50 §4.1	en	subrank	与えたテンソルから制限で得られる対角テンソルの最大サイズ	英語本文の用法。定訳未確認
