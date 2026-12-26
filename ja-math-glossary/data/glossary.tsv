@@ -258,3 +258,8 @@
 数学基礎論	圏論	product (category theory)	direct product; categorical product	直積／積	対象の族への射影を備え、任意の対象から各因子への射の族が、ある一意な射と各射影の合成で表される対象	S78（定義3.2 p.6）	確認済	
 数学基礎論	圏論	universal property	universality	普遍性	直積の場合、各因子への射の族を与えると、各射影との合成がその族になる直積への射が一意に存在する性質	S78（定義3.2 p.6）	確認済	直積の場合の用例
 数学基礎論	圏論	fiber product	fibered product; fibre product; pullback	ファイバー積／引き戻し	二つの射 X → Z と Y → Z に対し、Z への二つの合成が一致する可換正方形の左上の対象と射影の組で、同じ条件を満たす任意の組から射影と両立する射が一意に存在するもの	S78（定義3.20 p.9）	確認済	微分形式を射に沿って引き戻す操作とは区別する
+代数幾何	加群の層	line bundle		直線束	階数 1 のベクトル束。切断の層を通じて可逆層と同一視する。	S50（p.4）; S58（p.37）; S93（p.95）	確認済	全空間と切断の層を文脈で区別する。
+代数幾何	加群の層	tensor product of sheaves of modules	tensor product of modules on a ringed space	加群層のテンソル積	開集合ごとに構造層の切断の環上でテンソル積を取り、得られた前層を層化したもの。	S92（§3.6, p.8）; S94（§17.16）	確認済	大域切断どうしのテンソル積とは一般に異なる。
+代数幾何	加群の層	Picard group		Picard 群	可逆層の同型類をテンソル積で群にしたもの。	S92（§3.6, p.8）; S95（定義 17.25.9）	確認済	Picard スキームと区別する。
+数論幾何	楕円曲線・アーベル多様体	dual abelian variety	dual Abelian variety	双対アーベル多様体	アーベル多様体の Picard スキームの単位元を含む連結成分。	S58（定理 3.3・定義 3.4, pp.37–38）; S93（定義 6.19, p.96）	確認済	S58 の原表記は「双対 Abel 多様体」。
+数論幾何	楕円曲線・アーベル多様体	Poincaré bundle	Poincare bundle; Poincaré line bundle	Poincaré 束	アーベル多様体とその双対との積の上で、原点上の自明化を備えた代数的に自明な直線束の族を分類する普遍族。	S58（定義 3.4, p.38）; S93（定義 6.19, p.96）	確認済	各ファイバーについての代数的自明性を指す。
