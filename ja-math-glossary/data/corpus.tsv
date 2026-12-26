@@ -349,7 +349,7 @@ modular spectral plane	テンソル幾何	S97	p.74 定理1.1の証明	en	modular
 weighted W tensor	テンソル幾何	S107	p.1 §1	en	weighted W tensor	三つの基底テンソルのうち一つずつ異なる位置に1の添字がある W テンソルに係数を付けたもの（局所基底の交換を含む）	英語本文の用法。定訳未確認
 subrank	テンソル幾何	S99	p.50 §4.1	en	subrank	与えたテンソルから制限で得られる対角テンソルの最大サイズ	英語本文の用法。定訳未確認
 boundary flux	テンソル幾何	S97	p.22 §7	en	boundary flux	方向ごとに台を一意に決める入力を取り、射影位置とビット数の積の和を球面で積分した量	英語本文の用法。定訳未確認
-trivalent program	テンソル幾何	S97	p.35 §9.1	en	trivalent program	各添字が二値で各局所表の添字が高々三つ、成分が0と±1であるテンソルネットワーク	英語本文の用法。定訳未確認
+trivalent program	テンソル幾何	S97	p.35 §9.1	en	trivalent program	各添字が二値で各局所テンソルの添字が高々三つ、成分が0と±1であるテンソルネットワーク	英語本文の用法。定訳未確認
 two-phase circuit	テンソル幾何	S97	p.87 補題17.1	en	two-phase circuit	出力の順序を二段階に分けて各段階で読み出しが参照できる座標を制限した回路	英語本文の用法。定訳未確認
 Gaussian cut formula	テンソル幾何	S97	p.92 定理A.1	en	Gaussian cut formula	有限アーベル群の直積の部分群の指示テンソルについて、標準ガウスベクトルで射影した切断ランクの対数を閾値で積分し、その期待値の定数倍で全空間上の通常のスペクトル汎関数の共通値を表す公式	英語本文の用法。定訳未確認
 abelian code	テンソル幾何	S97	p.92 付録A	en	abelian codes	ATG では有限アーベル群の直積の部分群を指す。群環のイデアルを指す符号理論の用法とは区別	英語本文の用法。定訳未確認
