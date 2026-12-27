@@ -374,3 +374,17 @@ Gaussian state	量子計算	P26	§4.2, 定義 4.10(b), p.24	en	Gaussian state	�
 admissible map	数論幾何	P26	§8.1, 定義 8.1(b), p.34	en	admissible map	スカラー接写像をもつ向き付け J との組 (ι, Jι) が曲線の二乗から幾何学的点の上で単射となる準同型	定義を確認。P26 §8 固有の用語
 Brandt module	数論幾何	P26	§11.1, 定義 11.1(a), p.48	en	Brandt module	レベル構造付き極大曲線の同型類を正規直交基底とする複素ベクトル空間	定義を確認
 Brandt operator	数論幾何	P26	§11.1, 定義 11.1(b), p.48	en	Brandt operators	Brandt 加群上で指定次数の同種写像にわたる和が定める線形作用素	定義を確認
+elliptic curve discrete logarithm problem	暗号理論	S81	§2, p.2	ja	楕円曲線離散対数問題（Elliptic Curve DLP, ECDLP）	楕円曲線の有理点群の素数位数巡回部分群における離散対数問題	英日併記と略称を本文で確認
+elliptic curve discrete logarithm problem	暗号理論	S8	§3 定義1, p.3（通し p.331）	ja	離散対数問題 (ECDLP)	有限体 F_q 上の楕円曲線 E(F_q) の点 G, Y に対し Y = xG となる整数 x を求める問題	定義と略称を本文で確認
+elliptic curve discrete logarithm problem	暗号理論	P31	§1, p.1；§2, p.4	en	Elliptic Curve Discrete Logarithm Problem (ECDLP)	有限体 F_q 上の楕円曲線 E(F_q) の素数位数点 P と Q = [x*]P から未知スカラー x* を求める問題	同概念の英語用法と略称を確認
+complex multiplication	数論幾何	S109	§1.3, p.4	ja	虚数乗法／CM 型 (CM=complex multiplication)	複素数体上の楕円曲線の自己準同型環が Z より真に大きく（虚二次整環に）なる性質	英日併記と略称を本文で確認
+complex multiplication	数論幾何	S60	§1.6 命題1.34・定理1.40, pp.9–10	ja	虚数乗法／CM 型 (虚数乗法をもつ)	End(E) が虚二次体の整環 O_D と同型になる楕円曲線とその理論	日本語用例を本文で確認
+complex multiplication	数論幾何	P31	Abstract, p.1；§3.2, p.6	en	complex multiplication / CM endomorphism	有限体上の楕円曲線 E が整数倍以外の効率的な自己準同型 ψ ∈ End(E)（ψ² = −d_0 等）をもつ構造	同概念の英語用法と略称を確認
+Siegel upper half-space	数論幾何	S59	p.6 定義	ja	g 次 Siegel 上半空間 (Siegel upper half space)	虚部が正定値である g 次複素対称行列全体の集合 H_g = {τ ∈ Mat(g, C) | ^tτ = τ, Im τ > 0}	英日併記と定義を本文で確認
+Siegel upper half-space	数論幾何	S108	§1.1, p.1	ja	ジーゲル上半空間	虚部が正定値である n 次複素対称行列全体の有界対称領域 H_n = {Z = ^tZ ∈ M_n(C); Z = X + iY, Y > 0}	カナ表記と定義を本文で確認
+Siegel upper half-space	数論幾何	P32	§1, p.3	en	Siegel upper half-space	虚部 Y が正定値対称行列である階数 s の複素周期行列 Ω = X + iY のなす領域 H_s	同概念の英語用法を確認
+symplectic group	群論	S108	§1.1, p.1	ja	シンプレクティック群	交代行列 J = (0, −1_n; 1_n, 0) に対し g J ^tg = J（同値に ^tg J g = J）を満たす 2n 次実行列の群 Sp(n, R)	定義を本文で確認
+symplectic group	群論	S59	p.6 定義	ja	g 次整シンプレクティック群 (integral symplectic group)	交代形式を保つ 2g 次整数行列からなる群 Sp(I_g, Z)（Siegel モジュラー群）	複合語での英日併記を本文で確認
+symplectic group	群論	P32	§1, p.3	en	Sp_{2s}(Z)	Siegel 上半空間 H_s に一次分数変換 (AΩ + B)(CΩ + D)^{-1} で作用する 2s 次整シンプレクティック群	英語記号と作用を確認
+LLL-reduced basis	格子暗号	S110	§2.2 定義2.4・定義2.5, p.5（通し p.103）	ja	LLL 簡約基底／δ-LLL 簡約基底	グラム・シュミット係数に関するサイズ簡約条件とパラメータ δ ∈ (0.25, 1] の Lovász 条件を満たす格子基底	定義を本文で確認
+LLL-reduced basis	格子暗号	P32	§6 定理6.1(1)	en	LLL-reduced	パラメータ δ = 3/4, η = 1/2 の LLL 条件を満たす正定値対称行列（格子グラム行列）	同概念の英語用法を確認
