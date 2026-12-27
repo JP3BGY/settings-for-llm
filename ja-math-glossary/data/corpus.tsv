@@ -353,3 +353,24 @@ tensor product of sheaves of modules	代数幾何	P23	II.5, p.109	en	tensor prod
 tensor product of sheaves of modules	代数幾何	P24	§5.1, 命題 1.12(b), p.162	en	F ⊗_O_X G	準連接層の場合、アフィン開集合上の切断は切断のテンソル積で計算できる	記号と計算の仮定を確認
 line bundle	代数幾何	P29	§8, p.74	en	line bundles	平行移動による引き戻しで類が変わらない直線束を用いた Pic⁰ の記述	用法を確認
 dual abelian variety	数論幾何	P29	§8, p.74、§13, pp.123–125	en	dual abelian variety	代数的に自明な直線束の類をパラメータ付けるアーベル多様体	標数零と任意標数の場合の表記を確認
+efficient representation	暗号理論	P26	§1.1, 定義 1.1(a), p.2	en	efficient representation	F_{p^4} の拡大体およびその上の二重数環の点で準同型を多項式時間評価できる表示	定義を確認
+efficient representation	暗号理論	P30	§1, p.2; §3	en	efficient representation	任意次数の同種写像を有限体拡大上の点で多項式時間に評価できるコンパクトな表現	英語用法を確認
+maximal curve	数論幾何	P26	§3.3, 定義 3.13(a), p.15	en	maximal curve	F_{p^2} 上の Weierstrass 楕円曲線で p^2 乗フロベニウス自己準同型が −p 倍写像に一致するもの	定義を確認。定訳未確認
+maximal curve	数論幾何	P26	§3.4, 定義 3.19(a), p.17	en	maximal ppav	p^2 乗フロベニウス自己準同型が −p 倍写像に一致する主偏極アーベル多様体	高次元への拡張定義を確認
+smooth level	数論幾何	P26	§3.3, 定義 3.17(a), p.16	en	smooth level	素因子がすべて 5 以上多項式サイズ以下かつ p と異なる無平方正整数	定義を確認。P26 固有の用語
+polarized degree	数論幾何	P26	§3.4, 定義 3.19(c), p.17	en	polarized degree	主偏極に関する随伴との合成 ψ†ψ が非負整数倍写像になるときのその整数	定義を確認。P26 固有の用語
+maximal isotropic subgroup	数論幾何	P26	§3.4, 定義 3.19(d), p.17	en	maximal isotropic	m-ねじれ部分群 V[m] 内で Weil ペアリングに関する自身の直交補空間と一致する部分群	定義を確認
+theta model	数論幾何	P26	§3.4, 定義 3.22, p.18; §19, p.81	en	theta model	レベル 4 の対称テータ構造が定める主偏極アーベル多様体の射影空間への埋め込み	定義を確認
+theta null point	数論幾何	P26	§3.4, 定義 3.22, p.18; §19.1, p.82	en	theta null point	テータモデルの射影埋め込みにおける原点の像	定義を確認
+decomposed representation	数論幾何	P26	§19.2, 定義 19.8(b), p.83	en	decomposed representation	テータモデル間の低次斉次多項式射と直積因子への射影の短い合成列による準同型の表示	定義を確認
+decomposed representation	数論幾何	P30	§3.4, p.14	en	decomposed representation	評価可能な短い同種写像の合成列として同種写像を表す効率的な表現	英語用法を確認
+isogeny interpolation	数論幾何	P26	§1, p.2; §3.3, 定理 3.18, p.17; §20.1, アルゴリズム 20.2, p.88	en	isogeny interpolation	ねじれ部分群上の作用と偏極次数から準同型の存否と分解表現を復元する手続き	英語用法と算法を確認
+isogeny interpolation	数論幾何	P30	§5.3, 定理 5.19, 定義 5.21, pp.34–35	en	interpolation representation	ねじれ部分群上の像と次数を高次元埋め込みで補間して評価する同種写像表現	英語用法を確認
+operator norm (of a homomorphism)	数論幾何	P26	§20.1, p.88	en	operator norm	極大 PPAV 間の準同型 ψ に対し ψ†ψ の有理数体上の最小多項式の最大根の平方根	定義を確認
+residue class (of a homomorphism)	数論幾何	P26	§4.1, 定義 4.1(a), p.21	en	residue class	準同型の N-ねじれ部分群上の表現行列と原点での接写像の組 (M(ψ), dψ)	定義を確認。整数の剰余類とは対象を区別
+discriminant form	代数学	P26	§4.1, 命題 4.2(d), p.21	en	discriminant form	整格子とその双対格子の商である有限アーベル群上に誘導される Q/Z 値二次形式	英語用法を確認
+squared width	量子計算	P26	§2.1, p.9; §4.2, 定義 4.10(b), p.24	en	squared width	ガウス重ね合わせ状態の振幅 exp(−2π deg ψ / w) の減衰尺度を与える実パラメータ w	定義を確認。P26 固有の用語
+Gaussian state	量子計算	P26	§4.2, 定義 4.10(b), p.24	en	Gaussian state	準同型格子またはその部分格子上で次数に応じたガウス重みをもつ量子重ね合わせ状態	定義を確認
+admissible map	数論幾何	P26	§8.1, 定義 8.1(b), p.34	en	admissible map	スカラー接写像をもつ向き付け J との組 (ι, Jι) が曲線の二乗から幾何学的点の上で単射となる準同型	定義を確認。P26 §8 固有の用語
+Brandt module	数論幾何	P26	§11.1, 定義 11.1(a), p.48	en	Brandt module	レベル構造付き極大曲線の同型類を正規直交基底とする複素ベクトル空間	定義を確認
+Brandt operator	数論幾何	P26	§11.1, 定義 11.1(b), p.48	en	Brandt operators	Brandt 加群上で指定次数の同種写像にわたる和が定める線形作用素	定義を確認
