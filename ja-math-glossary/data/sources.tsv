@@ -141,3 +141,12 @@ S109	金子昌信「楕円曲線の j 不変量に関する話題」（九州大
 S110	CRYPTREC 暗号技術調査（暗号解析評価）ワーキンググループ『格子問題等の困難性に関する調査』CRYPTREC EX-2404-2014（2015年3月；付録5）	https://www.cryptrec.go.jp/exreport/cryptrec-ex-2404-2014.pdf
 P31	D. Wu, ECDLP in L[1/2, 2] Time Without Galactic Constants, Hexagon 2612.03842v1（2026年12月）※英語定義・用法の出典	https://hexagonmath.org/2612.03842v1
 P32	P. Miller, Single-Exponential High-Precision Evaluation of Complex Riemann Theta Functions, Hexagon 2612.04947v1（2026年12月）※英語定義・用法の出典	https://hexagonmath.org/2612.04947v1
+S111	伊豆哲也「Risa/Asir による modular polynomial の計算」数理解析研究所講究録 1038, pp.244–254（1998）	https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1038-34.pdf
+S112	齋藤裕「アデールとカスプ入門」第1回整数論サマースクール報告集, pp.18–27（PDF pp.1–10）	http://www4.math.sci.osaka-u.ac.jp/~ibukiyam/pdf/%E7%AC%AC%EF%BC%91%E5%9B%9E/1_2.pdf
+S113	江村恵太「第7章 基底簡約問題」（D. Micciancio and S. Goldwasser, 林彬 訳『暗号のための格子の理論』輪講資料, HISS 2011）	https://cy2sec.comm.eng.osaka-u.ac.jp/hiss/lattice/111024.pdf
+P33	D. Boneh, S. Kim, and V. Nikolaenko, Lattice-Based DAPS and Generalizations: Self-Enforcement in Signature Schemes, ACNS 2017 / Stanford Cryptography Group Full Version（2017）※英語定義・用法の出典	https://crypto.stanford.edu/~dabo/papers/paps.pdf
+P34	P. Q. Nguyen and D. Stehlé, Low-Dimensional Lattice Basis Reduction Revisited, ACM Trans. Algorithms 5(4), Article 46, pp.1–48（2009）※英語定義・用法の出典	https://perso.ens-lyon.fr/damien.stehle/downloads/lowdim-final.pdf
+P35	A. Leroux, Quaternion Algebra and isogeny-based cryptography, PhD Thesis, Institut Polytechnique de Paris, HAL tel-03886810v2（2022）※英語定義・用法の出典	https://inria.hal.science/tel-03886810v2/document
+P36	N. T. Sardari, Optimal Strong Approximation for Quadratic Forms, Duke Math. J. 168(10), pp.1887–1927, 2019（arXiv:1510.00462v4）※英語定義・用法の出典	https://arxiv.org/pdf/1510.00462v4
+P37	N. T. Sardari, Complexity of Strong Approximation on the Sphere, Int. Math. Res. Not. IMRN 2021(17), pp.13488–13513, 2021（arXiv:1703.02709v2）※英語定義・用法の出典	https://arxiv.org/pdf/1703.02709v2
+P38	V. Blomer and P. Michel, Hybrid Bounds for Automorphic Forms on Ellipsoids over Number Fields, J. Inst. Math. Jussieu 12(4), pp.727–758, 2013（arXiv:1110.2857）※英語定義・用法の出典	https://arxiv.org/pdf/1110.2857

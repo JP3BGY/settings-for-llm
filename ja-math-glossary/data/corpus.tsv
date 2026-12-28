@@ -388,3 +388,22 @@ symplectic group	群論	S59	p.6 定義	ja	g 次整シンプレクティック群
 symplectic group	群論	P32	§1, p.3	en	Sp_{2s}(Z)	Siegel 上半空間 H_s に一次分数変換 (AΩ + B)(CΩ + D)^{-1} で作用する 2s 次整シンプレクティック群	英語記号と作用を確認
 LLL-reduced basis	格子暗号	S110	§2.2 定義2.4・定義2.5, p.5（通し p.103）	ja	LLL 簡約基底／δ-LLL 簡約基底	グラム・シュミット係数に関するサイズ簡約条件とパラメータ δ ∈ (0.25, 1] の Lovász 条件を満たす格子基底	定義を本文で確認
 LLL-reduced basis	格子暗号	P32	§6 定理6.1(1)	en	LLL-reduced	パラメータ δ = 3/4, η = 1/2 の LLL 条件を満たす正定値対称行列（格子グラム行列）	同概念の英語用法を確認
+Eichler order	代数的整数論	S51	§6.1.5.1, 表 6.1, p.160（PDF p.167）	ja	レベル N の Eichler 整環	Deuring 対応において超特異楕円曲線の N-同種写像に対応する四元数環の二つの極大整環の共通部分	日本語用例を本文で確認
+Eichler order	代数的整数論	P4	§23.4, 定義 23.4.1, p.372（PDF p.392）	en	Eichler order	四元数環 B 内の二つの（必ずしも異ならない）極大整環の共通部分として定まる整環	定義を本文で確認
+Eichler order	代数的整数論	P35	§3.3, p.83	en	Eichler order	極大整環 O_0 と左イデアル I から定まる部分整環 Z + I = O_0 ∩ O_R(I)	同種写像暗号での用法を確認
+modular polynomial	数論幾何	S111	§1, p.244（PDF p.1）；§2.2, p.245（PDF p.2）	ja	モジュラー多項式 (modular polynomial)	楕円モジュラー関数 j(z) と素数 l に対し Φ_l(X, j) = (X − j(lz)) ∏_{k=0}^{l−1} (X − j((z+k)/l)) で定まる二変数対称整数係数多項式	英日併記と定義を本文で確認
+modular polynomial	数論幾何	P30	§2.2, p.6	en	modular polynomial	次数 ℓ の巡回同種写像で結ばれる楕円曲線の j-不変量の組を根にもつ二変数多項式 Φ_ℓ(X, Y)	英語用法を確認
+modular polynomial	数論幾何	P26	§3.3, 補題 3.16(c), p.16	en	modular polynomial	次数 ℓ の正規化同種写像と終域曲線を復元する際に用いる Φ_ℓ	英語用法を確認
+Minkowski-reduced basis	格子暗号	S113	定義 7.2, p.11	ja	ミンコフスキー簡約基底 (Minkowski reduced basis)	各基底ベクトルがそれ以前の基底ベクトルとともに基底へ拡張可能な格子ベクトルの中で最短となる格子基底	英日併記を本文で確認
+Minkowski-reduced basis	格子暗号	P34	§2.2, pp.6–7	en	Minkowski-reduced basis	各 i について b_1, ..., b_{i-1}, v が基底へ拡張可能な格子点 v の中で ||b_i|| が最小となる基底（次元 4 以下では全逐次最小値を達成）	定義と性質を本文で確認
+successive minima	格子暗号	S113	定義 7.1, p.9	ja	逐次最小 (Successive minima)	格子が原点中心の球内で一次独立なベクトルを含む最小半径およびそれに付随する近似逐次最小問題	英日併記を本文で確認
+successive minima	格子暗号	P34	§2.1, p.5；§2.2, p.7	en	successive minima	d 次元格子 L が原点中心半径 r の閉球内に i 個の一次独立なベクトルを含む最小半径 λ_i(L)	定義を本文で確認
+strong approximation	二次形式・代数群	S112	§1.2, p.20（PDF p.3）；§1.3 定理, p.21（PDF p.4）	ja	強近似定理	代数群 G = SL_2 のアデール群 G_A と開コンパクト部分群 U_f に対し G_A = G(F)(U_f × G_∞) が成り立つ定理	定理名と主張を本文で確認
+strong approximation	二次形式・代数群	P4	第 28 章, p.465（PDF p.485）	en	Strong approximation	大域体上の四元数環において有限素点の合同条件と無限素点の条件を同時に満たす大域元の存在定理	英語用法を確認
+strong approximation	二次形式・代数群	P36	§1.1, 定理 1.2, p.2	en	optimal strong approximation	非退化整二次形式 F(X) = N の整数解が局所可解条件のもとで合同条件 X ≡ λ (mod m) と実球面近傍条件を同時に満たす性質	定義と主定理を本文で確認
+strong approximation	二次形式・代数群	P37	§1, 定理 1.8・定理 1.10, pp.5–6	en	strong approximation on the sphere	球面 ∑ x_i² = N 上の合同条件付き整数点探索問題とその計算量	計算量的定式化を確認
+maximal isotropic subgroup	数論幾何	P30	§5.1.4, 定理 5.12, p.33	en	maximal isotropic subgroup	主偏極アーベル多様体 (A, λ_A) の n-ねじれ部分群 A[n] 内で n-Weil ペアリングに関して極大等方（K = K^⊥）であり商 A/K に主偏極を降下させる部分群	英語定義と降下条件を確認
+double-authentication-preventing signature	暗号理論	P33	§1, p.1；§3.1 定義 4・定義 6・定義 7, pp.10–11	en	double-authentication-preventing signature (DAPS)	メッセージがアドレスとペイロードの組からなり、同一アドレス・異ペイロードの二署名から秘密鍵が公開抽出される署名方式	英語定義と略称を確認
+Rosati adjoint	数論幾何	P26	§3.4, 定義 3.19(b), p.17	en	Rosati adjoint	主偏極アーベル多様体間の準同型 ψ : V → W に対し λ_V^{-1} ∘ ψ∨ ∘ λ_W で定まる随伴準同型 ψ† : W → V	英語定義を確認
+amplification method	保型形式	P38	§5.1–5.2, pp.18–20	en	amplification method	前跡公式（pre-trace formula）に Hecke 増幅器を組み込んで Hecke–Laplace 同時固有関数の最大値ノルムを評価する手法	英語用法を確認
+dual numbers	可換環論	P30	§3.3.2, p.13	en	dual numbers	環 k[ε]/(ε²) 上の無限小点評価により同種写像の微分（接空間上の作用）を計算する構成	英語用法を確認
