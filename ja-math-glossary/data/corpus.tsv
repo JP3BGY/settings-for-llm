@@ -407,3 +407,44 @@ double-authentication-preventing signature	暗号理論	P33	§1, p.1；§3.1 定
 Rosati adjoint	数論幾何	P26	§3.4, 定義 3.19(b), p.17	en	Rosati adjoint	主偏極アーベル多様体間の準同型 ψ : V → W に対し λ_V^{-1} ∘ ψ∨ ∘ λ_W で定まる随伴準同型 ψ† : W → V	英語定義を確認
 amplification method	保型形式	P38	§5.1–5.2, pp.18–20	en	amplification method	前跡公式（pre-trace formula）に Hecke 増幅器を組み込んで Hecke–Laplace 同時固有関数の最大値ノルムを評価する手法	英語用法を確認
 dual numbers	可換環論	P30	§3.3.2, p.13	en	dual numbers	環 k[ε]/(ε²) 上の無限小点評価により同種写像の微分（接空間上の作用）を計算する構成	英語用法を確認
+locally ringed space	代数幾何	S114	§1.5, p.10；§1.6 定義 1.6.6, p.11	ja	局所環付き空間 (locally ringed space)	各点における構造層の茎が局所環である環付き空間と、各点の茎で極大イデアルを極大イデアルに移す射	英日併記と射の定義を本文で確認
+locally ringed space	代数幾何	S116	§4.1 定義 4.2, p.28	ja	局所環付き空間 (locally ringed space)	各点での茎が局所環である環付き空間と、各点の茎に局所環の局所射を誘導する射	英日併記と射の定義を本文で確認
+locally ringed space	代数幾何	P39	§26.2 定義 26.2.1 (Tag 01HA)	en	locally ringed space	位相空間 X とすべての茎が局所環である環の層 O_X の組、および茎上で局所環準同型を誘導する射	英語定義を本文で確認
+locally ringed space	代数幾何	P43	定義 4.3.7, p.141；定義 7.3.1, p.207	en	locally ringed space	すべての茎が局所環である環付き空間	英語定義を本文で確認
+structure sheaf	代数幾何	S115	§2.1 定義, p.2	ja	構造層 (structure sheaf)	スキーム (X, O_X) が備える可換環の層 O_X	英日併記を本文で確認
+structure sheaf	代数幾何	S116	§4.1 定義 4.1, p.28	ja	構造層	環付き空間 (Y, O_Y) における環の層 O_Y	定義を本文で確認
+structure sheaf	代数幾何	P39	§26.2 (Tag 01HA)	en	structure sheaf	局所環付き空間 X が備える環の層 O_X	英語定義を本文で確認
+stalk	代数幾何	S116	§3.4 定義 3.33, p.21	ja	茎 (stalk)	点 x を含む開集合上の切断全体が逆包含関係に関してなす順極限 F_x	英日併記を本文で確認
+stalk	代数幾何	S114	§1.5 定義・脚注 8, p.8	ja	stalk（脚注：茎）	点 x の開近傍と包含写像のなす帰納系に関する F(U) の帰納極限 F_x	英語表記と伝統訳注記を本文で確認
+stalk	代数幾何	P39	§26.2 (Tag 01HA)	en	stalk	点における層の芽のなす環（局所環付き空間では局所環）	英語用法を本文で確認
+scheme	代数幾何	S115	§2.1 定義, p.2	ja	スキーム (scheme)	アフィンスキームと局所環付き空間として同型な開集合によって被覆される局所環付き空間	英日併記を本文で確認
+scheme	代数幾何	S116	§4.3 定義 4.11, p.30	ja	スキーム (scheme)	局所的にアフィンスキームと同型である局所環付き空間	英日併記を本文で確認
+scheme	代数幾何	P39	§26.9 定義 26.9.1 (Tag 01II)	en	scheme	各点がアフィンスキームである開近傍をもつ局所環付き空間	英語定義を本文で確認
+morphism of schemes	代数幾何	S115	§2.1 定義, p.2	ja	スキームの射 (morphism of schemes)	スキームの間の局所環付き空間としての射	英日併記を本文で確認
+morphism of schemes	代数幾何	P39	§26.9 定義 26.9.1 (Tag 01II)	en	morphism of schemes	スキームの間の局所環付き空間の射	英語定義を本文で確認
+morphism of schemes	代数幾何	P43	定義 7.3.3, p.208	en	morphism of schemes	スキーム X, Y の間の局所環付き空間としての射	英語定義を本文で確認
+residue field	代数幾何	S114	§1.3 定義, p.5	ja	剰余体 (residue field)	素イデアル p における局所環 A_p を極大イデアル pA_p で割った体 k(p)	英日併記と商体との区別を本文で確認
+residue field	代数幾何	S116	§5.1 定義 5.8, p.37	ja	剰余体 (residue field)	局所環付き空間の点 x における茎 O_{X,x} の極大イデアルによる商体 κ(x)	英日併記を本文で確認
+residue field	代数幾何	P39	§26.2 定義 26.2.1 (Tag 01HA)	en	residue field	点 x における局所環 O_{X,x} を極大イデアル m_x で割った体 κ(x)	英語定義を本文で確認
+closed point	代数幾何	S114	§1.4 定義, p.6	ja	閉点 (closed point)	位相空間 X において一点集合 {x} が閉集合となる点（Spec A では極大イデアル）	英日併記を本文で確認
+closed point	代数幾何	S116	§5.1 定義 5.8, p.37	ja	閉点 (closed point)	一点集合が閉であるスキームの点（アフィンスキームでは極大イデアルに対応）	英日併記を本文で確認
+closed point	代数幾何	P42	補題 3.11(iii), p.35	en	closed point	スキームにおいて一点集合が閉となる点	英語用法を本文で確認
+generic point	代数幾何	S114	§1.4 定義 1.4.3(2), p.7	ja	生成点 (generic point)	位相空間 X において閉包が空間全体 X に一致する点	英日併記を本文で確認
+generic point	代数幾何	S116	§5.1 定義 5.8, p.37	ja	生成点 (generic point)	他のどの点の閉包にも含まれないスキームの点（Spec A では極小素イデアルに対応）	英日併記を本文で確認
+generic point	代数幾何	P43	演習 7.5.B, p.217	en	generic point	既約スキームにおいて閉包が全体に一致する唯一の点	英語用法を本文で確認
+T-valued point	代数幾何	S58	付録 A, p.47	ja	T-値点	S スキーム G と T に対する S 射全体の集合 G(T)	用法を本文で確認
+T-valued point	代数幾何	S115	§2.5 定義, p.7	ja	Z 値点 (Z-valued point)；R 値点	S スキーム X と Z に対する S スキームの射 Z → X の集合 X(Z) = Hom_{(Sch/S)}(Z, X)	英日併記を本文で確認
+T-valued point	代数幾何	P42	(3.2), p.30	en	T-valued point; K-rational point	S スキーム T から X への S スキームの射 x : T → X（体拡大 K/k で T = Spec K のときは K-rational point）	英語定義を本文で確認
+T-valued point	代数幾何	P43	定義 7.3.10, p.211	en	Z-valued points; A-valued points; k-rational point	スキーム Z から X への射 Z → X（または Spec A → X）	英語定義を本文で確認
+functor of points	代数幾何	P39	§26.13 (Tag 01J5)；§26.15 (Tag 01JF)	en	functor of points	スキーム X に対し T ↦ Mor(T, X) を対応させる反変関手 h_X : Sch^{opp} → Sets	英語定義を本文で確認
+functor of points	代数幾何	P43	例 1.1.20, p.24；§7.3.11, p.212	en	functor of points	スキーム X を値点の反変関手 Z ↦ Mor(Z, X) とみなしたもの	英語定義を本文で確認
+functor of points	代数幾何	S116	§7.6 定理 7.37・定義 7.38, p.62	ja	対象 c が表現する (represent) 関手	対象 c に対し d ↦ Hom(d, c) で定まる集合圏への反変関手 h_c	対応概念の日本語定義を本文で確認
+group scheme	代数幾何	S58	付録 A 定義 A.1, pp.46–47	ja	群スキーム (group scheme)	結合性・単位元・逆元の図式を可換にする S 射 m, e, i を備えた S スキーム（同値に T 値点関手が群の圏へ持ち上がるスキーム）	英日併記と定義を本文で確認
+group scheme	代数幾何	S117	命題 1.17・例 1.18, pp.12–13	ja	可換群スキーム	任意の X スキーム Y に対し Hom_X(Y, Z) が Y に関手的にアーベル群をなす X スキーム Z	日本語定義と例を本文で確認
+group scheme	代数幾何	P40	§39.4 定義 39.4.1 (Tag 022R)	en	group scheme over S	すべての S スキーム T に対し (G(T), m) が群となる S 射 m : G ×_S G → G を備えた S スキーム	英語定義を本文で確認
+group scheme	代数幾何	P42	定義 3.1・命題 3.6, pp.29–31	en	group scheme over S; S-group scheme	群公理を満たす S 射 m, i, e を備えた S スキーム、および関手的な群構造 G(T) との同値性	英語定義と同値性を本文で確認
+translation	代数幾何	S58	§1.1 命題 1.4, p.22；付録 A 定義 A.3, pp.47–48	ja	(左) 平行移動 ((left) translation)	S 上の群スキーム G と g ∈ G(S) に対し G = S ×_S G → G ×_S G → G の合成 m ∘ (g × id_G) で定まる射 t_g : G → G（右平行移動も同様）	英日併記と定義式を本文で確認
+translation	代数幾何	S59	§11.3 定義 11.3.4(2), p.7	ja	平行移動	アーベル多様体 T の点 a に対し t ↦ t + a が定める自己同型 t_a : T → T	用法を本文で確認
+translation	代数幾何	P41	定義 1.4, p.7	en	right translation; left translation	体 k 上の群多様体 X と点 x ∈ X(k)（または x ∈ X(T)）に対し m ∘ (id_X × x)（または m ∘ (x × id_X)）で定まる射 X → X（または X_T → X_T）	英語定義を本文で確認
+translation	代数幾何	P42	(3.14), p.37	en	right translation; left translation; universal right translation	S 群スキーム G と g ∈ G(T) に対し G_T 上に誘導される平行移動射 t_g, t'_g、および T = G, g = id_G の普遍平行移動 τ = (m, p_2) : G ×_S G → G ×_S G	英語定義と米田の補題による記述を本文で確認
+translation	代数幾何	P44	§1, p.3	en	translation map	群多様体 V と点 a ∈ V(k̄) に対し V_{k̄} ≃ {a} × V_{k̄} ⊂ V_{k̄} × V_{k̄} → V_{k̄} の合成で定まる射 t_a	英語定義を本文で確認
