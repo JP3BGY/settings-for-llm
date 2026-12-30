@@ -461,3 +461,7 @@ geometric Frobenius	数論	S121	定義1.4, p.2	ja	幾何的フロベニウス元
 L-algebraic	数論	P45	予想I.1直後, p.5	en	L-algebraic	正規化された無限小指標が各無限素点で整である条件	英語用例を本文で確認
 global Langlands group	数論	P46	§1.3, p.25	en	global Langlands group	絶対ガロア群への全射を備える局所コンパクト群を想定する	英語用例を本文で確認
 isobaric sum	数論	P48	§1, pp.1–2, (1)	en	isobaric sums	局所の放物型誘導から得る表現を各素点で組み合わせる	英語用例を本文で確認
+global Langlands conjecture	数論	P45	予想I.1直前と予想I.1, p.5	en	global Langlands (– Clozel – Fontaine – Mazur) conjecture	数体上の一般線形群の L-代数的な尖点保型表現と幾何的な既約ガロア表現の対応	英語用例を本文で確認
+global Langlands conjecture	数論	S119	予想5.2, p.10	ja	大域ラングランズ予想	有理数体上の一般線形群について L 関数を保つ一対一の対応を予想する	日本語用例を本文で確認
+Langlands functoriality	数論	P49	§1, p.7	en	functoriality in the L-group	L 群間の準同型に伴うパケットの移送	英語用例を本文で確認
+Langlands functoriality	数論	S122	§1, p.2	ja	Langlands 関手性	異なる群のラングランズ対応の関係	日本語用例を本文で確認

@@ -337,3 +337,5 @@
 数論	ラングランズ対応	L-algebraic	L-algebraic automorphic representation	L-代数的	各無限素点で正規化した無限小指標が整であること	P45（予想I.1直後, p.5）	一部確認	L-algebraic の原語を併記。正則性を含めない。日本語文献で「代数的」とだけ書かれた場合は正規化を要確認
 数論	ラングランズ対応	global Langlands group		大域ラングランズ群	数体上の複素パラメータの始域となる群	P46（§1.3, p.25）	一部確認	global Langlands group の原語を併記。絶対ガロア群との区別が必要
 数論	ラングランズ対応	isobaric sum		isobaric sum	一般線形群の尖点保型表現から作る保型表現	P48（§1, pp.1–2, (1)）	英語のまま	群の表現の直和とは区別する
+数論	ラングランズ対応	global Langlands conjecture		大域ラングランズ予想	大域体上でラングランズ対応が成り立つという予想	P45（予想I.1, p.5）; S119（予想5.2, p.10）	確認済	対象となる体・群とパラメータの種類は文献ごとに明示する
+数論	ラングランズ対応	Langlands functoriality	functoriality in the L-group	ラングランズ関手性	L 群の間の準同型に沿って保型表現のパラメータを移す原理	P49（§1, p.7）; S122（§1, p.2）	確認済	日本語文献では Langlands 関手性。移送先の尖点性は一般には要求しない
