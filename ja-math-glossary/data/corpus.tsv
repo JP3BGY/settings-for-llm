@@ -448,3 +448,16 @@ translation	代数幾何	S59	§11.3 定義 11.3.4(2), p.7	ja	平行移動	アー
 translation	代数幾何	P41	定義 1.4, p.7	en	right translation; left translation	体 k 上の群多様体 X と点 x ∈ X(k)（または x ∈ X(T)）に対し m ∘ (id_X × x)（または m ∘ (x × id_X)）で定まる射 X → X（または X_T → X_T）	英語定義を本文で確認
 translation	代数幾何	P42	(3.14), p.37	en	right translation; left translation; universal right translation	S 群スキーム G と g ∈ G(T) に対し G_T 上に誘導される平行移動射 t_g, t'_g、および T = G, g = id_G の普遍平行移動 τ = (m, p_2) : G ×_S G → G ×_S G	英語定義と米田の補題による記述を本文で確認
 translation	代数幾何	P44	§1, p.3	en	translation map	群多様体 V と点 a ∈ V(k̄) に対し V_{k̄} ≃ {a} × V_{k̄} ⊂ V_{k̄} × V_{k̄} → V_{k̄} の合成で定まる射 t_a	英語定義を本文で確認
+global Langlands correspondence	数論	P46	§1.3, pp.25–26	en	global Langlands correspondence	数体上で複素パラメータと代数的な場合の ℓ 進パラメータを区別	英語用例を本文で確認
+global Langlands correspondence	数論	S119	予想5.2, p.10	ja	大域ラングランズ対応	有理数体上の代数的な保型表現と有限分岐かつ ℓ で de Rham な表現との対応	日本語用例を本文で確認
+global Langlands correspondence	数論	S120	p.18, §1直前	ja	大域ラングランズ対応 (Global Langlands Correspondence, GLC)	楕円曲線の対称冪のガロワ表現から保型表現を得る方向	日本語用例を本文で確認
+cuspidal automorphic representation	数論	P45	予想I.1, p.5	en	cuspidal automorphic representations	一般線形群の尖点保型表現に L 代数性を課す	英語用例を本文で確認
+cuspidal automorphic representation	数論	S118	予想19, p.11	ja	代数的尖点保型表現	数体上の一般線形群での対応の保型側。式 (10) は反傾とひねりを含む	日本語用例を本文で確認
+cuspidal automorphic representation	数論	S120	p.18, §1直前	ja	カスピダル保型表現	対称冪の L 関数を与える保型表現	日本語用例を本文で確認
+Satake parameter	数論	P45	予想I.1, p.5	en	Satake parameters	ほとんど全ての有限素点でフロベニウス元の固有値と比較する	英語用例を本文で確認
+Satake parameter	数論	S118	定理18直後, p.11	ja	佐武パラメータ	一般線形群の不分岐主系列表現を分類する対称群の軌道	日本語用例を本文で確認
+geometric Frobenius	数論	P47	pp.46–47	en	geometric Frobenius	素体上で p 乗写像に対応する算術的フロベニウスの逆元	英語用例を本文で確認
+geometric Frobenius	数論	S121	定義1.4, p.2	ja	幾何的フロベニウス元	不分岐なガロア表現への作用を持ち上げにより定める	日本語用例を本文で確認
+L-algebraic	数論	P45	予想I.1直後, p.5	en	L-algebraic	正規化された無限小指標が各無限素点で整である条件	英語用例を本文で確認
+global Langlands group	数論	P46	§1.3, p.25	en	global Langlands group	絶対ガロア群への全射を備える局所コンパクト群を想定する	英語用例を本文で確認
+isobaric sum	数論	P48	§1, pp.1–2, (1)	en	isobaric sums	局所の放物型誘導から得る表現を各素点で組み合わせる	英語用例を本文で確認
