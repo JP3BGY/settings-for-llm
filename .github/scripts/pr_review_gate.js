@@ -1,28 +1,27 @@
 'use strict';
 
-const AGENTS = ['codex', 'agy', 'claude'];
+const AGENTS = ['codex', 'agy'];
+const LEGACY_AUTHOR_AGENTS = ['claude'];
+const AUTHOR_AGENTS = [...AGENTS, ...LEGACY_AUTHOR_AGENTS];
 
 const LABEL_SPECS = {
   'author:codex': { color: '1d76db', description: 'PR authored by codex' },
   'author:agy': { color: '0e8a16', description: 'PR authored by agy (Antigravity)' },
-  'author:claude': { color: 'd93f0b', description: 'PR authored by claude' },
   'needs-review:codex': { color: 'fbca04', description: 'Review required from codex' },
   'needs-review:agy': { color: 'fbca04', description: 'Review required from agy (Antigravity)' },
-  'needs-review:claude': { color: 'fbca04', description: 'Review required from claude' },
   'ok:codex': { color: '0e8a16', description: 'Approved for current HEAD by codex' },
   'ok:agy': { color: '0e8a16', description: 'Approved for current HEAD by agy (Antigravity)' },
-  'ok:claude': { color: '0e8a16', description: 'Approved for current HEAD by claude' },
 };
 
-const OK_MARKER_RE = /<!--\s*REVIEW-OK\s*:\s*(codex|agy|claude)(?:\s+sha=([0-9a-fA-F]{7,40}))?\s*-->/gi;
-const NG_MARKER_RE = /<!--\s*REVIEW-(?:NG|RESET|CHANGES)\s*:\s*(codex|agy|claude)\s*-->/gi;
+const OK_MARKER_RE = /<!--\s*REVIEW-OK\s*:\s*(codex|agy)(?:\s+sha=([0-9a-fA-F]{7,40}))?\s*-->/gi;
+const NG_MARKER_RE = /<!--\s*REVIEW-(?:NG|RESET|CHANGES)\s*:\s*(codex|agy)\s*-->/gi;
 
 function resolveAuthor(headRef, labelNames) {
   const authorLabels = labelNames
     .map((n) => n.toLowerCase())
     .filter((n) => n.startsWith('author:'))
     .map((n) => n.slice('author:'.length))
-    .filter((a) => AGENTS.includes(a));
+    .filter((a) => AUTHOR_AGENTS.includes(a));
 
   const uniqueLabels = [...new Set(authorLabels)];
   if (uniqueLabels.length > 1) {
@@ -37,7 +36,7 @@ function resolveAuthor(headRef, labelNames) {
   }
 
   const ref = String(headRef || '').toLowerCase();
-  for (const agent of AGENTS) {
+  for (const agent of AUTHOR_AGENTS) {
     if (ref.startsWith(`${agent}/`) || ref.startsWith(`${agent}-`)) {
       return { author: agent, source: `branch prefix ${headRef}`, error: null };
     }
@@ -47,8 +46,8 @@ function resolveAuthor(headRef, labelNames) {
     author: null,
     source: null,
     error:
-      'PR 作成者を判定できません。`author:codex` / `author:agy` / `author:claude` のいずれか 1 つのラベルを付けるか、' +
-      'ブランチ名を `codex/*` / `agy/*` / `claude/*` で始めてください。',
+      'PR 作成者を判定できません。`author:codex` / `author:agy` のいずれか 1 つのラベルを付けるか、' +
+      'ブランチ名を `codex/*` / `agy/*` で始めてください。',
   };
 }
 
@@ -74,12 +73,13 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
   const normalizedLabels = (labelNames || []).map((n) => String(n));
   const lowerLabels = new Set(normalizedLabels.map((n) => n.toLowerCase()));
 
+  const legacyClaudeLabels = ['needs-review:claude', 'ok:claude'].filter((l) => lowerLabels.has(l));
   const staleOkLabels = isSynchronize
     ? AGENTS.map((a) => `ok:${a}`).filter((l) => lowerLabels.has(l))
     : [];
 
   const activeLabels = new Set(
-    [...lowerLabels].filter((l) => !staleOkLabels.includes(l))
+    [...lowerLabels].filter((l) => !staleOkLabels.includes(l) && !legacyClaudeLabels.includes(l))
   );
 
   const authorInfo = resolveAuthor(headRef, [...activeLabels]);
@@ -92,7 +92,7 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
       required: [],
       approvals: {},
       labelsToAdd: [],
-      labelsToRemove: staleOkLabels,
+      labelsToRemove: [...new Set([...staleOkLabels, ...legacyClaudeLabels])],
       summary: authorInfo.error,
     };
   }
@@ -113,7 +113,7 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
   }
   events.sort((a, b) => a.ts - b.ts);
 
-  // Track latest marker verdict per agent for the current headSha.
+  // Track latest marker verdict per active agent for the current headSha.
   const markerState = {};
   for (const ev of events) {
     OK_MARKER_RE.lastIndex = 0;
@@ -149,7 +149,7 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
   }
 
   const labelsToAdd = [];
-  const labelsToRemove = [...staleOkLabels];
+  const labelsToRemove = [...staleOkLabels, ...legacyClaudeLabels];
 
   for (const agent of AGENTS) {
     const needsLabel = `needs-review:${agent}`;
@@ -167,7 +167,7 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
   const shortSha = String(headSha || '').slice(0, 7);
 
   const lines = [
-    `### 3 者レビューゲート判定（${ok ? '✅ PASS' : '⏳ LOCKED'}）`,
+    `### 2 者レビューゲート判定（${ok ? '✅ PASS' : '⏳ LOCKED'}）`,
     '',
     `- **作成者**: \`${authorInfo.author}\`（判定根拠: ${authorInfo.source}）`,
     `- **対象コミット**: \`${shortSha}\` (\`${headSha}\`)`,
@@ -176,6 +176,9 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
     '|---|---|---|---|',
   ];
 
+  if (!AGENTS.includes(authorInfo.author)) {
+    lines.push(`| \`${authorInfo.author}\` | 作成者（旧） | — | 対象外 |`);
+  }
   for (const agent of AGENTS) {
     if (agent === authorInfo.author) {
       lines.push(`| \`${agent}\` | 作成者 | — | 対象外 |`);
@@ -208,6 +211,7 @@ function evaluateGate({ headRef, headSha, labelNames, comments, reviews, isSynch
 
 module.exports = {
   AGENTS,
+  LEGACY_AUTHOR_AGENTS,
   LABEL_SPECS,
   resolveAuthor,
   shaMatches,

@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   gate:
+    # Keep historical check context name '2 approvals' ('review-gate / 2 approvals')
+    # so existing repository rulesets continue matching without edits.
     name: 2 approvals
     runs-on: ubuntu-latest
     steps:
@@ -28,7 +30,7 @@ jobs:
           path: _pr_review_gate_tools
           persist-credentials: false
 
-      - name: Evaluate 3-agent review gate
+      - name: Evaluate 2-agent review gate (codex / agy)
         uses: actions/github-script@v7
         with:
           script: |
