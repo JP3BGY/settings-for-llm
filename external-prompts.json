@@ -1,5 +1,6 @@
 {
   "custom_txt_url": "https://raw.githubusercontent.com/JP3BGY/settings-for-llm/master/custom.txt",
+  "custom_paper_url": "https://raw.githubusercontent.com/JP3BGY/settings-for-llm/master/custom-paper.txt",
   "sources": [
     {
       "id": "humanizer-ja",

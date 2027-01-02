@@ -9,9 +9,11 @@ Design goals:
   1. Web Chat merged file (`custom-merged.txt`): `custom-web.txt` + verified
      external prompt body (for ChatGPT/Claude Projects, Gemini Gems, etc.).
   2. CLI pointer file (`custom-cli.md`, and optional installs to
-     `~/.gemini/GEMINI.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`):
+     `~/.gemini/GEMINI.md`, `~/.claude/CLAUDE.md`):
      keeps file size well below Antigravity's 24 KB / 20k-token always-on
      rule limits by referencing the verified local cache file on demand.
+  3. Codex CLI file (`custom-codex.md`, and optional install to
+     `~/.codex/AGENTS.md`): `custom-cli.md` + URL reference to `custom-paper.txt`.
 """
 
 from __future__ import annotations
@@ -31,6 +33,7 @@ import urllib.request
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEFAULT_MANIFEST = REPO_ROOT / "external-prompts.json"
 DEFAULT_BASE_PROMPT = REPO_ROOT / "custom-web.txt"
+DEFAULT_PAPER_URL = "https://raw.githubusercontent.com/JP3BGY/settings-for-llm/master/custom-paper.txt"
 DEFAULT_CACHE_DIR = pathlib.Path.home() / ".cache" / "llm-prompts"
 
 SUSPICIOUS_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -171,9 +174,24 @@ def build_cli_pointer_text(base_text: str, verified_items: list[tuple[dict, path
     return "\n".join(lines) + "\n"
 
 
+def build_codex_text(cli_text: str, paper_url: str) -> str:
+    lines = [
+        cli_text.rstrip(),
+        "",
+        "## 論文編集の進め方（Codex 共通指示・URL 参照）",
+        "",
+        "論文の本文・TeX・数学的主張・証明・英文・校正の変更作業を行う際は、"
+        "以下の URL から `custom-paper.txt` を取得して全文を読み、そこに記載された手順と承認ルールに従ってください。",
+        "",
+        f"- {paper_url}",
+    ]
+    return "\n".join(lines) + "\n"
+
+
 def cmd_sync(args: argparse.Namespace) -> int:
     manifest = load_manifest(args.manifest)
     base_text = args.base_prompt.read_text(encoding="utf-8")
+    paper_url = args.paper_url or manifest.get("custom_paper_url") or DEFAULT_PAPER_URL
 
     verified_items: list[tuple[dict, pathlib.Path, str]] = []
     for src in manifest.get("sources", []):
@@ -182,13 +200,19 @@ def cmd_sync(args: argparse.Namespace) -> int:
 
     merged_text = build_merged_text(base_text, verified_items)
     cli_text = build_cli_pointer_text(base_text, verified_items)
+    codex_text = build_codex_text(cli_text, paper_url)
 
     merged_out = args.merged_out or (args.cache_dir / "custom-merged.txt")
     cli_out = args.cli_out or (args.cache_dir / "custom-cli.md")
+    codex_out = args.codex_out or (args.cache_dir / "custom-codex.md")
 
     if args.check:
         ok = True
-        for path, expected_text in ((merged_out, merged_text), (cli_out, cli_text)):
+        for path, expected_text in (
+            (merged_out, merged_text),
+            (cli_out, cli_text),
+            (codex_out, codex_text),
+        ):
             if not path.exists() or path.read_text(encoding="utf-8") != expected_text:
                 print(f"[out-of-sync] {path}", file=sys.stderr)
                 ok = False
@@ -197,26 +221,30 @@ def cmd_sync(args: argparse.Namespace) -> int:
         return 0 if ok else 1
 
     args.cache_dir.mkdir(parents=True, exist_ok=True)
-    merged_out.parent.mkdir(parents=True, exist_ok=True)
-    merged_out.write_text(merged_text, encoding="utf-8")
-    cli_out.parent.mkdir(parents=True, exist_ok=True)
-    cli_out.write_text(cli_text, encoding="utf-8")
+    for out_path, content in (
+        (merged_out, merged_text),
+        (cli_out, cli_text),
+        (codex_out, codex_text),
+    ):
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(content, encoding="utf-8")
 
     print(f"[wrote] Web Chat merged prompt: {merged_out} ({len(merged_text.encode('utf-8'))} bytes)")
     print(f"[wrote] CLI pointer prompt:     {cli_out} ({len(cli_text.encode('utf-8'))} bytes)")
+    print(f"[wrote] Codex CLI prompt:       {codex_out} ({len(codex_text.encode('utf-8'))} bytes)")
 
-    install_targets: list[tuple[str, pathlib.Path]] = []
+    install_targets: list[tuple[str, pathlib.Path, str]] = []
     if args.install_agy:
-        install_targets.append(("Antigravity CLI", pathlib.Path.home() / ".gemini" / "GEMINI.md"))
+        install_targets.append(("Antigravity CLI", pathlib.Path.home() / ".gemini" / "GEMINI.md", cli_text))
     if args.install_claude:
-        install_targets.append(("Claude Code", pathlib.Path.home() / ".claude" / "CLAUDE.md"))
+        install_targets.append(("Claude Code", pathlib.Path.home() / ".claude" / "CLAUDE.md", cli_text))
     if args.install_codex:
-        install_targets.append(("Codex CLI", pathlib.Path.home() / ".codex" / "AGENTS.md"))
+        install_targets.append(("Codex CLI", pathlib.Path.home() / ".codex" / "AGENTS.md", codex_text))
 
-    for label, dest in install_targets:
+    for label, dest, content in install_targets:
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(cli_text, encoding="utf-8")
-        print(f"[installed] {label}: {dest} ({len(cli_text.encode('utf-8'))} bytes)")
+        dest.write_text(content, encoding="utf-8")
+        print(f"[installed] {label}: {dest} ({len(content.encode('utf-8'))} bytes)")
 
     return 0
 
@@ -331,18 +359,20 @@ def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Manage SHA-256 pinned external prompts safely.")
     p.add_argument("--manifest", type=pathlib.Path, default=DEFAULT_MANIFEST)
     p.add_argument("--base-prompt", type=pathlib.Path, default=DEFAULT_BASE_PROMPT)
+    p.add_argument("--paper-url", default=None, help="Override custom-paper.txt URL (defaults to custom_paper_url in manifest).")
     p.add_argument("--cache-dir", type=pathlib.Path, default=DEFAULT_CACHE_DIR)
 
     sub = p.add_subparsers(dest="command", required=True)
 
-    sp_sync = sub.add_parser("sync", help="Verify SHA-256 and generate local merged/CLI prompt files.")
+    sp_sync = sub.add_parser("sync", help="Verify SHA-256 and generate local merged/CLI/Codex prompt files.")
     sp_sync.add_argument("--offline", action="store_true", help="Do not access the network; require valid local cache.")
     sp_sync.add_argument("--check", action="store_true", help="Check generated files are up-to-date without writing.")
     sp_sync.add_argument("--merged-out", type=pathlib.Path, default=None, help="Output path for Web Chat merged file.")
-    sp_sync.add_argument("--cli-out", type=pathlib.Path, default=None, help="Output path for CLI pointer file.")
+    sp_sync.add_argument("--cli-out", type=pathlib.Path, default=None, help="Output path for Antigravity/Claude CLI pointer file.")
+    sp_sync.add_argument("--codex-out", type=pathlib.Path, default=None, help="Output path for Codex CLI file (includes custom-paper.txt).")
     sp_sync.add_argument("--install-agy", action="store_true", help="Install CLI pointer file to ~/.gemini/GEMINI.md.")
     sp_sync.add_argument("--install-claude", action="store_true", help="Install CLI pointer file to ~/.claude/CLAUDE.md.")
-    sp_sync.add_argument("--install-codex", action="store_true", help="Install CLI pointer file to ~/.codex/AGENTS.md.")
+    sp_sync.add_argument("--install-codex", action="store_true", help="Install Codex prompt (with custom-paper.txt) to ~/.codex/AGENTS.md.")
     sp_sync.set_defaults(func=cmd_sync)
 
     sp_chk = sub.add_parser("check-update", help="Fetch upstream and show diff + security audit without modifying local files.")
@@ -356,6 +386,7 @@ def build_parser() -> argparse.ArgumentParser:
     sp_acc.add_argument("--force", action="store_true", help="Override security audit warnings if manually verified.")
     sp_acc.add_argument("--merged-out", type=pathlib.Path, default=None)
     sp_acc.add_argument("--cli-out", type=pathlib.Path, default=None)
+    sp_acc.add_argument("--codex-out", type=pathlib.Path, default=None)
     sp_acc.add_argument("--install-agy", action="store_true")
     sp_acc.add_argument("--install-claude", action="store_true")
     sp_acc.add_argument("--install-codex", action="store_true")
