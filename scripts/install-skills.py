@@ -15,6 +15,7 @@ Use `--copy` if you prefer independent copies instead of symlinks.
 from __future__ import annotations
 
 import argparse
+import os
 import pathlib
 import shutil
 import subprocess
@@ -29,15 +30,19 @@ DEFAULT_ZIP_OUT = pathlib.Path.home() / ".cache" / "llm-prompts" / "ja-math-glos
 def install_one(src: pathlib.Path, dest: pathlib.Path, copy_mode: bool, force: bool) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
 
-    if dest.is_symlink():
+    is_junction = hasattr(dest, "is_junction") and dest.is_junction()
+    if dest.is_symlink() or is_junction:
         if not copy_mode and dest.resolve() == src.resolve():
-            print(f"[ok] symlink already up-to-date: {dest} -> {src}")
+            print(f"[ok] link already up-to-date: {dest} -> {src}")
             return
-        dest.unlink()
+        if is_junction:
+            dest.rmdir()
+        else:
+            dest.unlink()
     elif dest.exists():
         if not force:
             raise RuntimeError(
-                f"{dest} already exists and is not a symlink. "
+                f"{dest} already exists and is not a symlink/junction. "
                 "Re-run with --force to replace it."
             )
         if dest.is_dir():
@@ -49,8 +54,25 @@ def install_one(src: pathlib.Path, dest: pathlib.Path, copy_mode: bool, force: b
         shutil.copytree(src, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store"))
         print(f"[copied] {dest} <- {src}")
     else:
-        dest.symlink_to(src, target_is_directory=True)
-        print(f"[linked] {dest} -> {src}")
+        try:
+            dest.symlink_to(src, target_is_directory=True)
+            print(f"[linked] {dest} -> {src}")
+        except OSError as exc:
+            if os.name == "nt":
+                # Windows without Developer Mode/Admin: fall back to directory junction (no elevation needed)
+                res = subprocess.run(
+                    ["cmd", "/c", "mklink", "/J", str(dest), str(src)],
+                    capture_output=True,
+                    text=True,
+                    check=False,
+                )
+                if res.returncode == 0:
+                    print(f"[junction] {dest} -> {src}")
+                    return
+            raise RuntimeError(
+                f"Failed to create symlink {dest} -> {src}: {exc}\n"
+                "Tip: re-run with --copy to install a standalone copy instead."
+            ) from exc
 
 
 def build_zip(src: pathlib.Path, zip_path: pathlib.Path) -> None:
